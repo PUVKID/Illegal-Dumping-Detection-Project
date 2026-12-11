@@ -1,30 +1,15 @@
+<!-- ky-reader:start -->
+<p align="center"><img src="../assets/ky/mark.svg" alt="" width="54"/></p>
+<a name="illegal-dumping-detection-project"></a>
+<h1 align="center" id="project-title">Illegal Dumping Detection Project</h1>
+<p align="center">Relate stationary objects to departing people to identify events for review.</p>
+<p align="center"><a href="../README.md">한국어</a> &nbsp; · &nbsp; <a href="README.md">English</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=en#project=Illegal-Dumping-Detection-Project"><strong>Open explorer ↗</strong></a></p>
+<p align="center"><a href="docs/levels/level1.md"><img src="../assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="docs/levels/level2.md"><img src="../assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="docs/levels/level3.md"><img src="../assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="docs/levels/level4.md"><img src="../assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="docs/levels/level5.md"><img src="../assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
+<p align="center"><img src="../assets/ky/rule.svg" alt="" width="560"/></p>
+<!-- ky-reader:end -->
 
 <a name="-illegal-dumping-detection-project"></a>
-<!-- readme-header32:start -->
-<a name="illegal-dumping-detection-project"></a>
-<p align="center"><img src="../assets/readme/icon.svg" alt="" width="72" height="72" /></p>
-<h1 align="center" id="project-title">Illegal Dumping Detection Project</h1>
-<p align="center">Finding video events for human review</p>
-<p align="center">
-  <a href="../README.md"><img src="../assets/readme/language-ko-link.svg" alt="한국어" width="126" height="32" /></a>
-  <a href="README.md"><img src="../assets/readme/language-en-active.svg" alt="English · current language" width="126" height="32" /></a>
-</p>
-<p align="center">
-  <a href="../docs/읽기안내/레벨1.md"><img src="../assets/readme/level-1.svg" alt="LEVEL 1 - Beginner (Korean source)" width="92" height="32" /></a>
-  <a href="../docs/읽기안내/레벨2.md"><img src="../assets/readme/level-2.svg" alt="LEVEL 2 - Explorer (Korean source)" width="92" height="32" /></a>
-  <a href="../docs/읽기안내/레벨3.md"><img src="../assets/readme/level-3.svg" alt="LEVEL 3 - Practitioner (Korean source)" width="92" height="32" /></a>
-  <a href="../docs/읽기안내/레벨4.md"><img src="../assets/readme/level-4.svg" alt="LEVEL 4 - Advanced (Korean source)" width="92" height="32" /></a>
-  <a href="../docs/읽기안내/레벨5.md"><img src="../assets/readme/level-5.svg" alt="LEVEL 5 - Expert (Korean source)" width="92" height="32" /></a>
-</p>
-<p align="center"><small>LEVEL links open the Korean source at the same reading level.</small></p>
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../assets/readme/flow-en-dark-mobile.svg" />
-  <source media="(max-width: 600px)" srcset="../assets/readme/flow-en-light-mobile.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/readme/flow-en-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="../assets/readme/flow-en-light.svg" />
-  <img src="../assets/readme/flow-en-light.svg" alt="Video · object labels: Labeled waste images and input videos → Detection · stationary time: Check stationary time and person exit → Review candidates · reports: Candidates for review, video and CSV" width="100%" />
-</picture>
-<!-- readme-header32:end -->
+
 
 
 This project identifies suspected dumping events by analyzing how long objects remain stationary and when nearby people leave.
