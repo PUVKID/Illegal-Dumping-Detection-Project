@@ -9,9 +9,12 @@
 [LEVEL 1 - Beginner](#user-content-reading-level-1) · [LEVEL 2 - Explorer](#user-content-reading-level-2) · [LEVEL 3 - Practitioner](#user-content-reading-level-3) · [LEVEL 4 - Advanced](#user-content-reading-level-4) · [LEVEL 5 - Expert](#user-content-reading-level-5)
 
 <details open>
-<summary>LEVEL 1 · Beginner — 목적과 동작부터</summary>
+<summary><strong>LEVEL 1 · Beginner — 목적과 동작부터</strong></summary>
 
 <a id="reading-level-1"></a>
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## LEVEL 1 - Beginner
 
 사진을 준비하다가 멈춘 원인은 과거에 저장한 사진 이름과 다음 준비 코드가 알아보는 이름이 달랐기 때문입니다.
@@ -23,15 +26,17 @@
 13차는 같은 실험을 이어 갈 수 있게 연결하는 복구 도구이며 새 모델 성능을 측정한 결과가 아닙니다.
 
 | 확인할 일 | 쉬운 예시와 동작 | 남는 자료 |
-| --- | --- | --- |
-| 사진 번호 찾기 | 마지막 파일명 전체가 plitter 또는 street 접두사·양의 정수·jpg 형식이어야 함 | 공식 ID 대응표 |
-| 잘못된 이름 막기 | 0·앞자리 0·jpg.bak·모르는 ID·같은 번호 중복은 거부 | 실패 원인 보존 |
-| 원래 동작 지키기 | 복사한 준비 코드의 위치·가져오기·번호 해석·원본 해시 표시 네 곳만 변경 | 원본 계약과 별도 복구 계약 |
-| 준비 전후 나누기 | 먼저 코드와 자료를 고정하고, 실제 준비 뒤 파일 목록을 다시 고정 | recovery13.json·prepared.json |
-| 같은 작업 이어 가기 | 한 작업만 실행하고 이전 실패와 새 시도를 resume_of로 연결 | 잠금과 작업 이력 |
-| 보고서 만들기 | 정상 종료와 선택 가중치·세 고정 테스트·복구 계약 확인 뒤 생성 | 같은 원고 Word·PDF 두 파일 |
+| :---: | :--- | :--- |
+| **사진 번호 찾기** | 마지막 파일명 전체가 plitter 또는 street 접두사·양의 정수·jpg 형식이어야 함 | 공식 ID 대응표 |
+| **잘못된 이름 막기** | 0·앞자리 0·jpg.bak·모르는 ID·같은 번호 중복은 거부 | 실패 원인 보존 |
+| **원래 동작 지키기** | 복사한 준비 코드의 위치·가져오기·번호 해석·원본 해시 표시 네 곳만 변경 | 원본 계약과 별도 복구 계약 |
+| **준비 전후 나누기** | 먼저 코드와 자료를 고정하고, 실제 준비 뒤 파일 목록을 다시 고정 | recovery13.json·prepared.json |
+| **같은 작업 이어 가기** | 한 작업만 실행하고 이전 실패와 새 시도를 resume_of로 연결 | 잠금과 작업 이력 |
+| **보고서 만들기** | 정상 종료와 선택 가중치·세 고정 테스트·복구 계약 확인 뒤 생성 | 같은 원고 Word·PDF 두 파일 |
 
-대응을 확인한 ID는 과거 1,999개, 5차 3,839개이며 겹치는 642개를 한 번만 세면 합집합 5,196개입니다. 이는 새 학습 성능이나 새 사진 다운로드 수가 아닙니다. 과거 사진은 다시 JPEG로 저장하고 최대 2,048로 줄인 것이어서 새 공식 원본과 바이트가 같다는 뜻도 아닙니다.
+대응을 확인한 ID는 과거 1,999개, 5차 3,839개이며 겹치는 642개를 한 번만 세면 합집합 5,196개입니다. 이는 새 학습 성능이나 새 사진 다운로드 수가 아닙니다.
+
+과거 사진은 다시 JPEG로 저장하고 최대 2,048로 줄인 것이어서 새 공식 원본과 바이트가 같다는 뜻도 아닙니다.
 
 먼저 기존 7차 설치와 보존 사진·공식 주석·완성된 캐시가 있는지 확인한 뒤 아래 공통 검증 안내를 따릅니다.
 
@@ -84,9 +89,12 @@ Docker에서는 43개를 통과한 기록이 있습니다.
 </details>
 
 <details>
-<summary>LEVEL 2 · Explorer — 구성과 연결 원리</summary>
+<summary><strong>LEVEL 2 · Explorer — 구성과 연결 원리</strong></summary>
 
 <a id="reading-level-2"></a>
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## LEVEL 2 - Explorer
 
 복구의 핵심은 파일명에서 얻은 ID와 공식 주석의 ID를 연결하고, 그 연결에 사용한 코드까지 고정하는 것입니다.
@@ -96,13 +104,13 @@ Docker에서는 43개를 통과한 기록이 있습니다.
 새 해석기는 경로의 마지막 이름만 완전 매칭하므로 부모 폴더 숫자나 확장자 뒤 글자를 오인하지 않습니다. plitter와 street의 양의 정수 ID만 허용하며 선행 0·중복·공식 주석 간 불일치·모르는 ID는 거부합니다.
 
 | 연결 단계 | 앞 단계에서 받는 것 | 다음 단계에 주는 근거 |
-| --- | --- | --- |
-| 공식 대응 | 보존 파일명·과거 생성 코드·동일 공식 주석 | 과거 1,999·5차 3,839·중복 642·합집합 5,196 ID |
-| 정적 파생 | 보존 7차 준비 코드 | import·ROOT·ID 호출·원본 SHA 표현 네 변화만 있는 실효 코드 |
-| 시작 전 동결 | 실효 코드·resolver·공식 입력·캐시·이전 작업 | source_frozen과 복구 계약 |
-| 준비 후 동결 | 실제 data_manifest와 원래 준비 계약 | 별도 prepared.json과 prepared 상태 |
-| 실행 연결 | 같은 두 후보 계획·원래 worker | 잠금으로 단일 실행, 실패와 resume_of 계보 |
-| 보고서 연결 | 정상 완료·선택 가중치·고정 테스트 | 기본 검증 뒤 복구 검증을 더한 Word·PDF |
+| :---: | :--- | :--- |
+| **공식 대응** | 보존 파일명·과거 생성 코드·동일 공식 주석 | 과거 1,999·5차 3,839·중복 642·합집합 5,196 ID |
+| **정적 파생** | 보존 7차 준비 코드 | import·ROOT·ID 호출·원본 SHA 표현 네 변화만 있는 실효 코드 |
+| **시작 전 동결** | 실효 코드·resolver·공식 입력·캐시·이전 작업 | source_frozen과 복구 계약 |
+| **준비 후 동결** | 실제 data_manifest와 원래 준비 계약 | 별도 prepared.json과 prepared 상태 |
+| **실행 연결** | 같은 두 후보 계획·원래 worker | 잠금으로 단일 실행, 실패와 resume_of 계보 |
+| **보고서 연결** | 정상 완료·선택 가중치·고정 테스트 | 기본 검증 뒤 복구 검증을 더한 Word·PDF |
 
 원래 preparation_sha256은 7차 코드의해 시로 남기고, 실제 실행한 파생 코드와 ID 해석기는 recovery13 계약에 따로 담습니다.
 
@@ -167,9 +175,12 @@ ID 합집합은 공식 대응의 집계입니다.
 </details>
 
 <details>
-<summary>LEVEL 3 · Practitioner — 준비·실행·결과 확인</summary>
+<summary><strong>LEVEL 3 · Practitioner — 준비·실행·결과 확인</strong></summary>
 
 <a id="reading-level-3"></a>
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## LEVEL 3 - Practitioner
 
 재현에는 기존 7차 동결 설치와 보존된 공식 입력·완성 캐시·모델이 필요합니다.
@@ -181,7 +192,7 @@ ID 합집합은 공식 대응의 집계입니다.
 아래 검증 명령은 읽기 검사이며 실제 재개를 지시하는 명령은 아닙니다.
 
 | 순서 | 사용자 확인과 처리 | 성공 조건·거부 시 대응 |
-| --- | --- | --- |
+| :---: | :--- | :--- |
 | 1.<br>소스 확인 | 원본 baseline과 13차 전체 canonical 대조 | import·ROOT·ID 호출·원본 SHA 표현 네 변화 외 차이 거부 |
 | 2.<br>입력 확인 | plitter/street 양의 정수 jpg 전체 이름과 공식 주석 대조 | 선행 0·중복·미확인·출처 불일치 거부, 추정 보정 금지 |
 | 3.<br>시작 전 | 비공개 재개 계획·외부 동결 expected-canonical 준비 | 원래 worker만 지정, start.lock/run.lock 중복 실행 거부 |
@@ -244,21 +255,26 @@ GPU 학습 완료와 최종 성능은 이 검사로 판정할 수 없고 90% 달
 </details>
 
 <details>
-<summary>LEVEL 4 · Advanced — 구현·설계·실패 처리</summary>
+<summary><strong>LEVEL 4 · Advanced — 구현·설계·실패 처리</strong></summary>
 
 <a id="reading-level-4"></a>
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## LEVEL 4 - Advanced
 
-정적 파생 본은 7차 prepare_dataset.py를 보존하고 check_overlay의 전체 텍스트·AST 비교로 변경 범위를 제한합니다. 단순히 정규식 한 줄만 교체했다고 설명하면 ROOT와 원본 SHA 보존 및 실행·보고서 바인딩의 의미를 놓치므로 네 경계와 두 단계 동결을 함께 검토해야 합니다.
+**정적 파생 본은 7차 prepare_dataset.py를 보존하고 check_overlay의 전체 텍스트·AST 비교로 변경 범위를 제한합니다.**
+
+단순히 정규식 한 줄만 교체했다고 설명하면 ROOT와 원본 SHA 보존 및 실행·보고서 바인딩의 의미를 놓치므로 네 경계와 두 단계 동결을 함께 검토해야 합니다.
 
 | 구현 경계 | 구체 동작 | 차단하는 문제 |
-| --- | --- | --- |
-| 파생 네 지점 | legacy_match import 추가·ROOT를 7차로 지정·ID 호출 교체·원본 파일 SHA 명시 | 함수·상수·분할·정규화·주석·공백·개행의 추가 변경 |
-| legacy_match/provenance _map | 마지막 basename을 plitter 또는 street·양의 정수·jpg로 fullmatch 하고 공식 주석 대조 | 부모 경로 숫자·선행 0·확장 자 꼬리·중복·공식 ID 미확인 |
-| _source _binding | 제품 canonical·base/실효/resolver·공식 입력·이전 작업 결합 | 원본 preparation_sha만으로 실효 전체를 검증하는 혼동 |
-| prepare_bound/_prepared _binding | 준비 직후 입력 SHA 재대조, 별도 prepared.json에 manifest·base 계약 SHA 고정 | 준비 전 None을 뒤에 조용히 수정하거나 다른 manifest를 소비 |
-| worker 연결 | 원래 start.lock/run.lock·worker 경로·resume_of·동일 작업 검증 | 중복 준비/학습·다른 시도 메타 삽입·과거 실패 삭제 |
-| report_bridge | 12차 기본 완료 검사 후 validate_recovery·references 재검증, 본문 깊은 복사 보강 | 기존 검증 우회·참조 변조·원문 본문 수정·진행 중 성공 보고서 |
+| :--- | :--- | :--- |
+| **파생 네 지점** | legacy_match import 추가·ROOT를 7차로 지정·ID 호출 교체·원본 파일 SHA 명시 | 함수·상수·분할·정규화·주석·공백·개행의 추가 변경 |
+| **legacy_match/provenance _map** | 마지막 basename을 plitter 또는 street·양의 정수·jpg로 fullmatch 하고 공식 주석 대조 | 부모 경로 숫자·선행 0·확장 자 꼬리·중복·공식 ID 미확인 |
+| **_source _binding** | 제품 canonical·base/실효/resolver·공식 입력·이전 작업 결합 | 원본 preparation_sha만으로 실효 전체를 검증하는 혼동 |
+| **prepare_bound/_prepared _binding** | 준비 직후 입력 SHA 재대조, 별도 prepared.json에 manifest·base 계약 SHA 고정 | 준비 전 None을 뒤에 조용히 수정하거나 다른 manifest를 소비 |
+| **worker 연결** | 원래 start.lock/run.lock·worker 경로·resume_of·동일 작업 검증 | 중복 준비/학습·다른 시도 메타 삽입·과거 실패 삭제 |
+| **report_bridge** | 12차 기본 완료 검사 후 validate_recovery·references 재검증, 본문 깊은 복사 보강 | 기존 검증 우회·참조 변조·원문 본문 수정·진행 중 성공 보고서 |
 
 원장 집계는 prior 1,999, previous_round5 3,839, overlap 642, union 5,196입니다.
 
@@ -276,7 +292,9 @@ GPU 학습 완료와 최종 성능은 이 검사로 판정할 수 없고 90% 달
 
 정상 완료 뒤에만 Word/PDF 두 파일을 새 최종 폴더로 연결합니다.
 
-공개 복제 본에는 원래 자료·모델·계획이 없으며 7차 baseline 16 파일 중 11개 일치·2개 부재·3개 상이를 유지해 설명합니다. 현재 해시로 baseline을 바꾸지 않습니다. 로컬 해시는 같은 권한의 전면 재작성에 대한 서버 인증이 아니고, DMF 문서 병합·롤백은 14차의 별도 적용입니다.
+공개 복제 본에는 원래 자료·모델·계획이 없으며 7차 baseline 16 파일 중 11개 일치·2개 부재·3개 상이를 유지해 설명합니다. 현재 해시로 baseline을 바꾸지 않습니다.
+
+로컬 해시는 같은 권한의 전면 재작성에 대한 서버 인증이 아니고, DMF 문서 병합·롤백은 14차의 별도 적용입니다.
 
 ### 현재 공개 사본의 원본 대조
 
@@ -311,9 +329,12 @@ GPU 학습 완료와 최종 성능은 이 검사로 판정할 수 없고 90% 달
 </details>
 
 <details>
-<summary>LEVEL 5 · Expert — 근거·프로토콜·한계 검토</summary>
+<summary><strong>LEVEL 5 · Expert — 근거·프로토콜·한계 검토</strong></summary>
 
 <a id="reading-level-5"></a>
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## LEVEL 5 - Expert
 
 전문 검토에서는 보존 baseline과 파생 제품 canonical의 역할을 분리합니다. verify_sources는 원본·의존성 해시와 제품 UTF-8/Python·JSON 해석을 검사하고, check_overlay는 import·ROOT·ID 매칭 호출·원본 SHA 표현의 네 텍스트 치환 및 AST 변화만 허용합니다.
@@ -321,13 +342,13 @@ GPU 학습 완료와 최종 성능은 이 검사로 판정할 수 없고 90% 달
 현재 제품 해시를 원본 baseline으로 대체하는 방식은 계약 검증이 아닙니다.
 
 | 대조 대상 | 명세와 근거 | 검증의 경계 |
-| --- | --- | --- |
-| 이름·공식 대응 | 마지막 basename의 plitter/street·[1-9][0-9]*·jpg 완전 매칭, 공식 주석·생성 코드 | 부분 검색·0·선행 0·중복·미확인 ID 거부 |
-| 원장 분 모 | prior 1,999·5차 3,839·overlap 642·union 5,196 | 이미지 바이트 동일성·새 학습 표본 수와 구별 |
-| 시작 전 | source_frozen의 recovery13.json·ID 원장·실효 canonical·공식 입력·부모 작업 SHA | 원본 preparation_sha와 실효/resolver SHA 분리 |
-| 준비 후 | prepare_bound의 입력 재대조와 prepared.json, _prepared _binding/validate_recovery | 최종 manifest·base 계약·job/final·계보 연결 |
-| 실행 | 원래 worker·잠금·resume_of·기존 캐시 해시·동일 두 후보 계획 | max 60/45 epoch·각 6시간, selected/tests 변경 없음 |
-| 보고서 | 기본 완료 계약 후 복구 계약·references·동일 원고 Word/PDF | 실패·진행중 차단, 기존 미완료 문서 보존 |
+| :---: | :--- | :--- |
+| **이름·공식 대응** | 마지막 basename의 plitter/street·[1-9][0-9]*·jpg 완전 매칭, 공식 주석·생성 코드 | 부분 검색·0·선행 0·중복·미확인 ID 거부 |
+| **원장 분 모** | prior 1,999·5차 3,839·overlap 642·union 5,196 | 이미지 바이트 동일성·새 학습 표본 수와 구별 |
+| **시작 전** | source_frozen의 recovery13.json·ID 원장·실효 canonical·공식 입력·부모 작업 SHA | 원본 preparation_sha와 실효/resolver SHA 분리 |
+| **준비 후** | prepare_bound의 입력 재대조와 prepared.json, _prepared _binding/validate_recovery | 최종 manifest·base 계약·job/final·계보 연결 |
+| **실행** | 원래 worker·잠금·resume_of·기존 캐시 해시·동일 두 후보 계획 | max 60/45 epoch·각 6시간, selected/tests 변경 없음 |
+| **보고서** | 기본 완료 계약 후 복구 계약·references·동일 원고 Word/PDF | 실패·진행중 차단, 기존 미완료 문서 보존 |
 
 기록된 43개 검사는 ID·source overlay·캐시·기동·계보·보고서 경계를 검사했습니다.
 
@@ -380,6 +401,8 @@ Windows에서는 Linux 전용 하나를 건너뛰었고 Docker에서는 43개 �
 
 ### 전체 상세와 실행 조건
 
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 13차·기존 실험의 원본 ID 복구와 재개 연결
 
 [13차 폴더](../../13차/) · [설명](../../13차/README.md) · [변경 기록](../../13차/변경기록.md) · [12차와 전체 비교](../comparisons/12-to-13.md)
@@ -390,9 +413,13 @@ Windows에서는 Linux 전용 하나를 건너뛰었고 Docker에서는 43개 �
 
 새 데이터나 후보 실험이 아닙니다.
 
-기존 7차 동결 설치 환경과 로컬 자료·모델 캐시가 필요합니다. 7차 기준 16개 중 공개 원문과 일치하는 것은 13개이며 설계 문서 두 개는 공개 저장소에 없고 테스트 파일 하나는 줄바꿈 바이트가 다릅니다. 공개 저장소만 복제하면 원본 해시 검사가 실패할 수 있고 기준 해시를 갱신해 우회하지 않습니다.
+기존 7차 동결 설치 환경과 로컬 자료·모델 캐시가 필요합니다. 7차 기준 16개 중 공개 원문과 일치하는 것은 13개이며 설계 문서 두 개는 공개 저장소에 없고 테스트 파일 하나는 줄바꿈 바이트가 다릅니다.
 
-Windows 단위 검사 43개 중 Linux 전용 1개가 건너뛰어졌고 Docker에서 43개를 통과했습니다. 보고서 연동은 합성 자료로 검사했습니다. 이는 실제 학습 완료나 성능 달성을 뜻하지 않습니다. 실제 개인 최종 보고서와 저자 설정은 공개하지 않습니다.
+공개 저장소만 복제하면 원본 해시 검사가 실패할 수 있고 기준 해시를 갱신해 우회하지 않습니다.
+
+Windows 단위 검사 43개 중 Linux 전용 1개가 건너뛰어졌고 Docker에서 43개를 통과했습니다. 보고서 연동은 합성 자료로 검사했습니다. 이는 실제 학습 완료나 성능 달성을 뜻하지 않습니다.
+
+실제 개인 최종 보고서와 저자 설정은 공개하지 않습니다.
 
 
 </details>

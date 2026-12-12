@@ -6,6 +6,11 @@
 
 # Illegal Dumping Detection · Level 2 — Explorer
 
-Detection supplies boxes. Tracking connects observations over time so the program can distinguish a brief stop from a longer event.
+<img src="../../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
+
+**Detection supplies boxes.**
+
+Tracking connects observations over time so the program can distinguish a brief stop from a longer event.
 
 [Full project guide](../../README.md) · [Korean level 2](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md)

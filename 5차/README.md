@@ -5,19 +5,23 @@
 <!-- ky-reader:end -->
 
 <a name="-5차-안내"></a>
+
 # 5차 안내
+
+<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 
 <!-- user-levels:start -->
 <details>
-<summary>읽기 수준 선택</summary>
+<summary><strong>읽기 수준 선택</strong></summary>
 
 | 레벨 | 읽는 목적 |
-| --- | --- |
-| [LEVEL 1 - Beginner](../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md) | 목적과 입력·출력을 쉬운 말로 이해하기 |
-| [LEVEL 2 - Explorer](../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md) | 주요 기능과 전체 처리 흐름 살펴보기 |
-| [LEVEL 3 - Practitioner](../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md) | 설정·실행 순서와 결과 확인하기 |
-| [LEVEL 4 - Advanced](../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md) | 구현 선택과 조건·한계 비교하기 |
-| [LEVEL 5 - Expert](../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md) | 세부 근거와 재현 조건 검토하기 |
+| :---: | :--- |
+| **[LEVEL 1 - Beginner](../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md)** | 목적과 입력·출력을 쉬운 말로 이해하기 |
+| **[LEVEL 2 - Explorer](../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md)** | 주요 기능과 전체 처리 흐름 살펴보기 |
+| **[LEVEL 3 - Practitioner](../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md)** | 설정·실행 순서와 결과 확인하기 |
+| **[LEVEL 4 - Advanced](../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md)** | 구현 선택과 조건·한계 비교하기 |
+| **[LEVEL 5 - Expert](../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md)** | 세부 근거와 재현 조건 검토하기 |
 
 </details>
 <!-- user-levels:end -->
@@ -27,13 +31,14 @@
 같은 자료의 연결 안내입니다.
 
 <details>
-<summary>파일·비교 자료</summary>
+<summary><strong>파일·비교 자료</strong></summary>
 
 | 항목 | 결과 |
-| --- | --- |
-| 정밀도 | 52.04% |
-| 재현율 | 53.74% |
-| F1 | 52.88% |
-| mAP50 | 47.48% |
-| mAP50–95 | 32.45% |
+| :---: | ---: |
+| **정밀도** | 52.04% |
+| **재현율** | 53.74% |
+| **F1** | 52.88% |
+| **mAP50** | 47.48% |
+| **mAP50–95** | 32.45% |
+
 </details>

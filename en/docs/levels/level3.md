@@ -6,6 +6,11 @@
 
 # Illegal Dumping Detection · Level 3 — Practitioner
 
-Replay the frames before and after a flag. Check the object track, the person's departure and the elapsed time.
+<img src="../../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
+
+**Replay the frames before and after a flag.**
+
+Check the object track, the person's departure and the elapsed time.
 
 [Full project guide](../../README.md) · [Korean level 3](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md)

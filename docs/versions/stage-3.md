@@ -7,6 +7,7 @@
 <div align="center">
 
 <a name="-최종3차"></a>
+
 # 최 종/3차
 
 데이터 준비, 검증 선택, 고정 테스트, 클린뷰 영상 실행을 분리합니다.
@@ -22,9 +23,12 @@
 프로젝트 전체의 설명은 [LEVEL 1 - Beginner](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md)부터 [LEVEL 5 - Expert](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md)까지 같은 범위로 연결됩니다.
 
 <details open>
-<summary>LEVEL 1 · Beginner — 목적과 동작부터</summary>
+<summary><strong>LEVEL 1 · Beginner — 목적과 동작부터</strong></summary>
 
 <a id="reading-level-1"></a>
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## LEVEL 1 - Beginner
 
 ### LEVEL 1 · 이 자료가 하는 일과 달라진 점
@@ -51,9 +55,13 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 ### LEVEL 1 · 준비하고 확인할 것
 
-선택한 차수의 노트북·requirements·Docker 및 설정을 확인합니다. 데이터셋·학습 가중치·실행 환경은 공개 코드와 별도일 수 있습니다. 이전 차수의 모델을 요구하는 경로는 해당 모델과 계약이 함께 필요합니다.
+**선택한 차수의 노트북·requirements·Docker 및 설정을 확인합니다.**
 
-단일 노트북은 Jupyter에서 설정·데이터·모델 경로를 확인하고 셀 순서를 따릅니다. 모듈화된 차수는 해당 폴더 README의 실행 진입 점과 동결 조건을 따릅니다. 보고서·운영 기록만 있는 묶음은 읽기 자료로 사용합니다.
+데이터셋·학습 가중치·실행 환경은 공개 코드와 별도일 수 있습니다. 이전 차수의 모델을 요구하는 경로는 해당 모델과 계약이 함께 필요합니다.
+
+단일 노트북은 Jupyter에서 설정·데이터·모델 경로를 확인하고 셀 순서를 따릅니다. 모듈화된 차수는 해당 폴더 README의 실행 진입 점과 동결 조건을 따릅니다.
+
+보고서·운영 기록만 있는 묶음은 읽기 자료로 사용합니다.
 
 #### LEVEL 1 · 이 보관본의 의존성 목록
 
@@ -95,7 +103,7 @@ matplotlib
 
 
 <details>
-<summary>함수 역할·기본값·입력 거부 조건의 세부 참조</summary>
+<summary><strong>함수 역할·기본값·입력 거부 조건의 세부 참조</strong></summary>
 
 다음 항목은 이 자료의 Python 소스에 명시된 선언입니다. 전체 분기와 호출 순서는 각 행의 코드 위치에서 이어서 읽을 수 있습니다.
 
@@ -171,7 +179,7 @@ matplotlib
 
 
 | 설정·옵션 | 코드의 선언 |
-| --- | --- |
+| :---: | :--- |
 | [`ROOT_DIR`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EB%8D%B0%EC%9D%B4%ED%84%B0/taco/detector/visualize.py#L25) | `정의=os.path.abspath("../")` |
 
 #### LEVEL 1 · [데이터/taco/download.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EB%8D%B0%EC%9D%B4%ED%84%B0/taco/download.py)
@@ -186,7 +194,7 @@ matplotlib
 
 
 | 설정·옵션 | 코드의 선언 |
-| --- | --- |
+| :---: | :--- |
 | [`ROOT`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/backend.py#L6) | `정의=BASE / 'trash_round3'` |
 | [`APP`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/backend.py#L7) | `정의=ROOT / 'app'` |
 | [`STATE`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/backend.py#L8) | `정의=APP / 'state'` |
@@ -234,7 +242,7 @@ matplotlib
 
 
 | 설정·옵션 | 코드의 선언 |
-| --- | --- |
+| :---: | :--- |
 | [`REF`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/data_pipeline.py#L9) | `정의=ROOT/'data/reference'` |
 | [`FULL`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/data_pipeline.py#L10) | `정의=ROOT/'data/full'` |
 | [`SEED`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/data_pipeline.py#L11) | `정의=20261013` |
@@ -267,7 +275,7 @@ matplotlib
 
 
 | 설정·옵션 | 코드의 선언 |
-| --- | --- |
+| :---: | :--- |
 | [`--prepare`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/finalize_round3.py#L113) | `action='store_true'` |
 | [`SOURCE`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/finalize_round3.py#L4) | `정의=Path(__file__).resolve().parent` |
 | [`DESKTOP`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/finalize_round3.py#L5) | `정의=SOURCE.parents[1]` |
@@ -279,7 +287,7 @@ matplotlib
 
 
 | 설정·옵션 | 코드의 선언 |
-| --- | --- |
+| :---: | :--- |
 | [`SOURCE`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/finish_on_exit.py#L5) | `정의=Path(__file__).resolve().parent` |
 | [`DEST`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/finish_on_exit.py#L6) | `정의=SOURCE.parent` |
 | [`WORK`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/finish_on_exit.py#L7) | `정의=DEST / '_작업' / 'completion_once'` |
@@ -347,7 +355,7 @@ matplotlib
 
 
 | 설정·옵션 | 코드의 선언 |
-| --- | --- |
+| :---: | :--- |
 | [`APP`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/make_report.py#L10) | `정의=Path(__file__).resolve().parent` |
 | [`OUT`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/make_report.py#L11) | `정의=ROOT/'report'` |
 
@@ -360,13 +368,15 @@ matplotlib
 
 ### LEVEL 1 · 결과와 주의할 범위
 
-precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함께 읽습니다. 객체 탐지, 영상 사건 후보, 실제 투기 행위 판단은 다른 평가 대상입니다. 목표 90%와 완료된 시험 성적을 구분합니다.
+**precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함께 읽습니다.**
+
+객체 탐지, 영상 사건 후보, 실제 투기 행위 판단은 다른 평가 대상입니다. 목표 90%와 완료된 시험 성적을 구분합니다.
 
 | 상황 | 확인할 내용 |
-| --- | --- |
-| 학습 또는 화면이 시작되지 않음 | 해당 차수 환경·모델·데이터·설정 경로를 확인합니다.<br>화면 전용 차수는 학습 코드의 대체물이 아닙니다. |
-| 원본 계약 검사 실패 | 원래 코드·설정·자료 해시를 대조합니다.<br>현재 해시로 기준을 바꿔 우회하지 않습니다. |
-| 지표 해석이 어려움 | 검증으로 선택한 정책과 고정 테스트, 기존 시험과 새 출처 외부 시험을 구분합니다. |
+| :--- | :--- |
+| **학습 또는 화면이 시작되지 않음** | 해당 차수 환경·모델·데이터·설정 경로를 확인합니다.<br>화면 전용 차수는 학습 코드의 대체물이 아닙니다. |
+| **원본 계약 검사 실패** | 원래 코드·설정·자료 해시를 대조합니다.<br>현재 해시로 기준을 바꿔 우회하지 않습니다. |
+| **지표 해석이 어려움** | 검증으로 선택한 정책과 고정 테스트, 기존 시험과 새 출처 외부 시험을 구분합니다. |
 
 [자료 폴더](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8) · [직전 비교·자료 범위](../comparisons/2-to-3.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 
@@ -374,9 +384,12 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 </details>
 
 <details>
-<summary>LEVEL 2 · Explorer — 구성과 연결 원리</summary>
+<summary><strong>LEVEL 2 · Explorer — 구성과 연결 원리</strong></summary>
 
 <a id="reading-level-2"></a>
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## LEVEL 2 - Explorer
 
 ### LEVEL 2 · 목적과 구성의 연결
@@ -394,23 +407,27 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 ### LEVEL 2 · 입력에서 출력으로
 
 | 단계 | 내용 |
-| --- | --- |
-| 입력 | 쓰레기 영상·라벨·모델·선택한 차수 설정 |
-| 처리 | 자료 준비·모델/영상 처리·평가 또는 상태 표시 |
-| 출력 | 탐지 후보·평가 지표·화면·보고서 |
+| :---: | :--- |
+| **입력** | 쓰레기 영상·라벨·모델·선택한 차수 설정 |
+| **처리** | 자료 준비·모델/영상 처리·평가 또는 상태 표시 |
+| **출력** | 탐지 후보·평가 지표·화면·보고서 |
 
 입력·처리·출력은 위의 같은 자료 흐름을 다른 단계에서 읽는 기준입니다. 처리 조건과 출력의 의미를 함께 확인합니다.
 
 ### LEVEL 2 · 설정과 처리 순서의 관계
 
-1. 이 묶음이 학습·추론·화면·보고서 중 무엇을 제공하는지 아래 고유 내용을 확인합니다.
+1.
+
+이 묶음이 학습·추론·화면·보고서 중 무엇을 제공하는지 아래 고유 내용을 확인합니다.
 2. 실제 데이터·모델·동결 설정과 보존 소스의 대응을 확인합니다.
 3. 해당 차수의 실행 안내에 따라 처리하거나 이미 생성된 결과를 읽습니다.
 4. 결과의 자료 출처·분할·선택 정책·측정 범위를 함께 확인합니다.
 
 선택한 차수의 노트북·requirements·Docker 및 설정을 확인합니다. 데이터셋·학습 가중치·실행 환경은 공개 코드와 별도일 수 있습니다. 이전 차수의 모델을 요구하는 경로는 해당 모델과 계약이 함께 필요합니다.
 
-단일 노트북은 Jupyter에서 설정·데이터·모델 경로를 확인하고 셀 순서를 따릅니다. 모듈화된 차수는 해당 폴더 README의 실행 진입 점과 동결 조건을 따릅니다. 보고서·운영 기록만 있는 묶음은 읽기 자료로 사용합니다.
+단일 노트북은 Jupyter에서 설정·데이터·모델 경로를 확인하고 셀 순서를 따릅니다. 모듈화된 차수는 해당 폴더 README의 실행 진입 점과 동결 조건을 따릅니다.
+
+보고서·운영 기록만 있는 묶음은 읽기 자료로 사용합니다.
 
 #### LEVEL 2 · 이 보관본의 의존성 목록
 
@@ -452,7 +469,7 @@ matplotlib
 
 
 <details>
-<summary>함수 역할·기본값·입력 거부 조건의 세부 참조</summary>
+<summary><strong>함수 역할·기본값·입력 거부 조건의 세부 참조</strong></summary>
 
 다음 항목은 이 자료의 Python 소스에 명시된 선언입니다. 전체 분기와 호출 순서는 각 행의 코드 위치에서 이어서 읽을 수 있습니다.
 
@@ -528,7 +545,7 @@ matplotlib
 
 
 | 설정·옵션 | 코드의 선언 |
-| --- | --- |
+| :---: | :--- |
 | [`ROOT_DIR`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EB%8D%B0%EC%9D%B4%ED%84%B0/taco/detector/visualize.py#L25) | `정의=os.path.abspath("../")` |
 
 #### LEVEL 2 · [데이터/taco/download.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EB%8D%B0%EC%9D%B4%ED%84%B0/taco/download.py)
@@ -543,7 +560,7 @@ matplotlib
 
 
 | 설정·옵션 | 코드의 선언 |
-| --- | --- |
+| :---: | :--- |
 | [`ROOT`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/backend.py#L6) | `정의=BASE / 'trash_round3'` |
 | [`APP`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/backend.py#L7) | `정의=ROOT / 'app'` |
 | [`STATE`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/backend.py#L8) | `정의=APP / 'state'` |
@@ -591,7 +608,7 @@ matplotlib
 
 
 | 설정·옵션 | 코드의 선언 |
-| --- | --- |
+| :---: | :--- |
 | [`REF`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/data_pipeline.py#L9) | `정의=ROOT/'data/reference'` |
 | [`FULL`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/data_pipeline.py#L10) | `정의=ROOT/'data/full'` |
 | [`SEED`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/data_pipeline.py#L11) | `정의=20261013` |
@@ -624,7 +641,7 @@ matplotlib
 
 
 | 설정·옵션 | 코드의 선언 |
-| --- | --- |
+| :---: | :--- |
 | [`--prepare`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/finalize_round3.py#L113) | `action='store_true'` |
 | [`SOURCE`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/finalize_round3.py#L4) | `정의=Path(__file__).resolve().parent` |
 | [`DESKTOP`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/finalize_round3.py#L5) | `정의=SOURCE.parents[1]` |
@@ -636,7 +653,7 @@ matplotlib
 
 
 | 설정·옵션 | 코드의 선언 |
-| --- | --- |
+| :---: | :--- |
 | [`SOURCE`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/finish_on_exit.py#L5) | `정의=Path(__file__).resolve().parent` |
 | [`DEST`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/finish_on_exit.py#L6) | `정의=SOURCE.parent` |
 | [`WORK`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/finish_on_exit.py#L7) | `정의=DEST / '_작업' / 'completion_once'` |
@@ -704,7 +721,7 @@ matplotlib
 
 
 | 설정·옵션 | 코드의 선언 |
-| --- | --- |
+| :---: | :--- |
 | [`APP`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/make_report.py#L10) | `정의=Path(__file__).resolve().parent` |
 | [`OUT`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/make_report.py#L11) | `정의=ROOT/'report'` |
 
@@ -712,13 +729,15 @@ matplotlib
 
 ### LEVEL 2 · 관측과 해석을 구분하기
 
-precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함께 읽습니다. 객체 탐지, 영상 사건 후보, 실제 투기 행위 판단은 다른 평가 대상입니다. 목표 90%와 완료된 시험 성적을 구분합니다.
+**precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함께 읽습니다.**
+
+객체 탐지, 영상 사건 후보, 실제 투기 행위 판단은 다른 평가 대상입니다. 목표 90%와 완료된 시험 성적을 구분합니다.
 
 | 상황 | 확인할 내용 |
-| --- | --- |
-| 학습 또는 화면이 시작되지 않음 | 해당 차수 환경·모델·데이터·설정 경로를 확인합니다.<br>화면 전용 차수는 학습 코드의 대체물이 아닙니다. |
-| 원본 계약 검사 실패 | 원래 코드·설정·자료 해시를 대조합니다.<br>현재 해시로 기준을 바꿔 우회하지 않습니다. |
-| 지표 해석이 어려움 | 검증으로 선택한 정책과 고정 테스트, 기존 시험과 새 출처 외부 시험을 구분합니다. |
+| :--- | :--- |
+| **학습 또는 화면이 시작되지 않음** | 해당 차수 환경·모델·데이터·설정 경로를 확인합니다.<br>화면 전용 차수는 학습 코드의 대체물이 아닙니다. |
+| **원본 계약 검사 실패** | 원래 코드·설정·자료 해시를 대조합니다.<br>현재 해시로 기준을 바꿔 우회하지 않습니다. |
+| **지표 해석이 어려움** | 검증으로 선택한 정책과 고정 테스트, 기존 시험과 새 출처 외부 시험을 구분합니다. |
 
 [자료 폴더](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8) · [직전 비교·자료 범위](../comparisons/2-to-3.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 
@@ -726,9 +745,12 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 </details>
 
 <details>
-<summary>LEVEL 3 · Practitioner — 준비·실행·결과 확인</summary>
+<summary><strong>LEVEL 3 · Practitioner — 준비·실행·결과 확인</strong></summary>
 
 <a id="reading-level-3"></a>
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## LEVEL 3 - Practitioner
 
 ### LEVEL 3 · 이 차수를 준비하는 범위
@@ -737,7 +759,9 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 선택한 차수의 노트북·requirements·Docker 및 설정을 확인합니다. 데이터셋·학습 가중치·실행 환경은 공개 코드와 별도일 수 있습니다. 이전 차수의 모델을 요구하는 경로는 해당 모델과 계약이 함께 필요합니다.
 
-단일 노트북은 Jupyter에서 설정·데이터·모델 경로를 확인하고 셀 순서를 따릅니다. 모듈화된 차수는 해당 폴더 README의 실행 진입 점과 동결 조건을 따릅니다. 보고서·운영 기록만 있는 묶음은 읽기 자료로 사용합니다.
+단일 노트북은 Jupyter에서 설정·데이터·모델 경로를 확인하고 셀 순서를 따릅니다. 모듈화된 차수는 해당 폴더 README의 실행 진입 점과 동결 조건을 따릅니다.
+
+보고서·운영 기록만 있는 묶음은 읽기 자료로 사용합니다.
 
 #### LEVEL 3 · 이 보관본의 의존성 목록
 
@@ -779,7 +803,7 @@ matplotlib
 
 
 <details>
-<summary>함수 역할·기본값·입력 거부 조건의 세부 참조</summary>
+<summary><strong>함수 역할·기본값·입력 거부 조건의 세부 참조</strong></summary>
 
 다음 항목은 이 자료의 Python 소스에 명시된 선언입니다. 전체 분기와 호출 순서는 각 행의 코드 위치에서 이어서 읽을 수 있습니다.
 
@@ -855,7 +879,7 @@ matplotlib
 
 
 | 설정·옵션 | 코드의 선언 |
-| --- | --- |
+| :---: | :--- |
 | [`ROOT_DIR`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EB%8D%B0%EC%9D%B4%ED%84%B0/taco/detector/visualize.py#L25) | `정의=os.path.abspath("../")` |
 
 #### LEVEL 3 · [데이터/taco/download.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EB%8D%B0%EC%9D%B4%ED%84%B0/taco/download.py)
@@ -870,7 +894,7 @@ matplotlib
 
 
 | 설정·옵션 | 코드의 선언 |
-| --- | --- |
+| :---: | :--- |
 | [`ROOT`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/backend.py#L6) | `정의=BASE / 'trash_round3'` |
 | [`APP`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/backend.py#L7) | `정의=ROOT / 'app'` |
 | [`STATE`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/backend.py#L8) | `정의=APP / 'state'` |
@@ -918,7 +942,7 @@ matplotlib
 
 
 | 설정·옵션 | 코드의 선언 |
-| --- | --- |
+| :---: | :--- |
 | [`REF`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/data_pipeline.py#L9) | `정의=ROOT/'data/reference'` |
 | [`FULL`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/data_pipeline.py#L10) | `정의=ROOT/'data/full'` |
 | [`SEED`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/data_pipeline.py#L11) | `정의=20261013` |
@@ -951,7 +975,7 @@ matplotlib
 
 
 | 설정·옵션 | 코드의 선언 |
-| --- | --- |
+| :---: | :--- |
 | [`--prepare`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/finalize_round3.py#L113) | `action='store_true'` |
 | [`SOURCE`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/finalize_round3.py#L4) | `정의=Path(__file__).resolve().parent` |
 | [`DESKTOP`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/finalize_round3.py#L5) | `정의=SOURCE.parents[1]` |
@@ -963,7 +987,7 @@ matplotlib
 
 
 | 설정·옵션 | 코드의 선언 |
-| --- | --- |
+| :---: | :--- |
 | [`SOURCE`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/finish_on_exit.py#L5) | `정의=Path(__file__).resolve().parent` |
 | [`DEST`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/finish_on_exit.py#L6) | `정의=SOURCE.parent` |
 | [`WORK`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/finish_on_exit.py#L7) | `정의=DEST / '_작업' / 'completion_once'` |
@@ -1031,7 +1055,7 @@ matplotlib
 
 
 | 설정·옵션 | 코드의 선언 |
-| --- | --- |
+| :---: | :--- |
 | [`APP`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/make_report.py#L10) | `정의=Path(__file__).resolve().parent` |
 | [`OUT`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/make_report.py#L11) | `정의=ROOT/'report'` |
 
@@ -1039,26 +1063,30 @@ matplotlib
 
 ### LEVEL 3 · 실제 사용·실험 순서
 
-1. 이 묶음이 학습·추론·화면·보고서 중 무엇을 제공하는지 아래 고유 내용을 확인합니다.
+1.
+
+이 묶음이 학습·추론·화면·보고서 중 무엇을 제공하는지 아래 고유 내용을 확인합니다.
 2. 실제 데이터·모델·동결 설정과 보존 소스의 대응을 확인합니다.
 3. 해당 차수의 실행 안내에 따라 처리하거나 이미 생성된 결과를 읽습니다.
 4. 결과의 자료 출처·분할·선택 정책·측정 범위를 함께 확인합니다.
 
 | 단계 | 내용 |
-| --- | --- |
-| 입력 | 쓰레기 영상·라벨·모델·선택한 차수 설정 |
-| 처리 | 자료 준비·모델/영상 처리·평가 또는 상태 표시 |
-| 출력 | 탐지 후보·평가 지표·화면·보고서 |
+| :---: | :--- |
+| **입력** | 쓰레기 영상·라벨·모델·선택한 차수 설정 |
+| **처리** | 자료 준비·모델/영상 처리·평가 또는 상태 표시 |
+| **출력** | 탐지 후보·평가 지표·화면·보고서 |
 
 ### LEVEL 3 · 결과와 실패를 확인하기
 
-precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함께 읽습니다. 객체 탐지, 영상 사건 후보, 실제 투기 행위 판단은 다른 평가 대상입니다. 목표 90%와 완료된 시험 성적을 구분합니다.
+**precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함께 읽습니다.**
+
+객체 탐지, 영상 사건 후보, 실제 투기 행위 판단은 다른 평가 대상입니다. 목표 90%와 완료된 시험 성적을 구분합니다.
 
 | 상황 | 확인할 내용 |
-| --- | --- |
-| 학습 또는 화면이 시작되지 않음 | 해당 차수 환경·모델·데이터·설정 경로를 확인합니다.<br>화면 전용 차수는 학습 코드의 대체물이 아닙니다. |
-| 원본 계약 검사 실패 | 원래 코드·설정·자료 해시를 대조합니다.<br>현재 해시로 기준을 바꿔 우회하지 않습니다. |
-| 지표 해석이 어려움 | 검증으로 선택한 정책과 고정 테스트, 기존 시험과 새 출처 외부 시험을 구분합니다. |
+| :--- | :--- |
+| **학습 또는 화면이 시작되지 않음** | 해당 차수 환경·모델·데이터·설정 경로를 확인합니다.<br>화면 전용 차수는 학습 코드의 대체물이 아닙니다. |
+| **원본 계약 검사 실패** | 원래 코드·설정·자료 해시를 대조합니다.<br>현재 해시로 기준을 바꿔 우회하지 않습니다. |
+| **지표 해석이 어려움** | 검증으로 선택한 정책과 고정 테스트, 기존 시험과 새 출처 외부 시험을 구분합니다. |
 
 ### LEVEL 3 · 실행 전 대조할 차수 조건
 
@@ -1076,9 +1104,12 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 </details>
 
 <details>
-<summary>LEVEL 4 · Advanced — 구현·설계·실패 처리</summary>
+<summary><strong>LEVEL 4 · Advanced — 구현·설계·실패 처리</strong></summary>
 
 <a id="reading-level-4"></a>
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## LEVEL 4 - Advanced
 
 ### LEVEL 4 · 설계 의도와 검토 경계
@@ -1133,16 +1164,20 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 
 | 단계 | 내용 |
-| --- | --- |
-| 입력 | 쓰레기 영상·라벨·모델·선택한 차수 설정 |
-| 처리 | 자료 준비·모델/영상 처리·평가 또는 상태 표시 |
-| 출력 | 탐지 후보·평가 지표·화면·보고서 |
+| :---: | :--- |
+| **입력** | 쓰레기 영상·라벨·모델·선택한 차수 설정 |
+| **처리** | 자료 준비·모델/영상 처리·평가 또는 상태 표시 |
+| **출력** | 탐지 후보·평가 지표·화면·보고서 |
 
 ### LEVEL 4 · 조건·변경·결과를 함께 검토하기
 
-선택한 차수의 노트북·requirements·Docker 및 설정을 확인합니다. 데이터셋·학습 가중치·실행 환경은 공개 코드와 별도일 수 있습니다. 이전 차수의 모델을 요구하는 경로는 해당 모델과 계약이 함께 필요합니다.
+**선택한 차수의 노트북·requirements·Docker 및 설정을 확인합니다.**
 
-단일 노트북은 Jupyter에서 설정·데이터·모델 경로를 확인하고 셀 순서를 따릅니다. 모듈화된 차수는 해당 폴더 README의 실행 진입 점과 동결 조건을 따릅니다. 보고서·운영 기록만 있는 묶음은 읽기 자료로 사용합니다.
+데이터셋·학습 가중치·실행 환경은 공개 코드와 별도일 수 있습니다. 이전 차수의 모델을 요구하는 경로는 해당 모델과 계약이 함께 필요합니다.
+
+단일 노트북은 Jupyter에서 설정·데이터·모델 경로를 확인하고 셀 순서를 따릅니다. 모듈화된 차수는 해당 폴더 README의 실행 진입 점과 동결 조건을 따릅니다.
+
+보고서·운영 기록만 있는 묶음은 읽기 자료로 사용합니다.
 
 #### LEVEL 4 · 이 보관본의 의존성 목록
 
@@ -1184,7 +1219,7 @@ matplotlib
 
 
 <details>
-<summary>함수 역할·기본값·입력 거부 조건의 세부 참조</summary>
+<summary><strong>함수 역할·기본값·입력 거부 조건의 세부 참조</strong></summary>
 
 다음 항목은 이 자료의 Python 소스에 명시된 선언입니다. 전체 분기와 호출 순서는 각 행의 코드 위치에서 이어서 읽을 수 있습니다.
 
@@ -1260,7 +1295,7 @@ matplotlib
 
 
 | 설정·옵션 | 코드의 선언 |
-| --- | --- |
+| :---: | :--- |
 | [`ROOT_DIR`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EB%8D%B0%EC%9D%B4%ED%84%B0/taco/detector/visualize.py#L25) | `정의=os.path.abspath("../")` |
 
 #### LEVEL 4 · [데이터/taco/download.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EB%8D%B0%EC%9D%B4%ED%84%B0/taco/download.py)
@@ -1275,7 +1310,7 @@ matplotlib
 
 
 | 설정·옵션 | 코드의 선언 |
-| --- | --- |
+| :---: | :--- |
 | [`ROOT`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/backend.py#L6) | `정의=BASE / 'trash_round3'` |
 | [`APP`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/backend.py#L7) | `정의=ROOT / 'app'` |
 | [`STATE`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/backend.py#L8) | `정의=APP / 'state'` |
@@ -1323,7 +1358,7 @@ matplotlib
 
 
 | 설정·옵션 | 코드의 선언 |
-| --- | --- |
+| :---: | :--- |
 | [`REF`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/data_pipeline.py#L9) | `정의=ROOT/'data/reference'` |
 | [`FULL`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/data_pipeline.py#L10) | `정의=ROOT/'data/full'` |
 | [`SEED`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/data_pipeline.py#L11) | `정의=20261013` |
@@ -1356,7 +1391,7 @@ matplotlib
 
 
 | 설정·옵션 | 코드의 선언 |
-| --- | --- |
+| :---: | :--- |
 | [`--prepare`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/finalize_round3.py#L113) | `action='store_true'` |
 | [`SOURCE`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/finalize_round3.py#L4) | `정의=Path(__file__).resolve().parent` |
 | [`DESKTOP`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/finalize_round3.py#L5) | `정의=SOURCE.parents[1]` |
@@ -1368,7 +1403,7 @@ matplotlib
 
 
 | 설정·옵션 | 코드의 선언 |
-| --- | --- |
+| :---: | :--- |
 | [`SOURCE`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/finish_on_exit.py#L5) | `정의=Path(__file__).resolve().parent` |
 | [`DEST`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/finish_on_exit.py#L6) | `정의=SOURCE.parent` |
 | [`WORK`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/finish_on_exit.py#L7) | `정의=DEST / '_작업' / 'completion_once'` |
@@ -1436,23 +1471,27 @@ matplotlib
 
 
 | 설정·옵션 | 코드의 선언 |
-| --- | --- |
+| :---: | :--- |
 | [`APP`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/make_report.py#L10) | `정의=Path(__file__).resolve().parent` |
 | [`OUT`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/make_report.py#L11) | `정의=ROOT/'report'` |
 
 </details>
 
-precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함께 읽습니다. 객체 탐지, 영상 사건 후보, 실제 투기 행위 판단은 다른 평가 대상입니다. 목표 90%와 완료된 시험 성적을 구분합니다.
+precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함께 읽습니다. 객체 탐지, 영상 사건 후보, 실제 투기 행위 판단은 다른 평가 대상입니다.
+
+목표 90%와 완료된 시험 성적을 구분합니다.
 
 | 상황 | 확인할 내용 |
-| --- | --- |
-| 학습 또는 화면이 시작되지 않음 | 해당 차수 환경·모델·데이터·설정 경로를 확인합니다.<br>화면 전용 차수는 학습 코드의 대체물이 아닙니다. |
-| 원본 계약 검사 실패 | 원래 코드·설정·자료 해시를 대조합니다.<br>현재 해시로 기준을 바꿔 우회하지 않습니다. |
-| 지표 해석이 어려움 | 검증으로 선택한 정책과 고정 테스트, 기존 시험과 새 출처 외부 시험을 구분합니다. |
+| :--- | :--- |
+| **학습 또는 화면이 시작되지 않음** | 해당 차수 환경·모델·데이터·설정 경로를 확인합니다.<br>화면 전용 차수는 학습 코드의 대체물이 아닙니다. |
+| **원본 계약 검사 실패** | 원래 코드·설정·자료 해시를 대조합니다.<br>현재 해시로 기준을 바꿔 우회하지 않습니다. |
+| **지표 해석이 어려움** | 검증으로 선택한 정책과 고정 테스트, 기존 시험과 새 출처 외부 시험을 구분합니다. |
 
 ### LEVEL 4 · 재현과 전체 비교
 
-1. 이 묶음이 학습·추론·화면·보고서 중 무엇을 제공하는지 아래 고유 내용을 확인합니다.
+1.
+
+이 묶음이 학습·추론·화면·보고서 중 무엇을 제공하는지 아래 고유 내용을 확인합니다.
 2. 실제 데이터·모델·동결 설정과 보존 소스의 대응을 확인합니다.
 3. 해당 차수의 실행 안내에 따라 처리하거나 이미 생성된 결과를 읽습니다.
 4. 결과의 자료 출처·분할·선택 정책·측정 범위를 함께 확인합니다.
@@ -1464,9 +1503,12 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 </details>
 
 <details>
-<summary>LEVEL 5 · Expert — 근거·프로토콜·한계 검토</summary>
+<summary><strong>LEVEL 5 · Expert — 근거·프로토콜·한계 검토</strong></summary>
 
 <a id="reading-level-5"></a>
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## LEVEL 5 - Expert
 
 기존의 전체 설명·표·코드·함수 참조·파일별 비교는 아래에 그대로 이어집니다. [자료 폴더](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8) · [직전 비교·자료 범위](../comparisons/2-to-3.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
@@ -1476,6 +1518,9 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 [프로젝트](../../README.md) · [전체 차수](../REVISION_INDEX.md) · [원본 자료](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8) · [← 이전: 2차](stage-2.md) · [다음: 최종/4차 →](stage-4.md)
 
 <a name="-목적과-이-차수의-역할"></a>
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 목적과 이 차수의 역할
 
 데이터 준비, 검증 선택, 고정 테스트, 클린뷰 영상 실행을 분리합니다.
@@ -1483,6 +1528,9 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 <a name="features"></a>
 
 <a name="-핵심-기능과-보존-범위"></a>
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 핵심 기능과 보존 범위
 
 **항목:** 1
@@ -1505,20 +1553,28 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 
 <a name="-입력처리출력"></a>
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 입력·처리·출력
 
 | 단계 | 내용 |
-| --- | --- |
-| 입력 | 쓰레기 영상·라벨·모델·선택한 차수 설정 |
-| 처리 | 자료 준비·모델/영상 처리·평가 또는 상태 표시 |
-| 출력 | 탐지 후보·평가 지표·화면·보고서 |
+| :---: | :--- |
+| **입력** | 쓰레기 영상·라벨·모델·선택한 차수 설정 |
+| **처리** | 자료 준비·모델/영상 처리·평가 또는 상태 표시 |
+| **출력** | 탐지 후보·평가 지표·화면·보고서 |
 
 <a name="usage"></a>
 
 <a name="️-화면과-사용-흐름"></a>
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 화면과 사용 흐름
 
-1. 이 묶음이 학습·추론·화면·보고서 중 무엇을 제공하는지 아래 고유 내용을 확인합니다.
+1.
+
+이 묶음이 학습·추론·화면·보고서 중 무엇을 제공하는지 아래 고유 내용을 확인합니다.
 2. 실제 데이터·모델·동결 설정과 보존 소스의 대응을 확인합니다.
 3. 해당 차수의 실행 안내에 따라 처리하거나 이미 생성된 결과를 읽습니다.
 4. 결과의 자료 출처·분할·선택 정책·측정 범위를 함께 확인합니다.
@@ -1526,22 +1582,28 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 <a name="structure"></a>
 
 <a name="-실제-자료-구성"></a>
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 실제 자료 구성
 
 | 경로 | 자료 종류 |
-| --- | --- |
-| [_작업/](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/_%EC%9E%91%EC%97%85) | 하위 자료 폴더 |
-| [데이터/](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EB%8D%B0%EC%9D%B4%ED%84%B0) | 하위 자료 폴더 |
-| [실행기록/](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EC%8B%A4%ED%96%89%EA%B8%B0%EB%A1%9D) | 하위 자료 폴더 |
-| [실험기록/](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EC%8B%A4%ED%97%98%EA%B8%B0%EB%A1%9D) | 하위 자료 폴더 |
-| [실험설정/](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EC%8B%A4%ED%97%98%EC%84%A4%EC%A0%95) | 하위 자료 폴더 |
-| [출처/](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EC%B6%9C%EC%B2%98) | 하위 자료 폴더 |
-| [클린뷰/](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0) | 하위 자료 폴더 |
-| [README.md](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/README.md) | MD 파일 |
-| [결과저장.json](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EA%B2%B0%EA%B3%BC%EC%A0%80%EC%9E%A5.json) | JSON 파일 |
-| [저장현황.txt](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EC%A0%80%EC%9E%A5%ED%98%84%ED%99%A9.txt) | TXT 파일 |
+| :---: | :--- |
+| **[_작업/](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/_%EC%9E%91%EC%97%85)** | 하위 자료 폴더 |
+| **[데이터/](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EB%8D%B0%EC%9D%B4%ED%84%B0)** | 하위 자료 폴더 |
+| **[실행기록/](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EC%8B%A4%ED%96%89%EA%B8%B0%EB%A1%9D)** | 하위 자료 폴더 |
+| **[실험기록/](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EC%8B%A4%ED%97%98%EA%B8%B0%EB%A1%9D)** | 하위 자료 폴더 |
+| **[실험설정/](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EC%8B%A4%ED%97%98%EC%84%A4%EC%A0%95)** | 하위 자료 폴더 |
+| **[출처/](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EC%B6%9C%EC%B2%98)** | 하위 자료 폴더 |
+| **[클린뷰/](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0)** | 하위 자료 폴더 |
+| **[README.md](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/README.md)** | MD 파일 |
+| **[결과저장.json](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EA%B2%B0%EA%B3%BC%EC%A0%80%EC%9E%A5.json)** | JSON 파일 |
+| **[저장현황.txt](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EC%A0%80%EC%9E%A5%ED%98%84%ED%99%A9.txt)** | TXT 파일 |
 
 <a name="-주요-모듈과-코드-읽기"></a>
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 주요 모듈과 코드 읽기
 
 **파일:** [클린뷰/data_pipeline.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/data_pipeline.py)
@@ -1584,13 +1646,21 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 <a name="setup"></a>
 
 <a name="-설치-환경과-실행사용법"></a>
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 설치 환경과 실행·사용법
 
-선택한 차수의 노트북·requirements·Docker 및 설정을 확인합니다. 데이터셋·학습 가중치·실행 환경은 공개 코드와 별도일 수 있습니다. 이전 차수의 모델을 요구하는 경로는 해당 모델과 계약이 함께 필요합니다.
+**선택한 차수의 노트북·requirements·Docker 및 설정을 확인합니다.**
 
-단일 노트북은 Jupyter에서 설정·데이터·모델 경로를 확인하고 셀 순서를 따릅니다. 모듈화된 차수는 해당 폴더 README의 실행 진입 점과 동결 조건을 따릅니다. 보고서·운영 기록만 있는 묶음은 읽기 자료로 사용합니다.
+데이터셋·학습 가중치·실행 환경은 공개 코드와 별도일 수 있습니다. 이전 차수의 모델을 요구하는 경로는 해당 모델과 계약이 함께 필요합니다.
+
+단일 노트북은 Jupyter에서 설정·데이터·모델 경로를 확인하고 셀 순서를 따릅니다. 모듈화된 차수는 해당 폴더 README의 실행 진입 점과 동결 조건을 따릅니다.
+
+보고서·운영 기록만 있는 묶음은 읽기 자료로 사용합니다.
 
 <a name="-이-보관본의-의존성-목록"></a>
+
 ### 이 보관본의 의존성 목록
 
 [클린뷰/requirements-docker.txt](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/requirements-docker.txt)의 실제 항목입니다. 외부 실행 도구와 GPU 드라이버는 별도로 준비합니다.
@@ -1605,6 +1675,7 @@ matplotlib
 ```
 
 <a name="️-소스에서-제공하는-cli-옵션"></a>
+
 ### 소스에서 제공하는 CLI 옵션
 
 **진입 소스:** [finalize_round3.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/finalize_round3.py)
@@ -1632,7 +1703,7 @@ matplotlib
 
 
 <details>
-<summary>함수 역할·기본값·입력 거부 조건의 세부 참조</summary>
+<summary><strong>함수 역할·기본값·입력 거부 조건의 세부 참조</strong></summary>
 
 다음 항목은 이 자료의 Python 소스에 명시된 선언입니다. 전체 분기와 호출 순서는 각 행의 코드 위치에서 이어서 읽을 수 있습니다.
 
@@ -1708,7 +1779,7 @@ matplotlib
 
 
 | 설정·옵션 | 코드의 선언 |
-| --- | --- |
+| :---: | :--- |
 | [`ROOT_DIR`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EB%8D%B0%EC%9D%B4%ED%84%B0/taco/detector/visualize.py#L25) | `정의=os.path.abspath("../")` |
 
 ### [데이터/taco/download.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EB%8D%B0%EC%9D%B4%ED%84%B0/taco/download.py)
@@ -1723,7 +1794,7 @@ matplotlib
 
 
 | 설정·옵션 | 코드의 선언 |
-| --- | --- |
+| :---: | :--- |
 | [`ROOT`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/backend.py#L6) | `정의=BASE / 'trash_round3'` |
 | [`APP`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/backend.py#L7) | `정의=ROOT / 'app'` |
 | [`STATE`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/backend.py#L8) | `정의=APP / 'state'` |
@@ -1771,7 +1842,7 @@ matplotlib
 
 
 | 설정·옵션 | 코드의 선언 |
-| --- | --- |
+| :---: | :--- |
 | [`REF`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/data_pipeline.py#L9) | `정의=ROOT/'data/reference'` |
 | [`FULL`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/data_pipeline.py#L10) | `정의=ROOT/'data/full'` |
 | [`SEED`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/data_pipeline.py#L11) | `정의=20261013` |
@@ -1804,7 +1875,7 @@ matplotlib
 
 
 | 설정·옵션 | 코드의 선언 |
-| --- | --- |
+| :---: | :--- |
 | [`--prepare`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/finalize_round3.py#L113) | `action='store_true'` |
 | [`SOURCE`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/finalize_round3.py#L4) | `정의=Path(__file__).resolve().parent` |
 | [`DESKTOP`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/finalize_round3.py#L5) | `정의=SOURCE.parents[1]` |
@@ -1816,7 +1887,7 @@ matplotlib
 
 
 | 설정·옵션 | 코드의 선언 |
-| --- | --- |
+| :---: | :--- |
 | [`SOURCE`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/finish_on_exit.py#L5) | `정의=Path(__file__).resolve().parent` |
 | [`DEST`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/finish_on_exit.py#L6) | `정의=SOURCE.parent` |
 | [`WORK`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/finish_on_exit.py#L7) | `정의=DEST / '_작업' / 'completion_once'` |
@@ -1884,7 +1955,7 @@ matplotlib
 
 
 | 설정·옵션 | 코드의 선언 |
-| --- | --- |
+| :---: | :--- |
 | [`APP`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/make_report.py#L10) | `정의=Path(__file__).resolve().parent` |
 | [`OUT`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/make_report.py#L11) | `정의=ROOT/'report'` |
 
@@ -1893,22 +1964,33 @@ matplotlib
 <a name="results"></a>
 
 <a name="-처리-결과와-출력-읽기"></a>
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 처리 결과와 출력 읽기
 
-precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함께 읽습니다. 객체 탐지, 영상 사건 후보, 실제 투기 행위 판단은 다른 평가 대상입니다. 목표 90%와 완료된 시험 성적을 구분합니다.
+**precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함께 읽습니다.**
+
+객체 탐지, 영상 사건 후보, 실제 투기 행위 판단은 다른 평가 대상입니다. 목표 90%와 완료된 시험 성적을 구분합니다.
 
 <a name="️-제약과-문제-해결"></a>
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 제약과 문제 해결
 
 | 상황 | 확인할 내용 |
-| --- | --- |
-| 학습 또는 화면이 시작되지 않음 | 해당 차수 환경·모델·데이터·설정 경로를 확인합니다.<br>화면 전용 차수는 학습 코드의 대체물이 아닙니다. |
-| 원본 계약 검사 실패 | 원래 코드·설정·자료 해시를 대조합니다.<br>현재 해시로 기준을 바꿔 우회하지 않습니다. |
-| 지표 해석이 어려움 | 검증으로 선택한 정책과 고정 테스트, 기존 시험과 새 출처 외부 시험을 구분합니다. |
+| :--- | :--- |
+| **학습 또는 화면이 시작되지 않음** | 해당 차수 환경·모델·데이터·설정 경로를 확인합니다.<br>화면 전용 차수는 학습 코드의 대체물이 아닙니다. |
+| **원본 계약 검사 실패** | 원래 코드·설정·자료 해시를 대조합니다.<br>현재 해시로 기준을 바꿔 우회하지 않습니다. |
+| **지표 해석이 어려움** | 검증으로 선택한 정책과 고정 테스트, 기존 시험과 새 출처 외부 시험을 구분합니다. |
 
 <a name="changes"></a>
 
 <a name="-직전-자료와-전체-비교"></a>
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 직전 자료와 전체 비교
 
 2차에서 최종/3차로 이어지는 실제 파일 비교입니다.

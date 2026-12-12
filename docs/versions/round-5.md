@@ -7,9 +7,12 @@
 <div align="center">
 
 <a name="-5차"></a>
+
 # 5차
 
-대시보드와 독립 실행 빌드, 데이터 준비·학습·평가 코드 및 검사를 보관합니다. 기존 테스트 150장은 이미 사용한 벤치마크이며 새로운 독립 평가가 아닙니다. 기존 보고서와 평가 조건이 달라 단순 개선률로 해석하지 않습니다.
+**대시보드와 독립 실행 빌드, 데이터 준비·학습·평가 코드 및 검사를 보관합니다.**
+
+기존 테스트 150장은 이미 사용한 벤치마크이며 새로운 독립 평가가 아닙니다. 기존 보고서와 평가 조건이 달라 단순 개선률로 해석하지 않습니다.
 
 **기술 분류:** 컴퓨터 비전 · Python · 객체 탐지·실험 자료
 
@@ -22,18 +25,25 @@
 프로젝트 전체의 설명은 [LEVEL 1 - Beginner](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md)부터 [LEVEL 5 - Expert](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md)까지 같은 범위로 연결됩니다.
 
 <details open>
-<summary>LEVEL 1 · Beginner — 목적과 동작부터</summary>
+<summary><strong>LEVEL 1 · Beginner — 목적과 동작부터</strong></summary>
 
 <a id="reading-level-1"></a>
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## LEVEL 1 - Beginner
 
 ### LEVEL 1 · 이 자료가 하는 일과 달라진 점
 
-대시보드와 독립 실행 빌드, 데이터 준비·학습·평가 코드 및 검사를 보관합니다. 기존 테스트 150장은 이미 사용한 벤치마크이며 새로운 독립 평가가 아닙니다. 기존 보고서와 평가 조건이 달라 단순 개선률로 해석하지 않습니다.
+**대시보드와 독립 실행 빌드, 데이터 준비·학습·평가 코드 및 검사를 보관합니다.**
+
+기존 테스트 150장은 이미 사용한 벤치마크이며 새로운 독립 평가가 아닙니다. 기존 보고서와 평가 조건이 달라 단순 개선률로 해석하지 않습니다.
 
 ### LEVEL 1 · 실제 동작을 따라 읽기
 
-대시보드와 독립 실행 빌드, 데이터 준비·학습·평가 코드 및 검사를 보관합니다. 기존 테스트 150장은 이미 사용한 벤치마크이며 새로운 독립 평가가 아닙니다. 기존 보고서와 평가 조건이 달라 단순 개선률로 해석하지 않습니다.
+**대시보드와 독립 실행 빌드, 데이터 준비·학습·평가 코드 및 검사를 보관합니다.**
+
+기존 테스트 150장은 이미 사용한 벤치마크이며 새로운 독립 평가가 아닙니다. 기존 보고서와 평가 조건이 달라 단순 개선률로 해석하지 않습니다.
 
 CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입니다.
 
@@ -45,25 +55,29 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 ### LEVEL 1 · 준비하고 확인할 것
 
-선택한 차수의 노트북·requirements·Docker 및 설정을 확인합니다. 데이터셋·학습 가중치·실행 환경은 공개 코드와 별도일 수 있습니다. 이전 차수의 모델을 요구하는 경로는 해당 모델과 계약이 함께 필요합니다.
+**선택한 차수의 노트북·requirements·Docker 및 설정을 확인합니다.**
 
-단일 노트북은 Jupyter에서 설정·데이터·모델 경로를 확인하고 셀 순서를 따릅니다. 모듈화된 차수는 해당 폴더 README의 실행 진입 점과 동결 조건을 따릅니다. 보고서·운영 기록만 있는 묶음은 읽기 자료로 사용합니다.
+데이터셋·학습 가중치·실행 환경은 공개 코드와 별도일 수 있습니다. 이전 차수의 모델을 요구하는 경로는 해당 모델과 계약이 함께 필요합니다.
+
+단일 노트북은 Jupyter에서 설정·데이터·모델 경로를 확인하고 셀 순서를 따릅니다. 모듈화된 차수는 해당 폴더 README의 실행 진입 점과 동결 조건을 따릅니다.
+
+보고서·운영 기록만 있는 묶음은 읽기 자료로 사용합니다.
 
 #### LEVEL 1 · 소스에서 제공하는 CLI 옵션
 
 | 진입 소스 | 정의된 옵션 이름 |
-| --- | --- |
-| [build_exe.py](../../5%EC%B0%A8/build_exe.py) | `--build` |
-| [gpu_worker.py](../../5%EC%B0%A8/gpu_worker.py) | `--action`, `--params`, `--worker` |
-| [launcher.py](../../5%EC%B0%A8/launcher.py) | `--no-browser`, `--port`, `--self-test`, `--hidden` |
-| [pipeline.py](../../5%EC%B0%A8/pipeline.py) | `--action`, `--params` |
-| [prepare_training.py](../../5%EC%B0%A8/prepare_training.py) | `--prepare` |
+| :--- | :--- |
+| **[build_exe.py](../../5%EC%B0%A8/build_exe.py)** | `--build` |
+| **[gpu_worker.py](../../5%EC%B0%A8/gpu_worker.py)** | `--action`, `--params`, `--worker` |
+| **[launcher.py](../../5%EC%B0%A8/launcher.py)** | `--no-browser`, `--port`, `--self-test`, `--hidden` |
+| **[pipeline.py](../../5%EC%B0%A8/pipeline.py)** | `--action`, `--params` |
+| **[prepare_training.py](../../5%EC%B0%A8/prepare_training.py)** | `--prepare` |
 
 각 옵션의 기본 값·필수값·부작용은 해당 main과 인자 정의를 함께 확인합니다.
 
 
 <details>
-<summary>함수 역할·기본값·입력 거부 조건의 세부 참조</summary>
+<summary><strong>함수 역할·기본값·입력 거부 조건의 세부 참조</strong></summary>
 
 다음 항목은 이 자료의 Python 소스에 명시된 선언입니다. 전체 분기와 호출 순서는 각 행의 코드 위치에서 이어서 읽을 수 있습니다.
 
@@ -71,11 +85,11 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 
 | 설정·옵션 | 코드의 선언 |
-| --- | --- |
+| :---: | :--- |
 | [`--build`](../../5%EC%B0%A8/build_exe.py#L13) | `action='store_true'; help='확인만 하지 않고 실제 EXE를 빌드합니다.'` |
 
 | 거부 조건 | 오류 메시지 |
-| --- | --- |
+| :--- | :--- |
 | [`not available`](../../5%EC%B0%A8/build_exe.py#L19) | 빌드하려면 별도로 PyInstaller를 준비해야 합니다.<br>자동 설치하지 않습니다. |
 
 #### LEVEL 1 · [dashboard.py](../../5%EC%B0%A8/dashboard.py)
@@ -252,14 +266,14 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 
 | 설정·옵션 | 코드의 선언 |
-| --- | --- |
+| :---: | :--- |
 | [`--no-browser`](../../5%EC%B0%A8/launcher.py#L55) | `action='store_true'` |
 | [`--port`](../../5%EC%B0%A8/launcher.py#L56) | `type=int; default=0` |
 | [`--self-test`](../../5%EC%B0%A8/launcher.py#L57) | `action='store_true'` |
 | [`--hidden`](../../5%EC%B0%A8/launcher.py#L58) | `action='store_true'` |
 
 | 거부 조건 | 오류 메시지 |
-| --- | --- |
+| :--- | :--- |
 | [`response.status != 200`](../../5%EC%B0%A8/launcher.py#L20) | 루프백 상태 검사에 실패했습니다. |
 
 #### LEVEL 1 · [pipeline.py](../../5%EC%B0%A8/pipeline.py)
@@ -335,7 +349,7 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 
 | 설정·옵션 | 코드의 선언 |
-| --- | --- |
+| :---: | :--- |
 | [`--prepare`](../../5%EC%B0%A8/prepare_training.py#L552) | `action="store_true"; required=True` |
 | [`ROOT`](../../5%EC%B0%A8/prepare_training.py#L22) | `정의=Path(__file__).resolve().parent` |
 | [`ARCHIVE`](../../5%EC%B0%A8/prepare_training.py#L23) | `정의=ROOT.parent / "이전 도커 실험/3차실험/trash_round3"` |
@@ -532,13 +546,15 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 ### LEVEL 1 · 결과와 주의할 범위
 
-precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함께 읽습니다. 객체 탐지, 영상 사건 후보, 실제 투기 행위 판단은 다른 평가 대상입니다. 목표 90%와 완료된 시험 성적을 구분합니다.
+**precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함께 읽습니다.**
+
+객체 탐지, 영상 사건 후보, 실제 투기 행위 판단은 다른 평가 대상입니다. 목표 90%와 완료된 시험 성적을 구분합니다.
 
 | 상황 | 확인할 내용 |
-| --- | --- |
-| 학습 또는 화면이 시작되지 않음 | 해당 차수 환경·모델·데이터·설정 경로를 확인합니다.<br>화면 전용 차수는 학습 코드의 대체물이 아닙니다. |
-| 원본 계약 검사 실패 | 원래 코드·설정·자료 해시를 대조합니다.<br>현재 해시로 기준을 바꿔 우회하지 않습니다. |
-| 지표 해석이 어려움 | 검증으로 선택한 정책과 고정 테스트, 기존 시험과 새 출처 외부 시험을 구분합니다. |
+| :--- | :--- |
+| **학습 또는 화면이 시작되지 않음** | 해당 차수 환경·모델·데이터·설정 경로를 확인합니다.<br>화면 전용 차수는 학습 코드의 대체물이 아닙니다. |
+| **원본 계약 검사 실패** | 원래 코드·설정·자료 해시를 대조합니다.<br>현재 해시로 기준을 바꿔 우회하지 않습니다. |
+| **지표 해석이 어려움** | 검증으로 선택한 정책과 고정 테스트, 기존 시험과 새 출처 외부 시험을 구분합니다. |
 
 [자료 폴더](../../5%EC%B0%A8) · [직전 비교·자료 범위](../comparisons/final-to-5.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 
@@ -546,53 +562,62 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 </details>
 
 <details>
-<summary>LEVEL 2 · Explorer — 구성과 연결 원리</summary>
+<summary><strong>LEVEL 2 · Explorer — 구성과 연결 원리</strong></summary>
 
 <a id="reading-level-2"></a>
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## LEVEL 2 - Explorer
 
 ### LEVEL 2 · 목적과 구성의 연결
 
-대시보드와 독립 실행 빌드, 데이터 준비·학습·평가 코드 및 검사를 보관합니다. 기존 테스트 150장은 이미 사용한 벤치마크이며 새로운 독립 평가가 아닙니다. 기존 보고서와 평가 조건이 달라 단순 개선률로 해석하지 않습니다.
+**대시보드와 독립 실행 빌드, 데이터 준비·학습·평가 코드 및 검사를 보관합니다.**
+
+기존 테스트 150장은 이미 사용한 벤치마크이며 새로운 독립 평가가 아닙니다. 기존 보고서와 평가 조건이 달라 단순 개선률로 해석하지 않습니다.
 
 대시보드와 독립 실행 빌드, 데이터 준비·학습·평가 코드 및 검사를 보관합니다. 기존 테스트 150장은 이미 사용한 벤치마크이며 새로운 독립 평가가 아닙니다. 기존 보고서와 평가 조건이 달라 단순 개선률로 해석하지 않습니다.
 
 ### LEVEL 2 · 입력에서 출력으로
 
 | 단계 | 내용 |
-| --- | --- |
-| 입력 | 쓰레기 영상·라벨·모델·선택한 차수 설정 |
-| 처리 | 자료 준비·모델/영상 처리·평가 또는 상태 표시 |
-| 출력 | 탐지 후보·평가 지표·화면·보고서 |
+| :---: | :--- |
+| **입력** | 쓰레기 영상·라벨·모델·선택한 차수 설정 |
+| **처리** | 자료 준비·모델/영상 처리·평가 또는 상태 표시 |
+| **출력** | 탐지 후보·평가 지표·화면·보고서 |
 
 입력·처리·출력은 위의 같은 자료 흐름을 다른 단계에서 읽는 기준입니다. 처리 조건과 출력의 의미를 함께 확인합니다.
 
 ### LEVEL 2 · 설정과 처리 순서의 관계
 
-1. 이 묶음이 학습·추론·화면·보고서 중 무엇을 제공하는지 아래 고유 내용을 확인합니다.
+1.
+
+이 묶음이 학습·추론·화면·보고서 중 무엇을 제공하는지 아래 고유 내용을 확인합니다.
 2. 실제 데이터·모델·동결 설정과 보존 소스의 대응을 확인합니다.
 3. 해당 차수의 실행 안내에 따라 처리하거나 이미 생성된 결과를 읽습니다.
 4. 결과의 자료 출처·분할·선택 정책·측정 범위를 함께 확인합니다.
 
 선택한 차수의 노트북·requirements·Docker 및 설정을 확인합니다. 데이터셋·학습 가중치·실행 환경은 공개 코드와 별도일 수 있습니다. 이전 차수의 모델을 요구하는 경로는 해당 모델과 계약이 함께 필요합니다.
 
-단일 노트북은 Jupyter에서 설정·데이터·모델 경로를 확인하고 셀 순서를 따릅니다. 모듈화된 차수는 해당 폴더 README의 실행 진입 점과 동결 조건을 따릅니다. 보고서·운영 기록만 있는 묶음은 읽기 자료로 사용합니다.
+단일 노트북은 Jupyter에서 설정·데이터·모델 경로를 확인하고 셀 순서를 따릅니다. 모듈화된 차수는 해당 폴더 README의 실행 진입 점과 동결 조건을 따릅니다.
+
+보고서·운영 기록만 있는 묶음은 읽기 자료로 사용합니다.
 
 #### LEVEL 2 · 소스에서 제공하는 CLI 옵션
 
 | 진입 소스 | 정의된 옵션 이름 |
-| --- | --- |
-| [build_exe.py](../../5%EC%B0%A8/build_exe.py) | `--build` |
-| [gpu_worker.py](../../5%EC%B0%A8/gpu_worker.py) | `--action`, `--params`, `--worker` |
-| [launcher.py](../../5%EC%B0%A8/launcher.py) | `--no-browser`, `--port`, `--self-test`, `--hidden` |
-| [pipeline.py](../../5%EC%B0%A8/pipeline.py) | `--action`, `--params` |
-| [prepare_training.py](../../5%EC%B0%A8/prepare_training.py) | `--prepare` |
+| :--- | :--- |
+| **[build_exe.py](../../5%EC%B0%A8/build_exe.py)** | `--build` |
+| **[gpu_worker.py](../../5%EC%B0%A8/gpu_worker.py)** | `--action`, `--params`, `--worker` |
+| **[launcher.py](../../5%EC%B0%A8/launcher.py)** | `--no-browser`, `--port`, `--self-test`, `--hidden` |
+| **[pipeline.py](../../5%EC%B0%A8/pipeline.py)** | `--action`, `--params` |
+| **[prepare_training.py](../../5%EC%B0%A8/prepare_training.py)** | `--prepare` |
 
 각 옵션의 기본 값·필수값·부작용은 해당 main과 인자 정의를 함께 확인합니다.
 
 
 <details>
-<summary>함수 역할·기본값·입력 거부 조건의 세부 참조</summary>
+<summary><strong>함수 역할·기본값·입력 거부 조건의 세부 참조</strong></summary>
 
 다음 항목은 이 자료의 Python 소스에 명시된 선언입니다. 전체 분기와 호출 순서는 각 행의 코드 위치에서 이어서 읽을 수 있습니다.
 
@@ -600,11 +625,11 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 
 | 설정·옵션 | 코드의 선언 |
-| --- | --- |
+| :---: | :--- |
 | [`--build`](../../5%EC%B0%A8/build_exe.py#L13) | `action='store_true'; help='확인만 하지 않고 실제 EXE를 빌드합니다.'` |
 
 | 거부 조건 | 오류 메시지 |
-| --- | --- |
+| :--- | :--- |
 | [`not available`](../../5%EC%B0%A8/build_exe.py#L19) | 빌드하려면 별도로 PyInstaller를 준비해야 합니다.<br>자동 설치하지 않습니다. |
 
 #### LEVEL 2 · [dashboard.py](../../5%EC%B0%A8/dashboard.py)
@@ -781,14 +806,14 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 
 | 설정·옵션 | 코드의 선언 |
-| --- | --- |
+| :---: | :--- |
 | [`--no-browser`](../../5%EC%B0%A8/launcher.py#L55) | `action='store_true'` |
 | [`--port`](../../5%EC%B0%A8/launcher.py#L56) | `type=int; default=0` |
 | [`--self-test`](../../5%EC%B0%A8/launcher.py#L57) | `action='store_true'` |
 | [`--hidden`](../../5%EC%B0%A8/launcher.py#L58) | `action='store_true'` |
 
 | 거부 조건 | 오류 메시지 |
-| --- | --- |
+| :--- | :--- |
 | [`response.status != 200`](../../5%EC%B0%A8/launcher.py#L20) | 루프백 상태 검사에 실패했습니다. |
 
 #### LEVEL 2 · [pipeline.py](../../5%EC%B0%A8/pipeline.py)
@@ -864,7 +889,7 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 
 | 설정·옵션 | 코드의 선언 |
-| --- | --- |
+| :---: | :--- |
 | [`--prepare`](../../5%EC%B0%A8/prepare_training.py#L552) | `action="store_true"; required=True` |
 | [`ROOT`](../../5%EC%B0%A8/prepare_training.py#L22) | `정의=Path(__file__).resolve().parent` |
 | [`ARCHIVE`](../../5%EC%B0%A8/prepare_training.py#L23) | `정의=ROOT.parent / "이전 도커 실험/3차실험/trash_round3"` |
@@ -1056,13 +1081,15 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 ### LEVEL 2 · 관측과 해석을 구분하기
 
-precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함께 읽습니다. 객체 탐지, 영상 사건 후보, 실제 투기 행위 판단은 다른 평가 대상입니다. 목표 90%와 완료된 시험 성적을 구분합니다.
+**precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함께 읽습니다.**
+
+객체 탐지, 영상 사건 후보, 실제 투기 행위 판단은 다른 평가 대상입니다. 목표 90%와 완료된 시험 성적을 구분합니다.
 
 | 상황 | 확인할 내용 |
-| --- | --- |
-| 학습 또는 화면이 시작되지 않음 | 해당 차수 환경·모델·데이터·설정 경로를 확인합니다.<br>화면 전용 차수는 학습 코드의 대체물이 아닙니다. |
-| 원본 계약 검사 실패 | 원래 코드·설정·자료 해시를 대조합니다.<br>현재 해시로 기준을 바꿔 우회하지 않습니다. |
-| 지표 해석이 어려움 | 검증으로 선택한 정책과 고정 테스트, 기존 시험과 새 출처 외부 시험을 구분합니다. |
+| :--- | :--- |
+| **학습 또는 화면이 시작되지 않음** | 해당 차수 환경·모델·데이터·설정 경로를 확인합니다.<br>화면 전용 차수는 학습 코드의 대체물이 아닙니다. |
+| **원본 계약 검사 실패** | 원래 코드·설정·자료 해시를 대조합니다.<br>현재 해시로 기준을 바꿔 우회하지 않습니다. |
+| **지표 해석이 어려움** | 검증으로 선택한 정책과 고정 테스트, 기존 시험과 새 출처 외부 시험을 구분합니다. |
 
 [자료 폴더](../../5%EC%B0%A8) · [직전 비교·자료 범위](../comparisons/final-to-5.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 
@@ -1070,34 +1097,41 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 </details>
 
 <details>
-<summary>LEVEL 3 · Practitioner — 준비·실행·결과 확인</summary>
+<summary><strong>LEVEL 3 · Practitioner — 준비·실행·결과 확인</strong></summary>
 
 <a id="reading-level-3"></a>
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## LEVEL 3 - Practitioner
 
 ### LEVEL 3 · 이 차수를 준비하는 범위
 
-대시보드와 독립 실행 빌드, 데이터 준비·학습·평가 코드 및 검사를 보관합니다. 기존 테스트 150장은 이미 사용한 벤치마크이며 새로운 독립 평가가 아닙니다. 기존 보고서와 평가 조건이 달라 단순 개선률로 해석하지 않습니다.
+**대시보드와 독립 실행 빌드, 데이터 준비·학습·평가 코드 및 검사를 보관합니다.**
+
+기존 테스트 150장은 이미 사용한 벤치마크이며 새로운 독립 평가가 아닙니다. 기존 보고서와 평가 조건이 달라 단순 개선률로 해석하지 않습니다.
 
 선택한 차수의 노트북·requirements·Docker 및 설정을 확인합니다. 데이터셋·학습 가중치·실행 환경은 공개 코드와 별도일 수 있습니다. 이전 차수의 모델을 요구하는 경로는 해당 모델과 계약이 함께 필요합니다.
 
-단일 노트북은 Jupyter에서 설정·데이터·모델 경로를 확인하고 셀 순서를 따릅니다. 모듈화된 차수는 해당 폴더 README의 실행 진입 점과 동결 조건을 따릅니다. 보고서·운영 기록만 있는 묶음은 읽기 자료로 사용합니다.
+단일 노트북은 Jupyter에서 설정·데이터·모델 경로를 확인하고 셀 순서를 따릅니다. 모듈화된 차수는 해당 폴더 README의 실행 진입 점과 동결 조건을 따릅니다.
+
+보고서·운영 기록만 있는 묶음은 읽기 자료로 사용합니다.
 
 #### LEVEL 3 · 소스에서 제공하는 CLI 옵션
 
 | 진입 소스 | 정의된 옵션 이름 |
-| --- | --- |
-| [build_exe.py](../../5%EC%B0%A8/build_exe.py) | `--build` |
-| [gpu_worker.py](../../5%EC%B0%A8/gpu_worker.py) | `--action`, `--params`, `--worker` |
-| [launcher.py](../../5%EC%B0%A8/launcher.py) | `--no-browser`, `--port`, `--self-test`, `--hidden` |
-| [pipeline.py](../../5%EC%B0%A8/pipeline.py) | `--action`, `--params` |
-| [prepare_training.py](../../5%EC%B0%A8/prepare_training.py) | `--prepare` |
+| :--- | :--- |
+| **[build_exe.py](../../5%EC%B0%A8/build_exe.py)** | `--build` |
+| **[gpu_worker.py](../../5%EC%B0%A8/gpu_worker.py)** | `--action`, `--params`, `--worker` |
+| **[launcher.py](../../5%EC%B0%A8/launcher.py)** | `--no-browser`, `--port`, `--self-test`, `--hidden` |
+| **[pipeline.py](../../5%EC%B0%A8/pipeline.py)** | `--action`, `--params` |
+| **[prepare_training.py](../../5%EC%B0%A8/prepare_training.py)** | `--prepare` |
 
 각 옵션의 기본 값·필수값·부작용은 해당 main과 인자 정의를 함께 확인합니다.
 
 
 <details>
-<summary>함수 역할·기본값·입력 거부 조건의 세부 참조</summary>
+<summary><strong>함수 역할·기본값·입력 거부 조건의 세부 참조</strong></summary>
 
 다음 항목은 이 자료의 Python 소스에 명시된 선언입니다. 전체 분기와 호출 순서는 각 행의 코드 위치에서 이어서 읽을 수 있습니다.
 
@@ -1105,11 +1139,11 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 
 | 설정·옵션 | 코드의 선언 |
-| --- | --- |
+| :---: | :--- |
 | [`--build`](../../5%EC%B0%A8/build_exe.py#L13) | `action='store_true'; help='확인만 하지 않고 실제 EXE를 빌드합니다.'` |
 
 | 거부 조건 | 오류 메시지 |
-| --- | --- |
+| :--- | :--- |
 | [`not available`](../../5%EC%B0%A8/build_exe.py#L19) | 빌드하려면 별도로 PyInstaller를 준비해야 합니다.<br>자동 설치하지 않습니다. |
 
 #### LEVEL 3 · [dashboard.py](../../5%EC%B0%A8/dashboard.py)
@@ -1286,14 +1320,14 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 
 | 설정·옵션 | 코드의 선언 |
-| --- | --- |
+| :---: | :--- |
 | [`--no-browser`](../../5%EC%B0%A8/launcher.py#L55) | `action='store_true'` |
 | [`--port`](../../5%EC%B0%A8/launcher.py#L56) | `type=int; default=0` |
 | [`--self-test`](../../5%EC%B0%A8/launcher.py#L57) | `action='store_true'` |
 | [`--hidden`](../../5%EC%B0%A8/launcher.py#L58) | `action='store_true'` |
 
 | 거부 조건 | 오류 메시지 |
-| --- | --- |
+| :--- | :--- |
 | [`response.status != 200`](../../5%EC%B0%A8/launcher.py#L20) | 루프백 상태 검사에 실패했습니다. |
 
 #### LEVEL 3 · [pipeline.py](../../5%EC%B0%A8/pipeline.py)
@@ -1369,7 +1403,7 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 
 | 설정·옵션 | 코드의 선언 |
-| --- | --- |
+| :---: | :--- |
 | [`--prepare`](../../5%EC%B0%A8/prepare_training.py#L552) | `action="store_true"; required=True` |
 | [`ROOT`](../../5%EC%B0%A8/prepare_training.py#L22) | `정의=Path(__file__).resolve().parent` |
 | [`ARCHIVE`](../../5%EC%B0%A8/prepare_training.py#L23) | `정의=ROOT.parent / "이전 도커 실험/3차실험/trash_round3"` |
@@ -1561,30 +1595,36 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 ### LEVEL 3 · 실제 사용·실험 순서
 
-1. 이 묶음이 학습·추론·화면·보고서 중 무엇을 제공하는지 아래 고유 내용을 확인합니다.
+1.
+
+이 묶음이 학습·추론·화면·보고서 중 무엇을 제공하는지 아래 고유 내용을 확인합니다.
 2. 실제 데이터·모델·동결 설정과 보존 소스의 대응을 확인합니다.
 3. 해당 차수의 실행 안내에 따라 처리하거나 이미 생성된 결과를 읽습니다.
 4. 결과의 자료 출처·분할·선택 정책·측정 범위를 함께 확인합니다.
 
 | 단계 | 내용 |
-| --- | --- |
-| 입력 | 쓰레기 영상·라벨·모델·선택한 차수 설정 |
-| 처리 | 자료 준비·모델/영상 처리·평가 또는 상태 표시 |
-| 출력 | 탐지 후보·평가 지표·화면·보고서 |
+| :---: | :--- |
+| **입력** | 쓰레기 영상·라벨·모델·선택한 차수 설정 |
+| **처리** | 자료 준비·모델/영상 처리·평가 또는 상태 표시 |
+| **출력** | 탐지 후보·평가 지표·화면·보고서 |
 
 ### LEVEL 3 · 결과와 실패를 확인하기
 
-precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함께 읽습니다. 객체 탐지, 영상 사건 후보, 실제 투기 행위 판단은 다른 평가 대상입니다. 목표 90%와 완료된 시험 성적을 구분합니다.
+**precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함께 읽습니다.**
+
+객체 탐지, 영상 사건 후보, 실제 투기 행위 판단은 다른 평가 대상입니다. 목표 90%와 완료된 시험 성적을 구분합니다.
 
 | 상황 | 확인할 내용 |
-| --- | --- |
-| 학습 또는 화면이 시작되지 않음 | 해당 차수 환경·모델·데이터·설정 경로를 확인합니다.<br>화면 전용 차수는 학습 코드의 대체물이 아닙니다. |
-| 원본 계약 검사 실패 | 원래 코드·설정·자료 해시를 대조합니다.<br>현재 해시로 기준을 바꿔 우회하지 않습니다. |
-| 지표 해석이 어려움 | 검증으로 선택한 정책과 고정 테스트, 기존 시험과 새 출처 외부 시험을 구분합니다. |
+| :--- | :--- |
+| **학습 또는 화면이 시작되지 않음** | 해당 차수 환경·모델·데이터·설정 경로를 확인합니다.<br>화면 전용 차수는 학습 코드의 대체물이 아닙니다. |
+| **원본 계약 검사 실패** | 원래 코드·설정·자료 해시를 대조합니다.<br>현재 해시로 기준을 바꿔 우회하지 않습니다. |
+| **지표 해석이 어려움** | 검증으로 선택한 정책과 고정 테스트, 기존 시험과 새 출처 외부 시험을 구분합니다. |
 
 ### LEVEL 3 · 실행 전 대조할 차수 조건
 
-대시보드와 독립 실행 빌드, 데이터 준비·학습·평가 코드 및 검사를 보관합니다. 기존 테스트 150장은 이미 사용한 벤치마크이며 새로운 독립 평가가 아닙니다. 기존 보고서와 평가 조건이 달라 단순 개선률로 해석하지 않습니다.
+**대시보드와 독립 실행 빌드, 데이터 준비·학습·평가 코드 및 검사를 보관합니다.**
+
+기존 테스트 150장은 이미 사용한 벤치마크이며 새로운 독립 평가가 아닙니다. 기존 보고서와 평가 조건이 달라 단순 개선률로 해석하지 않습니다.
 
 [자료 폴더](../../5%EC%B0%A8) · [직전 비교·자료 범위](../comparisons/final-to-5.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 
@@ -1592,58 +1632,67 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 </details>
 
 <details>
-<summary>LEVEL 4 · Advanced — 구현·설계·실패 처리</summary>
+<summary><strong>LEVEL 4 · Advanced — 구현·설계·실패 처리</strong></summary>
 
 <a id="reading-level-4"></a>
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## LEVEL 4 - Advanced
 
 ### LEVEL 4 · 설계 의도와 검토 경계
 
-대시보드와 독립 실행 빌드, 데이터 준비·학습·평가 코드 및 검사를 보관합니다. 기존 테스트 150장은 이미 사용한 벤치마크이며 새로운 독립 평가가 아닙니다. 기존 보고서와 평가 조건이 달라 단순 개선률로 해석하지 않습니다.
+**대시보드와 독립 실행 빌드, 데이터 준비·학습·평가 코드 및 검사를 보관합니다.**
+
+기존 테스트 150장은 이미 사용한 벤치마크이며 새로운 독립 평가가 아닙니다. 기존 보고서와 평가 조건이 달라 단순 개선률로 해석하지 않습니다.
 
 대시보드와 독립 실행 빌드, 데이터 준비·학습·평가 코드 및 검사를 보관합니다. 기존 테스트 150장은 이미 사용한 벤치마크이며 새로운 독립 평가가 아닙니다. 기존 보고서와 평가 조건이 달라 단순 개선률로 해석하지 않습니다.
 
 ### LEVEL 4 · 이 차수 구현의 실제 근거
 
 | 파일 | 원문에 정의된 역할·구성 |
-| --- | --- |
-| [build_exe.py](../../5%EC%B0%A8/build_exe.py) | PyInstaller 의존성 확인과 사용자가 선택한 빌드를 수행합니다. |
-| [dashboard.py](../../5%EC%B0%A8/dashboard.py) | Codex와 독립 실행되는 루프백 전용 대시보드입니다. |
-| [gpu_worker.py](../../5%EC%B0%A8/gpu_worker.py) | 기존 GPU 환경에서 탐지와 학습을 독립 프로세스로 실행합니다. |
-| [launcher.py](../../5%EC%B0%A8/launcher.py) | 독립 대시보드 실행기입니다.<br>학습은 자동 시작하지 않습니다. |
-| [pipeline.py](../../5%EC%B0%A8/pipeline.py) | D 드라이브의 앱과 기존 GPU 컨테이너를 연결합니다. |
-| [prepare_training.py](../../5%EC%B0%A8/prepare_training.py) | 출처와 고정 평가 자료를 보존하며 추가 학습 데이터를 준비합니다. |
-| [train_pipeline.py](../../5%EC%B0%A8/train_pipeline.py) | 검증에서 기존 모델과 추가 학습 모델을 비교하고 고정 테스트를 한 번 평가합니다. |
-| [verify_sources.py](../../5%EC%B0%A8/verify_sources.py) | 소스의 UTF-8·문법과 납품 파일 존재를 검사합니다. |
-| [tests/test_dashboard.py](../../5%EC%B0%A8/tests/test_dashboard.py) | 실제 HTTP 경계와 파이프라인 오류 전달을 검사합니다. |
+| :--- | :--- |
+| **[build_exe.py](../../5%EC%B0%A8/build_exe.py)** | PyInstaller 의존성 확인과 사용자가 선택한 빌드를 수행합니다. |
+| **[dashboard.py](../../5%EC%B0%A8/dashboard.py)** | Codex와 독립 실행되는 루프백 전용 대시보드입니다. |
+| **[gpu_worker.py](../../5%EC%B0%A8/gpu_worker.py)** | 기존 GPU 환경에서 탐지와 학습을 독립 프로세스로 실행합니다. |
+| **[launcher.py](../../5%EC%B0%A8/launcher.py)** | 독립 대시보드 실행기입니다.<br>학습은 자동 시작하지 않습니다. |
+| **[pipeline.py](../../5%EC%B0%A8/pipeline.py)** | D 드라이브의 앱과 기존 GPU 컨테이너를 연결합니다. |
+| **[prepare_training.py](../../5%EC%B0%A8/prepare_training.py)** | 출처와 고정 평가 자료를 보존하며 추가 학습 데이터를 준비합니다. |
+| **[train_pipeline.py](../../5%EC%B0%A8/train_pipeline.py)** | 검증에서 기존 모델과 추가 학습 모델을 비교하고 고정 테스트를 한 번 평가합니다. |
+| **[verify_sources.py](../../5%EC%B0%A8/verify_sources.py)** | 소스의 UTF-8·문법과 납품 파일 존재를 검사합니다. |
+| **[tests/test_dashboard.py](../../5%EC%B0%A8/tests/test_dashboard.py)** | 실제 HTTP 경계와 파이프라인 오류 전달을 검사합니다. |
 
 | 단계 | 내용 |
-| --- | --- |
-| 입력 | 쓰레기 영상·라벨·모델·선택한 차수 설정 |
-| 처리 | 자료 준비·모델/영상 처리·평가 또는 상태 표시 |
-| 출력 | 탐지 후보·평가 지표·화면·보고서 |
+| :---: | :--- |
+| **입력** | 쓰레기 영상·라벨·모델·선택한 차수 설정 |
+| **처리** | 자료 준비·모델/영상 처리·평가 또는 상태 표시 |
+| **출력** | 탐지 후보·평가 지표·화면·보고서 |
 
 ### LEVEL 4 · 조건·변경·결과를 함께 검토하기
 
-선택한 차수의 노트북·requirements·Docker 및 설정을 확인합니다. 데이터셋·학습 가중치·실행 환경은 공개 코드와 별도일 수 있습니다. 이전 차수의 모델을 요구하는 경로는 해당 모델과 계약이 함께 필요합니다.
+**선택한 차수의 노트북·requirements·Docker 및 설정을 확인합니다.**
 
-단일 노트북은 Jupyter에서 설정·데이터·모델 경로를 확인하고 셀 순서를 따릅니다. 모듈화된 차수는 해당 폴더 README의 실행 진입 점과 동결 조건을 따릅니다. 보고서·운영 기록만 있는 묶음은 읽기 자료로 사용합니다.
+데이터셋·학습 가중치·실행 환경은 공개 코드와 별도일 수 있습니다. 이전 차수의 모델을 요구하는 경로는 해당 모델과 계약이 함께 필요합니다.
+
+단일 노트북은 Jupyter에서 설정·데이터·모델 경로를 확인하고 셀 순서를 따릅니다. 모듈화된 차수는 해당 폴더 README의 실행 진입 점과 동결 조건을 따릅니다.
+
+보고서·운영 기록만 있는 묶음은 읽기 자료로 사용합니다.
 
 #### LEVEL 4 · 소스에서 제공하는 CLI 옵션
 
 | 진입 소스 | 정의된 옵션 이름 |
-| --- | --- |
-| [build_exe.py](../../5%EC%B0%A8/build_exe.py) | `--build` |
-| [gpu_worker.py](../../5%EC%B0%A8/gpu_worker.py) | `--action`, `--params`, `--worker` |
-| [launcher.py](../../5%EC%B0%A8/launcher.py) | `--no-browser`, `--port`, `--self-test`, `--hidden` |
-| [pipeline.py](../../5%EC%B0%A8/pipeline.py) | `--action`, `--params` |
-| [prepare_training.py](../../5%EC%B0%A8/prepare_training.py) | `--prepare` |
+| :--- | :--- |
+| **[build_exe.py](../../5%EC%B0%A8/build_exe.py)** | `--build` |
+| **[gpu_worker.py](../../5%EC%B0%A8/gpu_worker.py)** | `--action`, `--params`, `--worker` |
+| **[launcher.py](../../5%EC%B0%A8/launcher.py)** | `--no-browser`, `--port`, `--self-test`, `--hidden` |
+| **[pipeline.py](../../5%EC%B0%A8/pipeline.py)** | `--action`, `--params` |
+| **[prepare_training.py](../../5%EC%B0%A8/prepare_training.py)** | `--prepare` |
 
 각 옵션의 기본 값·필수값·부작용은 해당 main과 인자 정의를 함께 확인합니다.
 
 
 <details>
-<summary>함수 역할·기본값·입력 거부 조건의 세부 참조</summary>
+<summary><strong>함수 역할·기본값·입력 거부 조건의 세부 참조</strong></summary>
 
 다음 항목은 이 자료의 Python 소스에 명시된 선언입니다. 전체 분기와 호출 순서는 각 행의 코드 위치에서 이어서 읽을 수 있습니다.
 
@@ -1651,11 +1700,11 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 
 | 설정·옵션 | 코드의 선언 |
-| --- | --- |
+| :---: | :--- |
 | [`--build`](../../5%EC%B0%A8/build_exe.py#L13) | `action='store_true'; help='확인만 하지 않고 실제 EXE를 빌드합니다.'` |
 
 | 거부 조건 | 오류 메시지 |
-| --- | --- |
+| :--- | :--- |
 | [`not available`](../../5%EC%B0%A8/build_exe.py#L19) | 빌드하려면 별도로 PyInstaller를 준비해야 합니다.<br>자동 설치하지 않습니다. |
 
 #### LEVEL 4 · [dashboard.py](../../5%EC%B0%A8/dashboard.py)
@@ -1832,14 +1881,14 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 
 | 설정·옵션 | 코드의 선언 |
-| --- | --- |
+| :---: | :--- |
 | [`--no-browser`](../../5%EC%B0%A8/launcher.py#L55) | `action='store_true'` |
 | [`--port`](../../5%EC%B0%A8/launcher.py#L56) | `type=int; default=0` |
 | [`--self-test`](../../5%EC%B0%A8/launcher.py#L57) | `action='store_true'` |
 | [`--hidden`](../../5%EC%B0%A8/launcher.py#L58) | `action='store_true'` |
 
 | 거부 조건 | 오류 메시지 |
-| --- | --- |
+| :--- | :--- |
 | [`response.status != 200`](../../5%EC%B0%A8/launcher.py#L20) | 루프백 상태 검사에 실패했습니다. |
 
 #### LEVEL 4 · [pipeline.py](../../5%EC%B0%A8/pipeline.py)
@@ -1915,7 +1964,7 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 
 | 설정·옵션 | 코드의 선언 |
-| --- | --- |
+| :---: | :--- |
 | [`--prepare`](../../5%EC%B0%A8/prepare_training.py#L552) | `action="store_true"; required=True` |
 | [`ROOT`](../../5%EC%B0%A8/prepare_training.py#L22) | `정의=Path(__file__).resolve().parent` |
 | [`ARCHIVE`](../../5%EC%B0%A8/prepare_training.py#L23) | `정의=ROOT.parent / "이전 도커 실험/3차실험/trash_round3"` |
@@ -2105,17 +2154,21 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 </details>
 
-precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함께 읽습니다. 객체 탐지, 영상 사건 후보, 실제 투기 행위 판단은 다른 평가 대상입니다. 목표 90%와 완료된 시험 성적을 구분합니다.
+precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함께 읽습니다. 객체 탐지, 영상 사건 후보, 실제 투기 행위 판단은 다른 평가 대상입니다.
+
+목표 90%와 완료된 시험 성적을 구분합니다.
 
 | 상황 | 확인할 내용 |
-| --- | --- |
-| 학습 또는 화면이 시작되지 않음 | 해당 차수 환경·모델·데이터·설정 경로를 확인합니다.<br>화면 전용 차수는 학습 코드의 대체물이 아닙니다. |
-| 원본 계약 검사 실패 | 원래 코드·설정·자료 해시를 대조합니다.<br>현재 해시로 기준을 바꿔 우회하지 않습니다. |
-| 지표 해석이 어려움 | 검증으로 선택한 정책과 고정 테스트, 기존 시험과 새 출처 외부 시험을 구분합니다. |
+| :--- | :--- |
+| **학습 또는 화면이 시작되지 않음** | 해당 차수 환경·모델·데이터·설정 경로를 확인합니다.<br>화면 전용 차수는 학습 코드의 대체물이 아닙니다. |
+| **원본 계약 검사 실패** | 원래 코드·설정·자료 해시를 대조합니다.<br>현재 해시로 기준을 바꿔 우회하지 않습니다. |
+| **지표 해석이 어려움** | 검증으로 선택한 정책과 고정 테스트, 기존 시험과 새 출처 외부 시험을 구분합니다. |
 
 ### LEVEL 4 · 재현과 전체 비교
 
-1. 이 묶음이 학습·추론·화면·보고서 중 무엇을 제공하는지 아래 고유 내용을 확인합니다.
+1.
+
+이 묶음이 학습·추론·화면·보고서 중 무엇을 제공하는지 아래 고유 내용을 확인합니다.
 2. 실제 데이터·모델·동결 설정과 보존 소스의 대응을 확인합니다.
 3. 해당 차수의 실행 안내에 따라 처리하거나 이미 생성된 결과를 읽습니다.
 4. 결과의 자료 출처·분할·선택 정책·측정 범위를 함께 확인합니다.
@@ -2127,9 +2180,12 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 </details>
 
 <details>
-<summary>LEVEL 5 · Expert — 근거·프로토콜·한계 검토</summary>
+<summary><strong>LEVEL 5 · Expert — 근거·프로토콜·한계 검토</strong></summary>
 
 <a id="reading-level-5"></a>
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## LEVEL 5 - Expert
 
 기존의 전체 설명·표·코드·함수 참조·파일별 비교는 아래에 그대로 이어집니다. [자료 폴더](../../5%EC%B0%A8) · [직전 비교·자료 범위](../comparisons/final-to-5.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
@@ -2139,13 +2195,21 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 [프로젝트](../../README.md) · [전체 차수](../REVISION_INDEX.md) · [원본 자료](../../5%EC%B0%A8) · [← 이전: 최종/최종](stage-5.md) · [다음: 6차 →](round-6.md)
 
 <a name="-목적과-이-차수의-역할"></a>
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 목적과 이 차수의 역할
 
-대시보드와 독립 실행 빌드, 데이터 준비·학습·평가 코드 및 검사를 보관합니다. 기존 테스트 150장은 이미 사용한 벤치마크이며 새로운 독립 평가가 아닙니다. 기존 보고서와 평가 조건이 달라 단순 개선률로 해석하지 않습니다.
+**대시보드와 독립 실행 빌드, 데이터 준비·학습·평가 코드 및 검사를 보관합니다.**
+
+기존 테스트 150장은 이미 사용한 벤치마크이며 새로운 독립 평가가 아닙니다. 기존 보고서와 평가 조건이 달라 단순 개선률로 해석하지 않습니다.
 
 <a name="features"></a>
 
 <a name="-핵심-기능과-보존-범위"></a>
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 핵심 기능과 보존 범위
 
 **항목:** 1
@@ -2154,20 +2218,28 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 
 <a name="-입력처리출력"></a>
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 입력·처리·출력
 
 | 단계 | 내용 |
-| --- | --- |
-| 입력 | 쓰레기 영상·라벨·모델·선택한 차수 설정 |
-| 처리 | 자료 준비·모델/영상 처리·평가 또는 상태 표시 |
-| 출력 | 탐지 후보·평가 지표·화면·보고서 |
+| :---: | :--- |
+| **입력** | 쓰레기 영상·라벨·모델·선택한 차수 설정 |
+| **처리** | 자료 준비·모델/영상 처리·평가 또는 상태 표시 |
+| **출력** | 탐지 후보·평가 지표·화면·보고서 |
 
 <a name="usage"></a>
 
 <a name="️-화면과-사용-흐름"></a>
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 화면과 사용 흐름
 
-1. 이 묶음이 학습·추론·화면·보고서 중 무엇을 제공하는지 아래 고유 내용을 확인합니다.
+1.
+
+이 묶음이 학습·추론·화면·보고서 중 무엇을 제공하는지 아래 고유 내용을 확인합니다.
 2. 실제 데이터·모델·동결 설정과 보존 소스의 대응을 확인합니다.
 3. 해당 차수의 실행 안내에 따라 처리하거나 이미 생성된 결과를 읽습니다.
 4. 결과의 자료 출처·분할·선택 정책·측정 범위를 함께 확인합니다.
@@ -2175,66 +2247,80 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 <a name="structure"></a>
 
 <a name="-실제-자료-구성"></a>
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 실제 자료 구성
 
 | 경로 | 자료 종류 |
-| --- | --- |
-| [docs/](../../5%EC%B0%A8/docs) | 하위 자료 폴더 |
-| [tests/](../../5%EC%B0%A8/tests) | 하위 자료 폴더 |
-| [web/](../../5%EC%B0%A8/web) | 하위 자료 폴더 |
-| [README.md](../../5%EC%B0%A8/README.md) | MD 파일 |
-| [build_exe.py](../../5%EC%B0%A8/build_exe.py) | PY 파일 |
-| [dashboard.py](../../5%EC%B0%A8/dashboard.py) | PY 파일 |
-| [gpu_worker.py](../../5%EC%B0%A8/gpu_worker.py) | PY 파일 |
-| [launcher.py](../../5%EC%B0%A8/launcher.py) | PY 파일 |
-| [pipeline.py](../../5%EC%B0%A8/pipeline.py) | PY 파일 |
-| [prepare_training.py](../../5%EC%B0%A8/prepare_training.py) | PY 파일 |
-| [sources.json](../../5%EC%B0%A8/sources.json) | JSON 파일 |
-| [train_pipeline.py](../../5%EC%B0%A8/train_pipeline.py) | PY 파일 |
-| [verify_sources.py](../../5%EC%B0%A8/verify_sources.py) | PY 파일 |
-| [사용안내.txt](../../5%EC%B0%A8/%EC%82%AC%EC%9A%A9%EC%95%88%EB%82%B4.txt) | TXT 파일 |
-| [실행.bat](../../5%EC%B0%A8/%EC%8B%A4%ED%96%89.bat) | BAT 파일 |
+| :--- | :--- |
+| **[docs/](../../5%EC%B0%A8/docs)** | 하위 자료 폴더 |
+| **[tests/](../../5%EC%B0%A8/tests)** | 하위 자료 폴더 |
+| **[web/](../../5%EC%B0%A8/web)** | 하위 자료 폴더 |
+| **[README.md](../../5%EC%B0%A8/README.md)** | MD 파일 |
+| **[build_exe.py](../../5%EC%B0%A8/build_exe.py)** | PY 파일 |
+| **[dashboard.py](../../5%EC%B0%A8/dashboard.py)** | PY 파일 |
+| **[gpu_worker.py](../../5%EC%B0%A8/gpu_worker.py)** | PY 파일 |
+| **[launcher.py](../../5%EC%B0%A8/launcher.py)** | PY 파일 |
+| **[pipeline.py](../../5%EC%B0%A8/pipeline.py)** | PY 파일 |
+| **[prepare_training.py](../../5%EC%B0%A8/prepare_training.py)** | PY 파일 |
+| **[sources.json](../../5%EC%B0%A8/sources.json)** | JSON 파일 |
+| **[train_pipeline.py](../../5%EC%B0%A8/train_pipeline.py)** | PY 파일 |
+| **[verify_sources.py](../../5%EC%B0%A8/verify_sources.py)** | PY 파일 |
+| **[사용안내.txt](../../5%EC%B0%A8/%EC%82%AC%EC%9A%A9%EC%95%88%EB%82%B4.txt)** | TXT 파일 |
+| **[실행.bat](../../5%EC%B0%A8/%EC%8B%A4%ED%96%89.bat)** | BAT 파일 |
 
 <a name="-주요-모듈과-코드-읽기"></a>
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 주요 모듈과 코드 읽기
 
 | 파일 | 원문에 정의된 역할·구성 |
-| --- | --- |
-| [build_exe.py](../../5%EC%B0%A8/build_exe.py) | PyInstaller 의존성 확인과 사용자가 선택한 빌드를 수행합니다. |
-| [dashboard.py](../../5%EC%B0%A8/dashboard.py) | Codex와 독립 실행되는 루프백 전용 대시보드입니다. |
-| [gpu_worker.py](../../5%EC%B0%A8/gpu_worker.py) | 기존 GPU 환경에서 탐지와 학습을 독립 프로세스로 실행합니다. |
-| [launcher.py](../../5%EC%B0%A8/launcher.py) | 독립 대시보드 실행기입니다.<br>학습은 자동 시작하지 않습니다. |
-| [pipeline.py](../../5%EC%B0%A8/pipeline.py) | D 드라이브의 앱과 기존 GPU 컨테이너를 연결합니다. |
-| [prepare_training.py](../../5%EC%B0%A8/prepare_training.py) | 출처와 고정 평가 자료를 보존하며 추가 학습 데이터를 준비합니다. |
-| [train_pipeline.py](../../5%EC%B0%A8/train_pipeline.py) | 검증에서 기존 모델과 추가 학습 모델을 비교하고 고정 테스트를 한 번 평가합니다. |
-| [verify_sources.py](../../5%EC%B0%A8/verify_sources.py) | 소스의 UTF-8·문법과 납품 파일 존재를 검사합니다. |
-| [tests/test_dashboard.py](../../5%EC%B0%A8/tests/test_dashboard.py) | 실제 HTTP 경계와 파이프라인 오류 전달을 검사합니다. |
+| :--- | :--- |
+| **[build_exe.py](../../5%EC%B0%A8/build_exe.py)** | PyInstaller 의존성 확인과 사용자가 선택한 빌드를 수행합니다. |
+| **[dashboard.py](../../5%EC%B0%A8/dashboard.py)** | Codex와 독립 실행되는 루프백 전용 대시보드입니다. |
+| **[gpu_worker.py](../../5%EC%B0%A8/gpu_worker.py)** | 기존 GPU 환경에서 탐지와 학습을 독립 프로세스로 실행합니다. |
+| **[launcher.py](../../5%EC%B0%A8/launcher.py)** | 독립 대시보드 실행기입니다.<br>학습은 자동 시작하지 않습니다. |
+| **[pipeline.py](../../5%EC%B0%A8/pipeline.py)** | D 드라이브의 앱과 기존 GPU 컨테이너를 연결합니다. |
+| **[prepare_training.py](../../5%EC%B0%A8/prepare_training.py)** | 출처와 고정 평가 자료를 보존하며 추가 학습 데이터를 준비합니다. |
+| **[train_pipeline.py](../../5%EC%B0%A8/train_pipeline.py)** | 검증에서 기존 모델과 추가 학습 모델을 비교하고 고정 테스트를 한 번 평가합니다. |
+| **[verify_sources.py](../../5%EC%B0%A8/verify_sources.py)** | 소스의 UTF-8·문법과 납품 파일 존재를 검사합니다. |
+| **[tests/test_dashboard.py](../../5%EC%B0%A8/tests/test_dashboard.py)** | 실제 HTTP 경계와 파이프라인 오류 전달을 검사합니다. |
 
 <a name="setup"></a>
 
 <a name="-설치-환경과-실행사용법"></a>
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 설치 환경과 실행·사용법
 
-선택한 차수의 노트북·requirements·Docker 및 설정을 확인합니다. 데이터셋·학습 가중치·실행 환경은 공개 코드와 별도일 수 있습니다. 이전 차수의 모델을 요구하는 경로는 해당 모델과 계약이 함께 필요합니다.
+**선택한 차수의 노트북·requirements·Docker 및 설정을 확인합니다.**
 
-단일 노트북은 Jupyter에서 설정·데이터·모델 경로를 확인하고 셀 순서를 따릅니다. 모듈화된 차수는 해당 폴더 README의 실행 진입 점과 동결 조건을 따릅니다. 보고서·운영 기록만 있는 묶음은 읽기 자료로 사용합니다.
+데이터셋·학습 가중치·실행 환경은 공개 코드와 별도일 수 있습니다. 이전 차수의 모델을 요구하는 경로는 해당 모델과 계약이 함께 필요합니다.
+
+단일 노트북은 Jupyter에서 설정·데이터·모델 경로를 확인하고 셀 순서를 따릅니다. 모듈화된 차수는 해당 폴더 README의 실행 진입 점과 동결 조건을 따릅니다.
+
+보고서·운영 기록만 있는 묶음은 읽기 자료로 사용합니다.
 
 <a name="️-소스에서-제공하는-cli-옵션"></a>
+
 ### 소스에서 제공하는 CLI 옵션
 
 | 진입 소스 | 정의된 옵션 이름 |
-| --- | --- |
-| [build_exe.py](../../5%EC%B0%A8/build_exe.py) | `--build` |
-| [gpu_worker.py](../../5%EC%B0%A8/gpu_worker.py) | `--action`, `--params`, `--worker` |
-| [launcher.py](../../5%EC%B0%A8/launcher.py) | `--no-browser`, `--port`, `--self-test`, `--hidden` |
-| [pipeline.py](../../5%EC%B0%A8/pipeline.py) | `--action`, `--params` |
-| [prepare_training.py](../../5%EC%B0%A8/prepare_training.py) | `--prepare` |
+| :--- | :--- |
+| **[build_exe.py](../../5%EC%B0%A8/build_exe.py)** | `--build` |
+| **[gpu_worker.py](../../5%EC%B0%A8/gpu_worker.py)** | `--action`, `--params`, `--worker` |
+| **[launcher.py](../../5%EC%B0%A8/launcher.py)** | `--no-browser`, `--port`, `--self-test`, `--hidden` |
+| **[pipeline.py](../../5%EC%B0%A8/pipeline.py)** | `--action`, `--params` |
+| **[prepare_training.py](../../5%EC%B0%A8/prepare_training.py)** | `--prepare` |
 
 각 옵션의 기본 값·필수값·부작용은 해당 main과 인자 정의를 함께 확인합니다.
 
 
 <details>
-<summary>함수 역할·기본값·입력 거부 조건의 세부 참조</summary>
+<summary><strong>함수 역할·기본값·입력 거부 조건의 세부 참조</strong></summary>
 
 다음 항목은 이 자료의 Python 소스에 명시된 선언입니다. 전체 분기와 호출 순서는 각 행의 코드 위치에서 이어서 읽을 수 있습니다.
 
@@ -2242,11 +2328,11 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 
 | 설정·옵션 | 코드의 선언 |
-| --- | --- |
+| :---: | :--- |
 | [`--build`](../../5%EC%B0%A8/build_exe.py#L13) | `action='store_true'; help='확인만 하지 않고 실제 EXE를 빌드합니다.'` |
 
 | 거부 조건 | 오류 메시지 |
-| --- | --- |
+| :--- | :--- |
 | [`not available`](../../5%EC%B0%A8/build_exe.py#L19) | 빌드하려면 별도로 PyInstaller를 준비해야 합니다.<br>자동 설치하지 않습니다. |
 
 ### [dashboard.py](../../5%EC%B0%A8/dashboard.py)
@@ -2423,14 +2509,14 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 
 | 설정·옵션 | 코드의 선언 |
-| --- | --- |
+| :---: | :--- |
 | [`--no-browser`](../../5%EC%B0%A8/launcher.py#L55) | `action='store_true'` |
 | [`--port`](../../5%EC%B0%A8/launcher.py#L56) | `type=int; default=0` |
 | [`--self-test`](../../5%EC%B0%A8/launcher.py#L57) | `action='store_true'` |
 | [`--hidden`](../../5%EC%B0%A8/launcher.py#L58) | `action='store_true'` |
 
 | 거부 조건 | 오류 메시지 |
-| --- | --- |
+| :--- | :--- |
 | [`response.status != 200`](../../5%EC%B0%A8/launcher.py#L20) | 루프백 상태 검사에 실패했습니다. |
 
 ### [pipeline.py](../../5%EC%B0%A8/pipeline.py)
@@ -2506,7 +2592,7 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 
 | 설정·옵션 | 코드의 선언 |
-| --- | --- |
+| :---: | :--- |
 | [`--prepare`](../../5%EC%B0%A8/prepare_training.py#L552) | `action="store_true"; required=True` |
 | [`ROOT`](../../5%EC%B0%A8/prepare_training.py#L22) | `정의=Path(__file__).resolve().parent` |
 | [`ARCHIVE`](../../5%EC%B0%A8/prepare_training.py#L23) | `정의=ROOT.parent / "이전 도커 실험/3차실험/trash_round3"` |
@@ -2699,22 +2785,33 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 <a name="results"></a>
 
 <a name="-처리-결과와-출력-읽기"></a>
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 처리 결과와 출력 읽기
 
-precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함께 읽습니다. 객체 탐지, 영상 사건 후보, 실제 투기 행위 판단은 다른 평가 대상입니다. 목표 90%와 완료된 시험 성적을 구분합니다.
+**precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함께 읽습니다.**
+
+객체 탐지, 영상 사건 후보, 실제 투기 행위 판단은 다른 평가 대상입니다. 목표 90%와 완료된 시험 성적을 구분합니다.
 
 <a name="️-제약과-문제-해결"></a>
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 제약과 문제 해결
 
 | 상황 | 확인할 내용 |
-| --- | --- |
-| 학습 또는 화면이 시작되지 않음 | 해당 차수 환경·모델·데이터·설정 경로를 확인합니다.<br>화면 전용 차수는 학습 코드의 대체물이 아닙니다. |
-| 원본 계약 검사 실패 | 원래 코드·설정·자료 해시를 대조합니다.<br>현재 해시로 기준을 바꿔 우회하지 않습니다. |
-| 지표 해석이 어려움 | 검증으로 선택한 정책과 고정 테스트, 기존 시험과 새 출처 외부 시험을 구분합니다. |
+| :--- | :--- |
+| **학습 또는 화면이 시작되지 않음** | 해당 차수 환경·모델·데이터·설정 경로를 확인합니다.<br>화면 전용 차수는 학습 코드의 대체물이 아닙니다. |
+| **원본 계약 검사 실패** | 원래 코드·설정·자료 해시를 대조합니다.<br>현재 해시로 기준을 바꿔 우회하지 않습니다. |
+| **지표 해석이 어려움** | 검증으로 선택한 정책과 고정 테스트, 기존 시험과 새 출처 외부 시험을 구분합니다. |
 
 <a name="changes"></a>
 
 <a name="-직전-자료와-전체-비교"></a>
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 직전 자료와 전체 비교
 
 최종/최종에서 5차로 이어지는 실제 파일 비교입니다.
@@ -2724,7 +2821,7 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 추가·수정·삭제, 주석·공백·개행과 바이너리 크기·해시는 연결된 원래 비교 자료에서 확인합니다.
 
 <details>
-<summary>파일별 비교·크기·해시 자세히 보기</summary>
+<summary><strong>파일별 비교·크기·해시 자세히 보기</strong></summary>
 
 [공개 폴더](../../5차/) · [실행과 고정 테스트 기록](../../5차/README.md) · [최종/최종과 파일 비교](../comparisons/final-to-5.md)
 

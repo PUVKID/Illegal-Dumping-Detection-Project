@@ -5,11 +5,27 @@
 <!-- ky-reader:end -->
 
 <a name="-6차-독립-안내"></a>
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 6차 독립 안 내
 
+<div align="center">
+
 [목적·기능·환경·사용법·결과·전체 비교 →](../../docs/versions/round-6.md)
+
+</div>
+
 
 <a name="-6차-독립-안내-1"></a>
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 6차 독립 안 내
 
+<div align="center">
+
 [목적·기능·환경·사용법·결과·전체 비교 →](../../docs/versions/round-6.md)
+
+</div>
+

@@ -8,7 +8,9 @@
 <img src="https://raw.githubusercontent.com/wiki/pedropro/TACO/images/logonav.png" width="25%"/>
 </p>
 
-TACO is a growing image dataset of waste in the wild. It contains images of litter taken under
+**TACO is a growing image dataset of waste in the wild.**
+
+It contains images of litter taken under
 diverse environments: woods, roads and beaches. These images are manually labeled and segmented
 according to a hierarchical taxonomy to train and evaluate object detection algorithms. Currently,
 images are hosted on Flickr and we have a server that is collecting more images and
@@ -33,6 +35,9 @@ TACO is still relatively small, but it is growing. Stay tuned!
 
 # Publications
 
+<img src="../../../../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
+
 For more details check our paper: https://arxiv.org/abs/2003.06975
 
 If you use this dataset and API in a publication, please cite us using: &nbsp;
@@ -46,6 +51,7 @@ If you use this dataset and API in a publication, please cite us using: &nbsp;
 ```
 
 # News
+
 **December 20, 2019** - Added more 785 images and 2642 litter segmentations. <br/>
 **November 20, 2019** - TACO is officially open for new annotations: http://tacodataset.org/annotate
 
