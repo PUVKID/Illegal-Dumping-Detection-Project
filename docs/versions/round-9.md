@@ -1,7 +1,6 @@
 <!-- ky-reader:start -->
-<p align="center"><a href="../../README.md"><img src="../../assets/ky/mark.svg" alt="Home" width="24"/></a> &nbsp; <a href="round-9.md">한국어</a> &nbsp; · &nbsp; <a href="../../en/README.md">English overview</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Illegal-Dumping-Detection-Project&amp;view=doc&amp;file=docs%2Fversions%2Fround-9.md"><strong>웹에서 보기 ↗</strong></a></p>
-<p align="center"><a href="#reading-level-1"><img src="../../assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="#reading-level-2"><img src="../../assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="#reading-level-3"><img src="../../assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="#reading-level-4"><img src="../../assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="#reading-level-5"><img src="../../assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="../../assets/ky/rule.svg" alt="" width="560"/></p>
+<p><a href="../../README.md">프로젝트</a> &nbsp;·&nbsp; <a href="round-9.md">한국어</a> &nbsp;·&nbsp; <a href="../../en/README.md">English overview</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Illegal-Dumping-Detection-Project&amp;view=doc&amp;file=docs%2Fversions%2Fround-9.md">웹에서 보기 ↗</a></p>
+<p><a href="#reading-level-1">LEVEL 1</a> &nbsp;·&nbsp; <a href="#reading-level-2">LEVEL 2</a> &nbsp;·&nbsp; <a href="#reading-level-3">LEVEL 3</a> &nbsp;·&nbsp; <a href="#reading-level-4">LEVEL 4</a> &nbsp;·&nbsp; <a href="#reading-level-5">LEVEL 5</a></p>
 <!-- ky-reader:end -->
 
 <div align="center">
@@ -10,7 +9,7 @@
 
 # 9차·7차수신 재개
 
-**상태 파일 교체 권한 오류로 중단된 7차 자료 수신을 같은 계약으로 재개한 운영 기록입니다. 8차 화면 코드를 복제한 새 앱이나 새 학습 모델이 아닙니다.**
+상태 파일 교체 권한 오류로 중단된 7차 자료 수신을 같은 계약으로 재개한 운영 기록입니다. 8차 화면 코드를 복제한 새 앱이나 새 학습 모델이 아닙니다.
 
 관측 당시 자료 수신이 진행 중이었으며, 학습 완료와 90% 목표 달성은 확인되지 않았습니다.
 
@@ -29,22 +28,19 @@
 
 <a id="reading-level-1"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## LEVEL 1 - Beginner
 
 ### LEVEL 1 · 이 자료가 하는 일과 달라진 점
 
-**상태 파일 교체 권한 오류로 중단된 7차 자료 수신을 같은 계약으로 재개한 운영 기록입니다. 8차 화면 코드를 복제한 새 앱이나 새 학습 모델이 아닙니다.**
+상태 파일 교체 권한 오류로 중단된 7차 자료 수신을 같은 계약으로 재개한 운영 기록입니다. 8차 화면 코드를 복제한 새 앱이나 새 학습 모델이 아닙니다.
 
 관측 당시 자료 수신이 진행 중이었으며, 학습 완료와 90% 목표 달성은 확인되지 않았습니다.
 
 ### LEVEL 1 · 실제 동작을 따라 읽기
 
-**상태 파일 교체 권한 오류로 중단된 7차 자료 수신을 같은 계약으로 재개한 운영 기록입니다. 8차 화면 코드를 복제한 새 앱이나 새 학습 모델이 아닙니다.**
+상태 파일 교체 권한 오류로 중단된 7차 자료 수신을 같은 계약으로 재개한 운영 기록입니다. 8차 화면 코드를 복제한 새 앱이나 새 학습 모델이 아닙니다.
 
 관측 당시 자료 수신이 진행 중이었으며, 학습 완료와 90% 목표 달성은 확인되지 않았습니다.
-
 
 입력 — 7차수신 중단 원인·상태 교체 검사·재개 시 관측 기록
 
@@ -66,7 +62,7 @@
 
 ### LEVEL 1 · 결과와 주의할 범위
 
-**2026-11-02 부분 파일 8,762,207,148바이트까지의 증가와 오류 없음은 당시 수신 관측입니다.**
+2026-11-02 부분 파일 8,762,207,148바이트까지의 증가와 오류 없음은 당시 수신 관측입니다.
 
 GPU 학습 완료·90% 목표 달성의 근거가 아닙니다.
 
@@ -77,7 +73,6 @@ GPU 학습 완료·90% 목표 달성의 근거가 아닙니다.
 
 [자료 폴더](../../9%EC%B0%A8) · [직전 비교·자료 범위](../comparisons/8-to-9.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 
-
 </details>
 
 <details>
@@ -85,13 +80,11 @@ GPU 학습 완료·90% 목표 달성의 근거가 아닙니다.
 
 <a id="reading-level-2"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## LEVEL 2 - Explorer
 
 ### LEVEL 2 · 목적과 구성의 연결
 
-**상태 파일 교체 권한 오류로 중단된 7차 자료 수신을 같은 계약으로 재개한 운영 기록입니다. 8차 화면 코드를 복제한 새 앱이나 새 학습 모델이 아닙니다.**
+상태 파일 교체 권한 오류로 중단된 7차 자료 수신을 같은 계약으로 재개한 운영 기록입니다. 8차 화면 코드를 복제한 새 앱이나 새 학습 모델이 아닙니다.
 
 관측 당시 자료 수신이 진행 중이었으며, 학습 완료와 90% 목표 달성은 확인되지 않았습니다.
 
@@ -121,7 +114,7 @@ Markdown을 읽습니다. 실제 운영 세션·자료·모델은 이 두 문서
 
 ### LEVEL 2 · 관측과 해석을 구분하기
 
-**2026-11-02 부분 파일 8,762,207,148바이트까지의 증가와 오류 없음은 당시 수신 관측입니다.**
+2026-11-02 부분 파일 8,762,207,148바이트까지의 증가와 오류 없음은 당시 수신 관측입니다.
 
 GPU 학습 완료·90% 목표 달성의 근거가 아닙니다.
 
@@ -132,7 +125,6 @@ GPU 학습 완료·90% 목표 달성의 근거가 아닙니다.
 
 [자료 폴더](../../9%EC%B0%A8) · [직전 비교·자료 범위](../comparisons/8-to-9.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 
-
 </details>
 
 <details>
@@ -140,13 +132,11 @@ GPU 학습 완료·90% 목표 달성의 근거가 아닙니다.
 
 <a id="reading-level-3"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## LEVEL 3 - Practitioner
 
 ### LEVEL 3 · 이 차수를 준비하는 범위
 
-**상태 파일 교체 권한 오류로 중단된 7차 자료 수신을 같은 계약으로 재개한 운영 기록입니다. 8차 화면 코드를 복제한 새 앱이나 새 학습 모델이 아닙니다.**
+상태 파일 교체 권한 오류로 중단된 7차 자료 수신을 같은 계약으로 재개한 운영 기록입니다. 8차 화면 코드를 복제한 새 앱이나 새 학습 모델이 아닙니다.
 
 관측 당시 자료 수신이 진행 중이었으며, 학습 완료와 90% 목표 달성은 확인되지 않았습니다.
 
@@ -170,7 +160,7 @@ Markdown을 읽습니다. 실제 운영 세션·자료·모델은 이 두 문서
 
 ### LEVEL 3 · 결과와 실패를 확인하기
 
-**2026-11-02 부분 파일 8,762,207,148바이트까지의 증가와 오류 없음은 당시 수신 관측입니다.**
+2026-11-02 부분 파일 8,762,207,148바이트까지의 증가와 오류 없음은 당시 수신 관측입니다.
 
 GPU 학습 완료·90% 목표 달성의 근거가 아닙니다.
 
@@ -181,12 +171,11 @@ GPU 학습 완료·90% 목표 달성의 근거가 아닙니다.
 
 ### LEVEL 3 · 실행 전 대조할 차수 조건
 
-**상태 파일 교체 권한 오류로 중단된 7차 자료 수신을 같은 계약으로 재개한 운영 기록입니다. 8차 화면 코드를 복제한 새 앱이나 새 학습 모델이 아닙니다.**
+상태 파일 교체 권한 오류로 중단된 7차 자료 수신을 같은 계약으로 재개한 운영 기록입니다. 8차 화면 코드를 복제한 새 앱이나 새 학습 모델이 아닙니다.
 
 관측 당시 자료 수신이 진행 중이었으며, 학습 완료와 90% 목표 달성은 확인되지 않았습니다.
 
 [자료 폴더](../../9%EC%B0%A8) · [직전 비교·자료 범위](../comparisons/8-to-9.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
-
 
 </details>
 
@@ -195,13 +184,11 @@ GPU 학습 완료·90% 목표 달성의 근거가 아닙니다.
 
 <a id="reading-level-4"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## LEVEL 4 - Advanced
 
 ### LEVEL 4 · 설계 의도와 검토 경계
 
-**상태 파일 교체 권한 오류로 중단된 7차 자료 수신을 같은 계약으로 재개한 운영 기록입니다. 8차 화면 코드를 복제한 새 앱이나 새 학습 모델이 아닙니다.**
+상태 파일 교체 권한 오류로 중단된 7차 자료 수신을 같은 계약으로 재개한 운영 기록입니다. 8차 화면 코드를 복제한 새 앱이나 새 학습 모델이 아닙니다.
 
 관측 당시 자료 수신이 진행 중이었으며, 학습 완료와 90% 목표 달성은 확인되지 않았습니다.
 
@@ -253,23 +240,18 @@ GPU 학습 완료·90% 목표 달성의 근거가 아닙니다.
 
 <a id="reading-level-5"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## LEVEL 5 - Expert
 
 기존의 전체 설명·표·코드·함수 참조·파일별 비교는 아래에 그대로 이어집니다. [자료 폴더](../../9%EC%B0%A8) · [직전 비교·자료 범위](../comparisons/8-to-9.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 <!-- reading-levels:end -->
 
-
 [프로젝트](../../README.md) · [전체 차수](../REVISION_INDEX.md) · [원본 자료](../../9%EC%B0%A8) · [← 이전: 8차](round-8.md) · [다음: 10차 →](round-10.md)
 
 <a name="-목적과-이-차수의-역할"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 목적과 이 차수의 역할
 
-**상태 파일 교체 권한 오류로 중단된 7차 자료 수신을 같은 계약으로 재개한 운영 기록입니다. 8차 화면 코드를 복제한 새 앱이나 새 학습 모델이 아닙니다.**
+상태 파일 교체 권한 오류로 중단된 7차 자료 수신을 같은 계약으로 재개한 운영 기록입니다. 8차 화면 코드를 복제한 새 앱이나 새 학습 모델이 아닙니다.
 
 관측 당시 자료 수신이 진행 중이었으며, 학습 완료와 90% 목표 달성은 확인되지 않았습니다.
 
@@ -277,18 +259,13 @@ GPU 학습 완료·90% 목표 달성의 근거가 아닙니다.
 
 <a name="-핵심-기능과-보존-범위"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 핵심 기능과 보존 범위
 
 **항목:** 1
 
 **이 차수에서 확인할 내용:** 상태 파일 교체 권한 오류로 중단된 7차 자료 수신을 같은 계약으로 재개한 운영 기록입니다. 8차 화면 코드를 복제한 새 앱이나 새 학습 모델이 아닙니다. 관측 당시 자료 수신이 진행 중이었으며, 학습 완료와 90% 목표 달성은 확인되지 않았습니다.
 
-
 <a name="-입력처리출력"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 입력·처리·출력
 
@@ -302,8 +279,6 @@ GPU 학습 완료·90% 목표 달성의 근거가 아닙니다.
 
 <a name="️-화면과-사용-흐름"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 화면과 사용 흐름
 
 1.
@@ -316,8 +291,6 @@ GPU 학습 완료·90% 목표 달성의 근거가 아닙니다.
 
 <a name="-실제-자료-구성"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 실제 자료 구성
 
 | 경로 | 자료 종류 |
@@ -328,8 +301,6 @@ GPU 학습 완료·90% 목표 달성의 근거가 아닙니다.
 <a name="setup"></a>
 
 <a name="-설치-환경과-실행사용법"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 설치 환경과 실행·사용법
 
@@ -343,17 +314,13 @@ GPU 학습 완료·90% 목표 달성의 근거가 아닙니다.
 
 <a name="-처리-결과와-출력-읽기"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 처리 결과와 출력 읽기
 
-**2026-11-02 부분 파일 8,762,207,148바이트까지의 증가와 오류 없음은 당시 수신 관측입니다.**
+2026-11-02 부분 파일 8,762,207,148바이트까지의 증가와 오류 없음은 당시 수신 관측입니다.
 
 GPU 학습 완료·90% 목표 달성의 근거가 아닙니다.
 
 <a name="️-제약과-문제-해결"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 제약과 문제 해결
 
@@ -365,8 +332,6 @@ GPU 학습 완료·90% 목표 달성의 근거가 아닙니다.
 <a name="changes"></a>
 
 <a name="-직전-자료와-전체-비교"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 직전 자료와 전체 비교
 
@@ -386,4 +351,3 @@ GPU 학습 완료·90% 목표 달성의 근거가 아닙니다.
 [프로젝트](../../README.md) · [전체 차수](../REVISION_INDEX.md) · [원본 자료](../../9%EC%B0%A8) · [← 이전: 8차](round-8.md) · [다음: 10차 →](round-10.md)
 
 </details>
-

@@ -1,22 +1,17 @@
 <!-- ky-reader:start -->
-<p align="center"><img src="../assets/ky/mark.svg" alt="" width="54"/></p>
 <a name="illegal-dumping-detection-project"></a>
-<h1 align="center" id="project-title">Illegal Dumping Detection Project</h1>
-<p align="center">Relate stationary objects to departing people to identify events for review.</p>
-<p align="center"><a href="../README.md">한국어</a> &nbsp; · &nbsp; <a href="README.md">English</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=en#project=Illegal-Dumping-Detection-Project"><strong>Open explorer ↗</strong></a></p>
-<p align="center"><a href="docs/levels/level1.md"><img src="../assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="docs/levels/level2.md"><img src="../assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="docs/levels/level3.md"><img src="../assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="docs/levels/level4.md"><img src="../assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="docs/levels/level5.md"><img src="../assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="../assets/ky/rule.svg" alt="" width="560"/></p>
+<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="../assets/ky/mark-static.svg"><img src="../assets/ky/mark.svg" width="34" alt="" /></picture></p>
+<h1 id="project-title">Illegal Dumping Detection Project</h1>
+<p>Relate stationary objects to departing people to identify events for review.</p>
+<p><a href="../README.md">한국어</a> &nbsp;·&nbsp; <a href="README.md">English</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=en#project=Illegal-Dumping-Detection-Project">Open explorer ↗</a></p>
+<p><a href="docs/levels/level1.md">LEVEL 1 · Beginner</a> &nbsp;·&nbsp; <a href="docs/levels/level2.md">LEVEL 2 · Explorer</a> &nbsp;·&nbsp; <a href="docs/levels/level3.md">LEVEL 3 · Practitioner</a> &nbsp;·&nbsp; <a href="docs/levels/level4.md">LEVEL 4 · Advanced</a> &nbsp;·&nbsp; <a href="docs/levels/level5.md">LEVEL 5 · Expert</a></p>
 <!-- ky-reader:end -->
 
 <a name="-illegal-dumping-detection-project"></a>
 
-
-
 This project identifies suspected dumping events by analyzing how long objects remain stationary and when nearby people leave.
 
 <!-- project-levels:start -->
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Choose a reading level
 
@@ -30,7 +25,6 @@ This project identifies suspected dumping events by analyzing how long objects r
 
 Every guide covers the same project and all revisions. The existing detailed content is preserved below.
 <!-- project-levels:end -->
-
 
 **Technical field:** Computer vision › Object detection and tracking › Event candidates based on stationary objects and nearby people
 
@@ -46,8 +40,6 @@ Every guide covers the same project and all revisions. The existing detailed con
 <a name="implementation-details"></a>
 
 <a name="-데이터학습화면복구보고서를-나눈-구성"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Separating data, training, interface, recovery, and reporting
 
@@ -87,20 +79,15 @@ A single-frame illustration likewise is neither a behavior judgment nor a recalc
 
 [Code, conditions, observations, and full comparisons for every revision (Korean source)](../docs/REVISION_INDEX.md)
 
-
 <a name="️-차수별-개발-흐름"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Development across revisions
 
 [**Browse Revisions 1–14 and the final version →** (Korean source)](../docs/REVISION_INDEX.md)
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Public revisions and comparisons
 
-**Comparisons use actual bytes with each public subfolder aligned by relative path.**
+Comparisons use actual bytes with each public subfolder aligned by relative path.
 
 Differences between materials serving different purposes do not establish performance changes.
 
@@ -128,10 +115,7 @@ Revision 6 preserves selected pre-change files, not all of Revision 5. The Revis
 | **Revision 13** | **Original-ID recovery and effective contracts** · [Material folder](../13차) · [Details (Korean source)](../docs/versions/round-13.md) · [Full previous comparison (Korean source)](../docs/comparisons/12-to-13.md) |
 | **Revision 14** | **DMF document-integrity application** · [Material folder](../14차) · [Details (Korean source)](../docs/versions/round-14.md) · [Full previous comparison (Korean source)](../docs/comparisons/13-to-14.md) |
 
-
 <a name="️-현재-실험을-보여-주는-10차-대시보드"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Revision 10 dashboard showing the actual experiment
 
@@ -151,17 +135,13 @@ Example dates and values in the mockup are not used as actual experiment results
 
 <a name="‍-제가-구현한-부분"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## My implementation
 
-**I wrote code for trash-object dataset preparation, training/evaluation, video inference, and organizing experimental results.**
+I wrote code for trash-object dataset preparation, training/evaluation, video inference, and organizing experimental results.
 
 Revision-specific code and metrics are linked so that my contributions can be inspected.
 
 <a name="-주요-개발-내용"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Main development work
 
@@ -180,8 +160,6 @@ These are results recorded in the experiment report.
 
 <a name="-입력처리출력"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Input, processing, and output
 
 | Stage | What this project covers |
@@ -190,14 +168,11 @@ These are results recorded in the experiment report.
 | **Processing** | YOLO detection, IoU association, and stationary-time/person-departure conditions |
 | **Output** | Review candidates, result videos, CSV files, and reports |
 
-
 ---
 
 <a name="introduction"></a>
 
 <a name="-프로젝트-소개"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Project overview
 
@@ -233,8 +208,6 @@ flowchart LR
 
 <a name="-저장소-구성"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Repository structure
 
 Experiment entry points and main modules:
@@ -269,11 +242,9 @@ Experiment entry points and main modules:
 
 <a name="-주요-기술과-실행-구조"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Main technologies and execution structure
 
-**Ultralytics detects objects and OpenCV processes frames.**
+Ultralytics detects objects and OpenCV processes frames.
 
 The task server uses Linux file locks and process status; the local launcher communicates with task code inside Docker.
 
@@ -324,7 +295,6 @@ The existence of download code is distinct from permission to redistribute the a
 **Stage:** Target check
 
 **Final Revision 3 code setting:** Check whether precision and recall are each at least 0.90 at IoU 0.50
-
 
 These are experiment settings and decision criteria. Earlier revisions use reduced inputs; later evaluation uses original resolution.
 
@@ -384,8 +354,6 @@ Check the original README and LICENSE together.
 
 <a name="-빠른-시작"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Quick start
 
 <a name="-노트북부터-살펴보기"></a>
@@ -425,8 +393,6 @@ Original video and training weights must be prepared separately.
 
 <a name="-데이터-구성과-실험-설정"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Data and experiment settings
 
 <a name="-보존한-최종-성능-보고서"></a>
@@ -447,7 +413,6 @@ The target of at least 90% precision and 90% recall was not met. The report's 5 
 
 GitHub may display HTML as source; download the report folder and open it in a local browser.
 
-
 | Component | Role |
 | :--- | :--- |
 | **TACO-related code** | Reference for downloading trash data and processing detection data |
@@ -466,8 +431,6 @@ Performance comparisons use the same data splits, models, and inference conditio
 <a name="troubleshooting"></a>
 
 <a name="️-문제-해결"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Troubleshooting
 
@@ -488,28 +451,19 @@ Performance comparisons use the same data splits, models, and inference conditio
 
 </div>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 2026-10-30 execution and additional-training materials
 
 [D-drive dashboard and Revision 5 code (Korean source)](../5차/README.md) record execution conditions and post-training error diagnosis. Final performance evaluation must be checked separately.
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Revision 7 training with additional large-scale data
 
 [Revision 7 code and execution conditions (Korean source)](../7차/README.md) describe original preservation, source balancing, split evaluation, and independent tasks. Data reception and automatic preparation started on 2026-10-30; long-running training completion and achievement of 90% are not yet confirmed in this record.
 
-
 [Full public-file comparisons, including comments, whitespace, documents, and reports → (Korean source)](../docs/FOLDER_COMPARISONS.md)
 
-
 [Full public-file comparisons, including comments, whitespace, documents, and reports → (Korean source)](../docs/FOLDER_COMPARISONS.md)
-
 
 <a name="️-11차-수신-복구"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Revision 11 reception recovery
 
@@ -527,13 +481,11 @@ A match for the 16 baseline files in the current local installation is distinct 
 
 <a name="-12차-실험-보고서-도구"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Revision 12 experiment-report tools
 
 [Report-generation tool (Korean source)](../12차/README.md) · [Public change record (Korean source)](../docs/changes/2026-11-02-12차보고서도구.md) · [Comparison with Revision 11 (Korean source)](../docs/comparisons/11-to-12.md)
 
-**This post-processing tool checks frozen results after the specified experiment ends, then creates Word and a PDF of the same manuscript.**
+This post-processing tool checks frozen results after the specified experiment ends, then creates Word and a PDF of the same manuscript.
 
 Actual performance and target achievement are determined from experiment measurements; the published fixed text is not an actual final report.
 
@@ -545,8 +497,6 @@ Do not replace baseline hashes with current values to bypass it. Check the fixed
 
 <a name="-최종-배포-사용안내"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Final-distribution user guide
 
 The [original user guide](../최종/최종/사용안내.txt) is available alongside the existing final report.
@@ -554,8 +504,6 @@ The [original user guide](../최종/최종/사용안내.txt) is available alongs
 This existing document covers Docker, CleanView execution, and result locations. It is linked with the [document-addition record (Korean source)](../docs/changes/2026-11-02-배포사용안내.md) and [full text comparison for this update](../docs/comparisons/2026-11-02-deployment-guide.patch).
 
 It adds no new product-development revision or experiment result.
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## DMF application for the ICT safety course
 

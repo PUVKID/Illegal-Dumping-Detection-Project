@@ -1,7 +1,6 @@
 <!-- ky-reader:start -->
-<p align="center"><a href="../../README.md"><img src="../../assets/ky/mark.svg" alt="Home" width="24"/></a> &nbsp; <a href="docker-experiment.md">한국어</a> &nbsp; · &nbsp; <a href="../../en/README.md">English overview</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Illegal-Dumping-Detection-Project&amp;view=doc&amp;file=docs%2Fversions%2Fdocker-experiment.md"><strong>웹에서 보기 ↗</strong></a></p>
-<p align="center"><a href="#reading-level-1"><img src="../../assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="#reading-level-2"><img src="../../assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="#reading-level-3"><img src="../../assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="#reading-level-4"><img src="../../assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="#reading-level-5"><img src="../../assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="../../assets/ky/rule.svg" alt="" width="560"/></p>
+<p><a href="../../README.md">프로젝트</a> &nbsp;·&nbsp; <a href="docker-experiment.md">한국어</a> &nbsp;·&nbsp; <a href="../../en/README.md">English overview</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Illegal-Dumping-Detection-Project&amp;view=doc&amp;file=docs%2Fversions%2Fdocker-experiment.md">웹에서 보기 ↗</a></p>
+<p><a href="#reading-level-1">LEVEL 1</a> &nbsp;·&nbsp; <a href="#reading-level-2">LEVEL 2</a> &nbsp;·&nbsp; <a href="#reading-level-3">LEVEL 3</a> &nbsp;·&nbsp; <a href="#reading-level-4">LEVEL 4</a> &nbsp;·&nbsp; <a href="#reading-level-5">LEVEL 5</a></p>
 <!-- ky-reader:end -->
 
 <div align="center">
@@ -29,8 +28,6 @@
 
 <a id="reading-level-1"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## LEVEL 1 - Beginner
 
 ### LEVEL 1 · 이 자료가 하는 일과 달라진 점
@@ -55,7 +52,7 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 ### LEVEL 1 · 준비하고 확인할 것
 
-**선택한 차수의 노트북·requirements·Docker 및 설정을 확인합니다.**
+선택한 차수의 노트북·requirements·Docker 및 설정을 확인합니다.
 
 데이터셋·학습 가중치·실행 환경은 공개 코드와 별도일 수 있습니다. 이전 차수의 모델을 요구하는 경로는 해당 모델과 계약이 함께 필요합니다.
 
@@ -96,9 +93,7 @@ matplotlib
 
 **정의된 옵션 이름:** `--dataset_dir`, `--test_percentage`, `--val_percentage`, `--nr_trials`
 
-
 각 옵션의 기본 값·필수값·부작용은 해당 main과 인자 정의를 함께 확인합니다.
-
 
 <details>
 <summary><strong>함수 역할·기본값·입력 거부 조건의 세부 참조</strong></summary>
@@ -106,7 +101,6 @@ matplotlib
 다음 항목은 이 자료의 Python 소스에 명시된 선언입니다. 전체 분기와 호출 순서는 각 행의 코드 위치에서 이어서 읽을 수 있습니다.
 
 #### LEVEL 1 · [3차실험/trash_round3/app/backend.py](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/app/backend.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -152,9 +146,7 @@ matplotlib
 
 **오류 메시지:** 잘못된 작업 ID
 
-
 #### LEVEL 1 · [3차실험/trash_round3/app/data_pipeline.py](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/app/data_pipeline.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -163,7 +155,6 @@ matplotlib
 | [`SEED`](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/app/data_pipeline.py#L11) | `정의=20261013` |
 
 #### LEVEL 1 · [3차실험/trash_round3/app/detector.py](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/app/detector.py)
-
 
 **거부 조건:** [`not any(weights.is_relative_to(r.resolve()) for r in [ROOT/'runs']) or not weights.is_file() or weights.suffix!='.pt'`](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/app/detector.py#L60)
 
@@ -185,9 +176,7 @@ matplotlib
 
 **오류 메시지:** 구역은 0~1 좌표의 다각형이어야 합니다.
 
-
 #### LEVEL 1 · [3차실험/trash_round3/app/launcher.py](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/app/launcher.py)
-
 
 **설정·옵션:** [`--no-browser`](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/app/launcher.py#L132)
 
@@ -221,7 +210,6 @@ matplotlib
 
 **코드의 선언:** `정의=subprocess.CREATE_NO_WINDOW if os.name=='nt' else 0`
 
-
 **거부 조건:** [`'..' in p.parts or not p.is_relative_to(PurePosixPath(REMOTE+'/results'))`](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/app/launcher.py#L58)
 
 **오류 메시지:** 잘못된 결과 경로
@@ -242,9 +230,7 @@ matplotlib
 
 **오류 메시지:** 영상 업로드가 중단되었습니다.
 
-
 #### LEVEL 1 · [3차실험/trash_round3/app/make_report.py](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/app/make_report.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -252,7 +238,6 @@ matplotlib
 | [`OUT`](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/app/make_report.py#L11) | `정의=ROOT/'report'` |
 
 #### LEVEL 1 · [3차실험/trash_round3/data/taco/detector/detector.py](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/data/taco/detector/detector.py)
-
 
 **설정·옵션:** [`command`](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/data/taco/detector/detector.py#L201)
 
@@ -298,9 +283,7 @@ matplotlib
 
 **코드의 선언:** `정의=os.path.join(ROOT_DIR, "logs")`
 
-
 #### LEVEL 1 · [3차실험/trash_round3/data/taco/detector/split_dataset.py](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/data/taco/detector/split_dataset.py)
-
 
 **설정·옵션:** [`--dataset_dir`](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/data/taco/detector/split_dataset.py#L10)
 
@@ -318,9 +301,7 @@ matplotlib
 
 **코드의 선언:** `type=int; default=10; required=False; help='Number of splits'`
 
-
 #### LEVEL 1 · [3차실험/trash_round3/data/taco/detector/visualize.py](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/data/taco/detector/visualize.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -328,11 +309,9 @@ matplotlib
 
 #### LEVEL 1 · [3차실험/trash_round3/data/taco/download.py](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/data/taco/download.py)
 
-
 **설정·옵션:** [`--dataset_path`](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/data/taco/download.py#L15)
 
 **코드의 선언:** `required=False; default='./data/annotations.json'; help='Path to annotations'`
-
 
 </details>
 
@@ -343,7 +322,7 @@ matplotlib
 
 ### LEVEL 1 · 결과와 주의할 범위
 
-**precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함께 읽습니다.**
+precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함께 읽습니다.
 
 객체 탐지, 영상 사건 후보, 실제 투기 행위 판단은 다른 평가 대상입니다. 목표 90%와 완료된 시험 성적을 구분합니다.
 
@@ -355,15 +334,12 @@ matplotlib
 
 [자료 폴더](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98) · [직전 비교·자료 범위](../comparisons/docker-to-3.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 2 · Explorer — 구성과 연결 원리</strong></summary>
 
 <a id="reading-level-2"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 2 - Explorer
 
@@ -433,9 +409,7 @@ matplotlib
 
 **정의된 옵션 이름:** `--dataset_dir`, `--test_percentage`, `--val_percentage`, `--nr_trials`
 
-
 각 옵션의 기본 값·필수값·부작용은 해당 main과 인자 정의를 함께 확인합니다.
-
 
 <details>
 <summary><strong>함수 역할·기본값·입력 거부 조건의 세부 참조</strong></summary>
@@ -443,7 +417,6 @@ matplotlib
 다음 항목은 이 자료의 Python 소스에 명시된 선언입니다. 전체 분기와 호출 순서는 각 행의 코드 위치에서 이어서 읽을 수 있습니다.
 
 #### LEVEL 2 · [3차실험/trash_round3/app/backend.py](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/app/backend.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -489,9 +462,7 @@ matplotlib
 
 **오류 메시지:** 잘못된 작업 ID
 
-
 #### LEVEL 2 · [3차실험/trash_round3/app/data_pipeline.py](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/app/data_pipeline.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -500,7 +471,6 @@ matplotlib
 | [`SEED`](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/app/data_pipeline.py#L11) | `정의=20261013` |
 
 #### LEVEL 2 · [3차실험/trash_round3/app/detector.py](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/app/detector.py)
-
 
 **거부 조건:** [`not any(weights.is_relative_to(r.resolve()) for r in [ROOT/'runs']) or not weights.is_file() or weights.suffix!='.pt'`](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/app/detector.py#L60)
 
@@ -522,9 +492,7 @@ matplotlib
 
 **오류 메시지:** 구역은 0~1 좌표의 다각형이어야 합니다.
 
-
 #### LEVEL 2 · [3차실험/trash_round3/app/launcher.py](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/app/launcher.py)
-
 
 **설정·옵션:** [`--no-browser`](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/app/launcher.py#L132)
 
@@ -558,7 +526,6 @@ matplotlib
 
 **코드의 선언:** `정의=subprocess.CREATE_NO_WINDOW if os.name=='nt' else 0`
 
-
 **거부 조건:** [`'..' in p.parts or not p.is_relative_to(PurePosixPath(REMOTE+'/results'))`](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/app/launcher.py#L58)
 
 **오류 메시지:** 잘못된 결과 경로
@@ -579,9 +546,7 @@ matplotlib
 
 **오류 메시지:** 영상 업로드가 중단되었습니다.
 
-
 #### LEVEL 2 · [3차실험/trash_round3/app/make_report.py](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/app/make_report.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -589,7 +554,6 @@ matplotlib
 | [`OUT`](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/app/make_report.py#L11) | `정의=ROOT/'report'` |
 
 #### LEVEL 2 · [3차실험/trash_round3/data/taco/detector/detector.py](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/data/taco/detector/detector.py)
-
 
 **설정·옵션:** [`command`](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/data/taco/detector/detector.py#L201)
 
@@ -635,9 +599,7 @@ matplotlib
 
 **코드의 선언:** `정의=os.path.join(ROOT_DIR, "logs")`
 
-
 #### LEVEL 2 · [3차실험/trash_round3/data/taco/detector/split_dataset.py](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/data/taco/detector/split_dataset.py)
-
 
 **설정·옵션:** [`--dataset_dir`](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/data/taco/detector/split_dataset.py#L10)
 
@@ -655,9 +617,7 @@ matplotlib
 
 **코드의 선언:** `type=int; default=10; required=False; help='Number of splits'`
 
-
 #### LEVEL 2 · [3차실험/trash_round3/data/taco/detector/visualize.py](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/data/taco/detector/visualize.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -665,17 +625,15 @@ matplotlib
 
 #### LEVEL 2 · [3차실험/trash_round3/data/taco/download.py](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/data/taco/download.py)
 
-
 **설정·옵션:** [`--dataset_path`](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/data/taco/download.py#L15)
 
 **코드의 선언:** `required=False; default='./data/annotations.json'; help='Path to annotations'`
-
 
 </details>
 
 ### LEVEL 2 · 관측과 해석을 구분하기
 
-**precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함께 읽습니다.**
+precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함께 읽습니다.
 
 객체 탐지, 영상 사건 후보, 실제 투기 행위 판단은 다른 평가 대상입니다. 목표 90%와 완료된 시험 성적을 구분합니다.
 
@@ -687,15 +645,12 @@ matplotlib
 
 [자료 폴더](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98) · [직전 비교·자료 범위](../comparisons/docker-to-3.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 3 · Practitioner — 준비·실행·결과 확인</strong></summary>
 
 <a id="reading-level-3"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 3 - Practitioner
 
@@ -744,9 +699,7 @@ matplotlib
 
 **정의된 옵션 이름:** `--dataset_dir`, `--test_percentage`, `--val_percentage`, `--nr_trials`
 
-
 각 옵션의 기본 값·필수값·부작용은 해당 main과 인자 정의를 함께 확인합니다.
-
 
 <details>
 <summary><strong>함수 역할·기본값·입력 거부 조건의 세부 참조</strong></summary>
@@ -754,7 +707,6 @@ matplotlib
 다음 항목은 이 자료의 Python 소스에 명시된 선언입니다. 전체 분기와 호출 순서는 각 행의 코드 위치에서 이어서 읽을 수 있습니다.
 
 #### LEVEL 3 · [3차실험/trash_round3/app/backend.py](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/app/backend.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -800,9 +752,7 @@ matplotlib
 
 **오류 메시지:** 잘못된 작업 ID
 
-
 #### LEVEL 3 · [3차실험/trash_round3/app/data_pipeline.py](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/app/data_pipeline.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -811,7 +761,6 @@ matplotlib
 | [`SEED`](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/app/data_pipeline.py#L11) | `정의=20261013` |
 
 #### LEVEL 3 · [3차실험/trash_round3/app/detector.py](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/app/detector.py)
-
 
 **거부 조건:** [`not any(weights.is_relative_to(r.resolve()) for r in [ROOT/'runs']) or not weights.is_file() or weights.suffix!='.pt'`](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/app/detector.py#L60)
 
@@ -833,9 +782,7 @@ matplotlib
 
 **오류 메시지:** 구역은 0~1 좌표의 다각형이어야 합니다.
 
-
 #### LEVEL 3 · [3차실험/trash_round3/app/launcher.py](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/app/launcher.py)
-
 
 **설정·옵션:** [`--no-browser`](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/app/launcher.py#L132)
 
@@ -869,7 +816,6 @@ matplotlib
 
 **코드의 선언:** `정의=subprocess.CREATE_NO_WINDOW if os.name=='nt' else 0`
 
-
 **거부 조건:** [`'..' in p.parts or not p.is_relative_to(PurePosixPath(REMOTE+'/results'))`](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/app/launcher.py#L58)
 
 **오류 메시지:** 잘못된 결과 경로
@@ -890,9 +836,7 @@ matplotlib
 
 **오류 메시지:** 영상 업로드가 중단되었습니다.
 
-
 #### LEVEL 3 · [3차실험/trash_round3/app/make_report.py](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/app/make_report.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -900,7 +844,6 @@ matplotlib
 | [`OUT`](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/app/make_report.py#L11) | `정의=ROOT/'report'` |
 
 #### LEVEL 3 · [3차실험/trash_round3/data/taco/detector/detector.py](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/data/taco/detector/detector.py)
-
 
 **설정·옵션:** [`command`](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/data/taco/detector/detector.py#L201)
 
@@ -946,9 +889,7 @@ matplotlib
 
 **코드의 선언:** `정의=os.path.join(ROOT_DIR, "logs")`
 
-
 #### LEVEL 3 · [3차실험/trash_round3/data/taco/detector/split_dataset.py](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/data/taco/detector/split_dataset.py)
-
 
 **설정·옵션:** [`--dataset_dir`](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/data/taco/detector/split_dataset.py#L10)
 
@@ -966,9 +907,7 @@ matplotlib
 
 **코드의 선언:** `type=int; default=10; required=False; help='Number of splits'`
 
-
 #### LEVEL 3 · [3차실험/trash_round3/data/taco/detector/visualize.py](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/data/taco/detector/visualize.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -976,11 +915,9 @@ matplotlib
 
 #### LEVEL 3 · [3차실험/trash_round3/data/taco/download.py](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/data/taco/download.py)
 
-
 **설정·옵션:** [`--dataset_path`](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/data/taco/download.py#L15)
 
 **코드의 선언:** `required=False; default='./data/annotations.json'; help='Path to annotations'`
-
 
 </details>
 
@@ -1001,7 +938,7 @@ matplotlib
 
 ### LEVEL 3 · 결과와 실패를 확인하기
 
-**precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함께 읽습니다.**
+precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함께 읽습니다.
 
 객체 탐지, 영상 사건 후보, 실제 투기 행위 판단은 다른 평가 대상입니다. 목표 90%와 완료된 시험 성적을 구분합니다.
 
@@ -1019,15 +956,12 @@ matplotlib
 
 [자료 폴더](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98) · [직전 비교·자료 범위](../comparisons/docker-to-3.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 4 · Advanced — 구현·설계·실패 처리</strong></summary>
 
 <a id="reading-level-4"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 4 - Advanced
 
@@ -1077,7 +1011,6 @@ matplotlib
 
 **원문에 정의된 역할·구성:** 노트북 16개 셀
 
-
 | 단계 | 내용 |
 | :---: | :--- |
 | **입력** | 쓰레기 영상·라벨·모델·선택한 차수 설정 |
@@ -1086,7 +1019,7 @@ matplotlib
 
 ### LEVEL 4 · 조건·변경·결과를 함께 검토하기
 
-**선택한 차수의 노트북·requirements·Docker 및 설정을 확인합니다.**
+선택한 차수의 노트북·requirements·Docker 및 설정을 확인합니다.
 
 데이터셋·학습 가중치·실행 환경은 공개 코드와 별도일 수 있습니다. 이전 차수의 모델을 요구하는 경로는 해당 모델과 계약이 함께 필요합니다.
 
@@ -1127,9 +1060,7 @@ matplotlib
 
 **정의된 옵션 이름:** `--dataset_dir`, `--test_percentage`, `--val_percentage`, `--nr_trials`
 
-
 각 옵션의 기본 값·필수값·부작용은 해당 main과 인자 정의를 함께 확인합니다.
-
 
 <details>
 <summary><strong>함수 역할·기본값·입력 거부 조건의 세부 참조</strong></summary>
@@ -1137,7 +1068,6 @@ matplotlib
 다음 항목은 이 자료의 Python 소스에 명시된 선언입니다. 전체 분기와 호출 순서는 각 행의 코드 위치에서 이어서 읽을 수 있습니다.
 
 #### LEVEL 4 · [3차실험/trash_round3/app/backend.py](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/app/backend.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -1183,9 +1113,7 @@ matplotlib
 
 **오류 메시지:** 잘못된 작업 ID
 
-
 #### LEVEL 4 · [3차실험/trash_round3/app/data_pipeline.py](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/app/data_pipeline.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -1194,7 +1122,6 @@ matplotlib
 | [`SEED`](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/app/data_pipeline.py#L11) | `정의=20261013` |
 
 #### LEVEL 4 · [3차실험/trash_round3/app/detector.py](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/app/detector.py)
-
 
 **거부 조건:** [`not any(weights.is_relative_to(r.resolve()) for r in [ROOT/'runs']) or not weights.is_file() or weights.suffix!='.pt'`](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/app/detector.py#L60)
 
@@ -1216,9 +1143,7 @@ matplotlib
 
 **오류 메시지:** 구역은 0~1 좌표의 다각형이어야 합니다.
 
-
 #### LEVEL 4 · [3차실험/trash_round3/app/launcher.py](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/app/launcher.py)
-
 
 **설정·옵션:** [`--no-browser`](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/app/launcher.py#L132)
 
@@ -1252,7 +1177,6 @@ matplotlib
 
 **코드의 선언:** `정의=subprocess.CREATE_NO_WINDOW if os.name=='nt' else 0`
 
-
 **거부 조건:** [`'..' in p.parts or not p.is_relative_to(PurePosixPath(REMOTE+'/results'))`](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/app/launcher.py#L58)
 
 **오류 메시지:** 잘못된 결과 경로
@@ -1273,9 +1197,7 @@ matplotlib
 
 **오류 메시지:** 영상 업로드가 중단되었습니다.
 
-
 #### LEVEL 4 · [3차실험/trash_round3/app/make_report.py](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/app/make_report.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -1283,7 +1205,6 @@ matplotlib
 | [`OUT`](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/app/make_report.py#L11) | `정의=ROOT/'report'` |
 
 #### LEVEL 4 · [3차실험/trash_round3/data/taco/detector/detector.py](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/data/taco/detector/detector.py)
-
 
 **설정·옵션:** [`command`](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/data/taco/detector/detector.py#L201)
 
@@ -1329,9 +1250,7 @@ matplotlib
 
 **코드의 선언:** `정의=os.path.join(ROOT_DIR, "logs")`
 
-
 #### LEVEL 4 · [3차실험/trash_round3/data/taco/detector/split_dataset.py](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/data/taco/detector/split_dataset.py)
-
 
 **설정·옵션:** [`--dataset_dir`](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/data/taco/detector/split_dataset.py#L10)
 
@@ -1349,9 +1268,7 @@ matplotlib
 
 **코드의 선언:** `type=int; default=10; required=False; help='Number of splits'`
 
-
 #### LEVEL 4 · [3차실험/trash_round3/data/taco/detector/visualize.py](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/data/taco/detector/visualize.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -1359,11 +1276,9 @@ matplotlib
 
 #### LEVEL 4 · [3차실험/trash_round3/data/taco/download.py](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/data/taco/download.py)
 
-
 **설정·옵션:** [`--dataset_path`](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/data/taco/download.py#L15)
 
 **코드의 선언:** `required=False; default='./data/annotations.json'; help='Path to annotations'`
-
 
 </details>
 
@@ -1397,19 +1312,14 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 <a id="reading-level-5"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## LEVEL 5 - Expert
 
 기존의 전체 설명·표·코드·함수 참조·파일별 비교는 아래에 그대로 이어집니다. [자료 폴더](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98) · [직전 비교·자료 범위](../comparisons/docker-to-3.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 <!-- reading-levels:end -->
 
-
 [프로젝트](../../README.md) · [전체 차수](../REVISION_INDEX.md) · [원본 자료](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98)
 
 <a name="-목적과-이-차수의-역할"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 목적과 이 차수의 역할
 
@@ -1421,18 +1331,13 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 <a name="-핵심-기능과-보존-범위"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 핵심 기능과 보존 범위
 
 **항목:** 1
 
 **이 차수에서 확인할 내용:** 도커 실험의 앱과 설정을 보관합니다. 폴더 이름만으로 정확한 차수나 시간 순서를 확정하지 않습니다. 비교는 동일 상대 경로 기준이며 용도와 위치가 달라 대부분 추가·삭제로 나타날 수 있습니다.
 
-
 <a name="-입력처리출력"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 입력·처리·출력
 
@@ -1445,8 +1350,6 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 <a name="usage"></a>
 
 <a name="️-화면과-사용-흐름"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 화면과 사용 흐름
 
@@ -1461,8 +1364,6 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 <a name="-실제-자료-구성"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 실제 자료 구성
 
 | 경로 | 자료 종류 |
@@ -1472,8 +1373,6 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 | **[README.md](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/README.md)** | MD 파일 |
 
 <a name="-주요-모듈과-코드-읽기"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 주요 모듈과 코드 읽기
 
@@ -1513,16 +1412,13 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 **원문에 정의된 역할·구성:** 노트북 16개 셀
 
-
 <a name="setup"></a>
 
 <a name="-설치-환경과-실행사용법"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 설치 환경과 실행·사용법
 
-**선택한 차수의 노트북·requirements·Docker 및 설정을 확인합니다.**
+선택한 차수의 노트북·requirements·Docker 및 설정을 확인합니다.
 
 데이터셋·학습 가중치·실행 환경은 공개 코드와 별도일 수 있습니다. 이전 차수의 모델을 요구하는 경로는 해당 모델과 계약이 함께 필요합니다.
 
@@ -1567,9 +1463,7 @@ matplotlib
 
 **정의된 옵션 이름:** `--dataset_dir`, `--test_percentage`, `--val_percentage`, `--nr_trials`
 
-
 각 옵션의 기본 값·필수값·부작용은 해당 main과 인자 정의를 함께 확인합니다.
-
 
 <details>
 <summary><strong>함수 역할·기본값·입력 거부 조건의 세부 참조</strong></summary>
@@ -1577,7 +1471,6 @@ matplotlib
 다음 항목은 이 자료의 Python 소스에 명시된 선언입니다. 전체 분기와 호출 순서는 각 행의 코드 위치에서 이어서 읽을 수 있습니다.
 
 ### [3차실험/trash_round3/app/backend.py](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/app/backend.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -1623,9 +1516,7 @@ matplotlib
 
 **오류 메시지:** 잘못된 작업 ID
 
-
 ### [3차실험/trash_round3/app/data_pipeline.py](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/app/data_pipeline.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -1634,7 +1525,6 @@ matplotlib
 | [`SEED`](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/app/data_pipeline.py#L11) | `정의=20261013` |
 
 ### [3차실험/trash_round3/app/detector.py](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/app/detector.py)
-
 
 **거부 조건:** [`not any(weights.is_relative_to(r.resolve()) for r in [ROOT/'runs']) or not weights.is_file() or weights.suffix!='.pt'`](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/app/detector.py#L60)
 
@@ -1656,9 +1546,7 @@ matplotlib
 
 **오류 메시지:** 구역은 0~1 좌표의 다각형이어야 합니다.
 
-
 ### [3차실험/trash_round3/app/launcher.py](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/app/launcher.py)
-
 
 **설정·옵션:** [`--no-browser`](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/app/launcher.py#L132)
 
@@ -1692,7 +1580,6 @@ matplotlib
 
 **코드의 선언:** `정의=subprocess.CREATE_NO_WINDOW if os.name=='nt' else 0`
 
-
 **거부 조건:** [`'..' in p.parts or not p.is_relative_to(PurePosixPath(REMOTE+'/results'))`](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/app/launcher.py#L58)
 
 **오류 메시지:** 잘못된 결과 경로
@@ -1713,9 +1600,7 @@ matplotlib
 
 **오류 메시지:** 영상 업로드가 중단되었습니다.
 
-
 ### [3차실험/trash_round3/app/make_report.py](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/app/make_report.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -1723,7 +1608,6 @@ matplotlib
 | [`OUT`](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/app/make_report.py#L11) | `정의=ROOT/'report'` |
 
 ### [3차실험/trash_round3/data/taco/detector/detector.py](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/data/taco/detector/detector.py)
-
 
 **설정·옵션:** [`command`](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/data/taco/detector/detector.py#L201)
 
@@ -1769,9 +1653,7 @@ matplotlib
 
 **코드의 선언:** `정의=os.path.join(ROOT_DIR, "logs")`
 
-
 ### [3차실험/trash_round3/data/taco/detector/split_dataset.py](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/data/taco/detector/split_dataset.py)
-
 
 **설정·옵션:** [`--dataset_dir`](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/data/taco/detector/split_dataset.py#L10)
 
@@ -1789,9 +1671,7 @@ matplotlib
 
 **코드의 선언:** `type=int; default=10; required=False; help='Number of splits'`
 
-
 ### [3차실험/trash_round3/data/taco/detector/visualize.py](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/data/taco/detector/visualize.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -1799,11 +1679,9 @@ matplotlib
 
 ### [3차실험/trash_round3/data/taco/download.py](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/data/taco/download.py)
 
-
 **설정·옵션:** [`--dataset_path`](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/3%EC%B0%A8%EC%8B%A4%ED%97%98/trash_round3/data/taco/download.py#L15)
 
 **코드의 선언:** `required=False; default='./data/annotations.json'; help='Path to annotations'`
-
 
 </details>
 
@@ -1811,17 +1689,13 @@ matplotlib
 
 <a name="-처리-결과와-출력-읽기"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 처리 결과와 출력 읽기
 
-**precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함께 읽습니다.**
+precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함께 읽습니다.
 
 객체 탐지, 영상 사건 후보, 실제 투기 행위 판단은 다른 평가 대상입니다. 목표 90%와 완료된 시험 성적을 구분합니다.
 
 <a name="️-제약과-문제-해결"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 제약과 문제 해결
 
@@ -1834,8 +1708,6 @@ matplotlib
 <a name="changes"></a>
 
 <a name="-직전-자료와-전체-비교"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 직전 자료와 전체 비교
 
@@ -1855,4 +1727,3 @@ matplotlib
 [프로젝트](../../README.md) · [전체 차수](../REVISION_INDEX.md) · [원본 자료](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98)
 
 </details>
-

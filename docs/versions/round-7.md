@@ -1,7 +1,6 @@
 <!-- ky-reader:start -->
-<p align="center"><a href="../../README.md"><img src="../../assets/ky/mark.svg" alt="Home" width="24"/></a> &nbsp; <a href="round-7.md">한국어</a> &nbsp; · &nbsp; <a href="../../en/README.md">English overview</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Illegal-Dumping-Detection-Project&amp;view=doc&amp;file=docs%2Fversions%2Fround-7.md"><strong>웹에서 보기 ↗</strong></a></p>
-<p align="center"><a href="#reading-level-1"><img src="../../assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="#reading-level-2"><img src="../../assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="#reading-level-3"><img src="../../assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="#reading-level-4"><img src="../../assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="#reading-level-5"><img src="../../assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="../../assets/ky/rule.svg" alt="" width="560"/></p>
+<p><a href="../../README.md">프로젝트</a> &nbsp;·&nbsp; <a href="round-7.md">한국어</a> &nbsp;·&nbsp; <a href="../../en/README.md">English overview</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Illegal-Dumping-Detection-Project&amp;view=doc&amp;file=docs%2Fversions%2Fround-7.md">웹에서 보기 ↗</a></p>
+<p><a href="#reading-level-1">LEVEL 1</a> &nbsp;·&nbsp; <a href="#reading-level-2">LEVEL 2</a> &nbsp;·&nbsp; <a href="#reading-level-3">LEVEL 3</a> &nbsp;·&nbsp; <a href="#reading-level-4">LEVEL 4</a> &nbsp;·&nbsp; <a href="#reading-level-5">LEVEL 5</a></p>
 <!-- ky-reader:end -->
 
 <div align="center">
@@ -10,7 +9,7 @@
 
 # 7차
 
-**대규모 자료 준비, 학습·평가 및 작업 실행 코드를 포함합니다. 90%는 정밀도와 재현율 각각의 목표이며 달성 여부는 학습과 평가의 실제 결과로 확인해야 합니다.**
+대규모 자료 준비, 학습·평가 및 작업 실행 코드를 포함합니다. 90%는 정밀도와 재현율 각각의 목표이며 달성 여부는 학습과 평가의 실제 결과로 확인해야 합니다.
 
 기존 테스트와 새 외부 테스트를 구분합니다. 비교는 표시된 기준 커밋에 한정됩니다.
 
@@ -29,19 +28,17 @@
 
 <a id="reading-level-1"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## LEVEL 1 - Beginner
 
 ### LEVEL 1 · 이 자료가 하는 일과 달라진 점
 
-**대규모 자료 준비, 학습·평가 및 작업 실행 코드를 포함합니다. 90%는 정밀도와 재현율 각각의 목표이며 달성 여부는 학습과 평가의 실제 결과로 확인해야 합니다.**
+대규모 자료 준비, 학습·평가 및 작업 실행 코드를 포함합니다. 90%는 정밀도와 재현율 각각의 목표이며 달성 여부는 학습과 평가의 실제 결과로 확인해야 합니다.
 
 기존 테스트와 새 외부 테스트를 구분합니다. 비교는 표시된 기준 커밋에 한정됩니다.
 
 ### LEVEL 1 · 실제 동작을 따라 읽기
 
-**대규모 자료 준비, 학습·평가 및 작업 실행 코드를 포함합니다. 90%는 정밀도와 재현율 각각의 목표이며 달성 여부는 학습과 평가의 실제 결과로 확인해야 합니다.**
+대규모 자료 준비, 학습·평가 및 작업 실행 코드를 포함합니다. 90%는 정밀도와 재현율 각각의 목표이며 달성 여부는 학습과 평가의 실제 결과로 확인해야 합니다.
 
 기존 테스트와 새 외부 테스트를 구분합니다. 비교는 표시된 기준 커밋에 한정됩니다.
 
@@ -55,7 +52,7 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 ### LEVEL 1 · 준비하고 확인할 것
 
-**선택한 차수의 노트북·requirements·Docker 및 설정을 확인합니다.**
+선택한 차수의 노트북·requirements·Docker 및 설정을 확인합니다.
 
 데이터셋·학습 가중치·실행 환경은 공개 코드와 별도일 수 있습니다. 이전 차수의 모델을 요구하는 경로는 해당 모델과 계약이 함께 필요합니다.
 
@@ -107,7 +104,6 @@ UAVVaste는 항공 시점 외부 테스트로 CCTV 정확도와 구분합니다.
 | **[worker.py](../../7%EC%B0%A8/worker.py)** | `--action`, `--params`, `--worker` |
 
 각 옵션의 기본 값·필수값·부작용은 해당 main과 인자 정의를 함께 확인합니다.
-
 
 <details>
 <summary><strong>함수 역할·기본값·입력 거부 조건의 세부 참조</strong></summary>
@@ -167,7 +163,6 @@ UAVVaste는 항공 시점 외부 테스트로 CCTV 정확도와 구분합니다.
 **설정·옵션:** [`NORMALIZATION`](../../7%EC%B0%A8/prepare_dataset.py#L34)
 
 **코드의 선언:** `정의='rgb-jpeg-quality95-subsampling0-no-exif-no-rotation-v1'`
-
 
 **거부 조건:** [`not all(math.isfinite(x) and x &gt; 0 for x in (width, height))`](../../7%EC%B0%A8/prepare_dataset.py#L116)
 
@@ -361,14 +356,11 @@ UAVVaste는 항공 시점 외부 테스트로 CCTV 정확도와 구분합니다.
 
 **오류 메시지:** 수신 본문이 요청한 원본 범위를 초과했습니다.
 
-
 #### LEVEL 1 · [train_pipeline.py](../../7%EC%B0%A8/train_pipeline.py)
-
 
 **설정·옵션:** [`EVALUATOR`](../../7%EC%B0%A8/train_pipeline.py#L12)
 
 **코드의 선언:** `정의='single-class confidence-greedy IoU; 101-point interpolated AP; v2'`
-
 
 **거부 조건:** [`not results`](../../7%EC%B0%A8/train_pipeline.py#L69)
 
@@ -426,9 +418,7 @@ UAVVaste는 항공 시점 외부 테스트로 CCTV 정확도와 구분합니다.
 
 **오류 메시지:** 완료 표식 없는 정리된 checkpoint입니다. 자동 재학습 하지 않습니다.
 
-
 #### LEVEL 1 · [verify_sources.py](../../7%EC%B0%A8/verify_sources.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -442,9 +432,7 @@ UAVVaste는 항공 시점 외부 테스트로 CCTV 정확도와 구분합니다.
 
 **오류 메시지:** 검토한 두 후보 명세가 다릅니다.
 
-
 #### LEVEL 1 · [worker.py](../../7%EC%B0%A8/worker.py)
-
 
 **표 항목:** 설정·옵션 · 코드의 선언
 
@@ -486,7 +474,6 @@ UAVVaste는 항공 시점 외부 테스트로 CCTV 정확도와 구분합니다.
 
 **오류 메시지:** 준비 또는 학습 작업이 이미 진행 중입니다.
 
-
 </details>
 
 1. 이 묶음이 학습·추론·화면·보고서 중 무엇을 제공하는지 아래 고유 내용을 확인합니다.
@@ -496,7 +483,7 @@ UAVVaste는 항공 시점 외부 테스트로 CCTV 정확도와 구분합니다.
 
 ### LEVEL 1 · 결과와 주의할 범위
 
-**precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함께 읽습니다.**
+precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함께 읽습니다.
 
 객체 탐지, 영상 사건 후보, 실제 투기 행위 판단은 다른 평가 대상입니다. 목표 90%와 완료된 시험 성적을 구분합니다.
 
@@ -508,7 +495,6 @@ UAVVaste는 항공 시점 외부 테스트로 CCTV 정확도와 구분합니다.
 
 [자료 폴더](../../7%EC%B0%A8) · [직전 비교·자료 범위](../comparisons/5-to-7.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 
-
 </details>
 
 <details>
@@ -516,13 +502,11 @@ UAVVaste는 항공 시점 외부 테스트로 CCTV 정확도와 구분합니다.
 
 <a id="reading-level-2"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## LEVEL 2 - Explorer
 
 ### LEVEL 2 · 목적과 구성의 연결
 
-**대규모 자료 준비, 학습·평가 및 작업 실행 코드를 포함합니다. 90%는 정밀도와 재현율 각각의 목표이며 달성 여부는 학습과 평가의 실제 결과로 확인해야 합니다.**
+대규모 자료 준비, 학습·평가 및 작업 실행 코드를 포함합니다. 90%는 정밀도와 재현율 각각의 목표이며 달성 여부는 학습과 평가의 실제 결과로 확인해야 합니다.
 
 기존 테스트와 새 외부 테스트를 구분합니다. 비교는 표시된 기준 커밋에 한정됩니다.
 
@@ -600,7 +584,6 @@ UAVVaste는 항공 시점 외부 테스트로 CCTV 정확도와 구분합니다.
 
 각 옵션의 기본 값·필수값·부작용은 해당 main과 인자 정의를 함께 확인합니다.
 
-
 <details>
 <summary><strong>함수 역할·기본값·입력 거부 조건의 세부 참조</strong></summary>
 
@@ -659,7 +642,6 @@ UAVVaste는 항공 시점 외부 테스트로 CCTV 정확도와 구분합니다.
 **설정·옵션:** [`NORMALIZATION`](../../7%EC%B0%A8/prepare_dataset.py#L34)
 
 **코드의 선언:** `정의='rgb-jpeg-quality95-subsampling0-no-exif-no-rotation-v1'`
-
 
 **거부 조건:** [`not all(math.isfinite(x) and x &gt; 0 for x in (width, height))`](../../7%EC%B0%A8/prepare_dataset.py#L116)
 
@@ -853,14 +835,11 @@ UAVVaste는 항공 시점 외부 테스트로 CCTV 정확도와 구분합니다.
 
 **오류 메시지:** 수신 본문이 요청한 원본 범위를 초과했습니다.
 
-
 #### LEVEL 2 · [train_pipeline.py](../../7%EC%B0%A8/train_pipeline.py)
-
 
 **설정·옵션:** [`EVALUATOR`](../../7%EC%B0%A8/train_pipeline.py#L12)
 
 **코드의 선언:** `정의='single-class confidence-greedy IoU; 101-point interpolated AP; v2'`
-
 
 **거부 조건:** [`not results`](../../7%EC%B0%A8/train_pipeline.py#L69)
 
@@ -918,9 +897,7 @@ UAVVaste는 항공 시점 외부 테스트로 CCTV 정확도와 구분합니다.
 
 **오류 메시지:** 완료 표식 없는 정리된 checkpoint입니다. 자동 재학습 하지 않습니다.
 
-
 #### LEVEL 2 · [verify_sources.py](../../7%EC%B0%A8/verify_sources.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -934,9 +911,7 @@ UAVVaste는 항공 시점 외부 테스트로 CCTV 정확도와 구분합니다.
 
 **오류 메시지:** 검토한 두 후보 명세가 다릅니다.
 
-
 #### LEVEL 2 · [worker.py](../../7%EC%B0%A8/worker.py)
-
 
 **표 항목:** 설정·옵션 · 코드의 선언
 
@@ -978,12 +953,11 @@ UAVVaste는 항공 시점 외부 테스트로 CCTV 정확도와 구분합니다.
 
 **오류 메시지:** 준비 또는 학습 작업이 이미 진행 중입니다.
 
-
 </details>
 
 ### LEVEL 2 · 관측과 해석을 구분하기
 
-**precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함께 읽습니다.**
+precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함께 읽습니다.
 
 객체 탐지, 영상 사건 후보, 실제 투기 행위 판단은 다른 평가 대상입니다. 목표 90%와 완료된 시험 성적을 구분합니다.
 
@@ -995,7 +969,6 @@ UAVVaste는 항공 시점 외부 테스트로 CCTV 정확도와 구분합니다.
 
 [자료 폴더](../../7%EC%B0%A8) · [직전 비교·자료 범위](../comparisons/5-to-7.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 
-
 </details>
 
 <details>
@@ -1003,13 +976,11 @@ UAVVaste는 항공 시점 외부 테스트로 CCTV 정확도와 구분합니다.
 
 <a id="reading-level-3"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## LEVEL 3 - Practitioner
 
 ### LEVEL 3 · 이 차수를 준비하는 범위
 
-**대규모 자료 준비, 학습·평가 및 작업 실행 코드를 포함합니다. 90%는 정밀도와 재현율 각각의 목표이며 달성 여부는 학습과 평가의 실제 결과로 확인해야 합니다.**
+대규모 자료 준비, 학습·평가 및 작업 실행 코드를 포함합니다. 90%는 정밀도와 재현율 각각의 목표이며 달성 여부는 학습과 평가의 실제 결과로 확인해야 합니다.
 
 기존 테스트와 새 외부 테스트를 구분합니다. 비교는 표시된 기준 커밋에 한정됩니다.
 
@@ -1063,7 +1034,6 @@ UAVVaste는 항공 시점 외부 테스트로 CCTV 정확도와 구분합니다.
 | **[worker.py](../../7%EC%B0%A8/worker.py)** | `--action`, `--params`, `--worker` |
 
 각 옵션의 기본 값·필수값·부작용은 해당 main과 인자 정의를 함께 확인합니다.
-
 
 <details>
 <summary><strong>함수 역할·기본값·입력 거부 조건의 세부 참조</strong></summary>
@@ -1124,7 +1094,6 @@ UAVVaste는 항공 시점 외부 테스트로 CCTV 정확도와 구분합니다.
 
 **코드의 선언:** `정의='rgb-jpeg-quality95-subsampling0-no-exif-no-rotation-v1'`
 
-
 **거부 조건:** [`not all(math.isfinite(x) and x &gt; 0 for x in (width, height))`](../../7%EC%B0%A8/prepare_dataset.py#L116)
 
 **오류 메시지:** COCO 이미지 크기가 잘못됐습니다.
@@ -1317,14 +1286,11 @@ UAVVaste는 항공 시점 외부 테스트로 CCTV 정확도와 구분합니다.
 
 **오류 메시지:** 수신 본문이 요청한 원본 범위를 초과했습니다.
 
-
 #### LEVEL 3 · [train_pipeline.py](../../7%EC%B0%A8/train_pipeline.py)
-
 
 **설정·옵션:** [`EVALUATOR`](../../7%EC%B0%A8/train_pipeline.py#L12)
 
 **코드의 선언:** `정의='single-class confidence-greedy IoU; 101-point interpolated AP; v2'`
-
 
 **거부 조건:** [`not results`](../../7%EC%B0%A8/train_pipeline.py#L69)
 
@@ -1382,9 +1348,7 @@ UAVVaste는 항공 시점 외부 테스트로 CCTV 정확도와 구분합니다.
 
 **오류 메시지:** 완료 표식 없는 정리된 checkpoint입니다. 자동 재학습 하지 않습니다.
 
-
 #### LEVEL 3 · [verify_sources.py](../../7%EC%B0%A8/verify_sources.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -1398,9 +1362,7 @@ UAVVaste는 항공 시점 외부 테스트로 CCTV 정확도와 구분합니다.
 
 **오류 메시지:** 검토한 두 후보 명세가 다릅니다.
 
-
 #### LEVEL 3 · [worker.py](../../7%EC%B0%A8/worker.py)
-
 
 **표 항목:** 설정·옵션 · 코드의 선언
 
@@ -1442,7 +1404,6 @@ UAVVaste는 항공 시점 외부 테스트로 CCTV 정확도와 구분합니다.
 
 **오류 메시지:** 준비 또는 학습 작업이 이미 진행 중입니다.
 
-
 </details>
 
 ### LEVEL 3 · 실제 사용·실험 순서
@@ -1462,7 +1423,7 @@ UAVVaste는 항공 시점 외부 테스트로 CCTV 정확도와 구분합니다.
 
 ### LEVEL 3 · 결과와 실패를 확인하기
 
-**precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함께 읽습니다.**
+precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함께 읽습니다.
 
 객체 탐지, 영상 사건 후보, 실제 투기 행위 판단은 다른 평가 대상입니다. 목표 90%와 완료된 시험 성적을 구분합니다.
 
@@ -1474,12 +1435,11 @@ UAVVaste는 항공 시점 외부 테스트로 CCTV 정확도와 구분합니다.
 
 ### LEVEL 3 · 실행 전 대조할 차수 조건
 
-**대규모 자료 준비, 학습·평가 및 작업 실행 코드를 포함합니다. 90%는 정밀도와 재현율 각각의 목표이며 달성 여부는 학습과 평가의 실제 결과로 확인해야 합니다.**
+대규모 자료 준비, 학습·평가 및 작업 실행 코드를 포함합니다. 90%는 정밀도와 재현율 각각의 목표이며 달성 여부는 학습과 평가의 실제 결과로 확인해야 합니다.
 
 기존 테스트와 새 외부 테스트를 구분합니다. 비교는 표시된 기준 커밋에 한정됩니다.
 
 [자료 폴더](../../7%EC%B0%A8) · [직전 비교·자료 범위](../comparisons/5-to-7.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
-
 
 </details>
 
@@ -1488,13 +1448,11 @@ UAVVaste는 항공 시점 외부 테스트로 CCTV 정확도와 구분합니다.
 
 <a id="reading-level-4"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## LEVEL 4 - Advanced
 
 ### LEVEL 4 · 설계 의도와 검토 경계
 
-**대규모 자료 준비, 학습·평가 및 작업 실행 코드를 포함합니다. 90%는 정밀도와 재현율 각각의 목표이며 달성 여부는 학습과 평가의 실제 결과로 확인해야 합니다.**
+대규모 자료 준비, 학습·평가 및 작업 실행 코드를 포함합니다. 90%는 정밀도와 재현율 각각의 목표이며 달성 여부는 학습과 평가의 실제 결과로 확인해야 합니다.
 
 기존 테스트와 새 외부 테스트를 구분합니다. 비교는 표시된 기준 커밋에 한정됩니다.
 
@@ -1522,7 +1480,7 @@ UAVVaste는 항공 시점 외부 테스트로 CCTV 정확도와 구분합니다.
 
 ### LEVEL 4 · 조건·변경·결과를 함께 검토하기
 
-**선택한 차수의 노트북·requirements·Docker 및 설정을 확인합니다.**
+선택한 차수의 노트북·requirements·Docker 및 설정을 확인합니다.
 
 데이터셋·학습 가중치·실행 환경은 공개 코드와 별도일 수 있습니다. 이전 차수의 모델을 요구하는 경로는 해당 모델과 계약이 함께 필요합니다.
 
@@ -1574,7 +1532,6 @@ UAVVaste는 항공 시점 외부 테스트로 CCTV 정확도와 구분합니다.
 | **[worker.py](../../7%EC%B0%A8/worker.py)** | `--action`, `--params`, `--worker` |
 
 각 옵션의 기본 값·필수값·부작용은 해당 main과 인자 정의를 함께 확인합니다.
-
 
 <details>
 <summary><strong>함수 역할·기본값·입력 거부 조건의 세부 참조</strong></summary>
@@ -1635,7 +1592,6 @@ UAVVaste는 항공 시점 외부 테스트로 CCTV 정확도와 구분합니다.
 
 **코드의 선언:** `정의='rgb-jpeg-quality95-subsampling0-no-exif-no-rotation-v1'`
 
-
 **거부 조건:** [`not all(math.isfinite(x) and x &gt; 0 for x in (width, height))`](../../7%EC%B0%A8/prepare_dataset.py#L116)
 
 **오류 메시지:** COCO 이미지 크기가 잘못됐습니다.
@@ -1828,14 +1784,11 @@ UAVVaste는 항공 시점 외부 테스트로 CCTV 정확도와 구분합니다.
 
 **오류 메시지:** 수신 본문이 요청한 원본 범위를 초과했습니다.
 
-
 #### LEVEL 4 · [train_pipeline.py](../../7%EC%B0%A8/train_pipeline.py)
-
 
 **설정·옵션:** [`EVALUATOR`](../../7%EC%B0%A8/train_pipeline.py#L12)
 
 **코드의 선언:** `정의='single-class confidence-greedy IoU; 101-point interpolated AP; v2'`
-
 
 **거부 조건:** [`not results`](../../7%EC%B0%A8/train_pipeline.py#L69)
 
@@ -1893,9 +1846,7 @@ UAVVaste는 항공 시점 외부 테스트로 CCTV 정확도와 구분합니다.
 
 **오류 메시지:** 완료 표식 없는 정리된 checkpoint입니다. 자동 재학습 하지 않습니다.
 
-
 #### LEVEL 4 · [verify_sources.py](../../7%EC%B0%A8/verify_sources.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -1909,9 +1860,7 @@ UAVVaste는 항공 시점 외부 테스트로 CCTV 정확도와 구분합니다.
 
 **오류 메시지:** 검토한 두 후보 명세가 다릅니다.
 
-
 #### LEVEL 4 · [worker.py](../../7%EC%B0%A8/worker.py)
-
 
 **표 항목:** 설정·옵션 · 코드의 선언
 
@@ -1953,7 +1902,6 @@ UAVVaste는 항공 시점 외부 테스트로 CCTV 정확도와 구분합니다.
 
 **오류 메시지:** 준비 또는 학습 작업이 이미 진행 중입니다.
 
-
 </details>
 
 precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함께 읽습니다. 객체 탐지, 영상 사건 후보, 실제 투기 행위 판단은 다른 평가 대상입니다.
@@ -1986,23 +1934,18 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 <a id="reading-level-5"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## LEVEL 5 - Expert
 
 기존의 전체 설명·표·코드·함수 참조·파일별 비교는 아래에 그대로 이어집니다. [자료 폴더](../../7%EC%B0%A8) · [직전 비교·자료 범위](../comparisons/5-to-7.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 <!-- reading-levels:end -->
 
-
 [프로젝트](../../README.md) · [전체 차수](../REVISION_INDEX.md) · [원본 자료](../../7%EC%B0%A8) · [← 이전: 5차](round-5.md) · [다음: 8차 →](round-8.md)
 
 <a name="-목적과-이-차수의-역할"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 목적과 이 차수의 역할
 
-**대규모 자료 준비, 학습·평가 및 작업 실행 코드를 포함합니다. 90%는 정밀도와 재현율 각각의 목표이며 달성 여부는 학습과 평가의 실제 결과로 확인해야 합니다.**
+대규모 자료 준비, 학습·평가 및 작업 실행 코드를 포함합니다. 90%는 정밀도와 재현율 각각의 목표이며 달성 여부는 학습과 평가의 실제 결과로 확인해야 합니다.
 
 기존 테스트와 새 외부 테스트를 구분합니다. 비교는 표시된 기준 커밋에 한정됩니다.
 
@@ -2010,18 +1953,13 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 <a name="-핵심-기능과-보존-범위"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 핵심 기능과 보존 범위
 
 **항목:** 1
 
 **이 차수에서 확인할 내용:** 대규모 자료 준비, 학습·평가 및 작업 실행 코드를 포함합니다. 90%는 정밀도와 재현율 각각의 목표이며 달성 여부는 학습과 평가의 실제 결과로 확인해야 합니다. 기존 테스트와 새 외부 테스트를 구분합니다. 비교는 표시된 기준 커밋에 한정됩니다.
 
-
 <a name="-입력처리출력"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 입력·처리·출력
 
@@ -2035,8 +1973,6 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 <a name="️-화면과-사용-흐름"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 화면과 사용 흐름
 
 1.
@@ -2049,8 +1985,6 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 <a name="structure"></a>
 
 <a name="-실제-자료-구성"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 실제 자료 구성
 
@@ -2070,8 +2004,6 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 <a name="-주요-모듈과-코드-읽기"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 주요 모듈과 코드 읽기
 
 | 파일 | 원문에 정의된 역할·구성 |
@@ -2088,11 +2020,9 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 <a name="-설치-환경과-실행사용법"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 설치 환경과 실행·사용법
 
-**선택한 차수의 노트북·requirements·Docker 및 설정을 확인합니다.**
+선택한 차수의 노트북·requirements·Docker 및 설정을 확인합니다.
 
 데이터셋·학습 가중치·실행 환경은 공개 코드와 별도일 수 있습니다. 이전 차수의 모델을 요구하는 경로는 해당 모델과 계약이 함께 필요합니다.
 
@@ -2148,7 +2078,6 @@ UAVVaste는 항공 시점 외부 테스트로 CCTV 정확도와 구분합니다.
 | **[worker.py](../../7%EC%B0%A8/worker.py)** | `--action`, `--params`, `--worker` |
 
 각 옵션의 기본 값·필수값·부작용은 해당 main과 인자 정의를 함께 확인합니다.
-
 
 <details>
 <summary><strong>함수 역할·기본값·입력 거부 조건의 세부 참조</strong></summary>
@@ -2209,7 +2138,6 @@ UAVVaste는 항공 시점 외부 테스트로 CCTV 정확도와 구분합니다.
 
 **코드의 선언:** `정의='rgb-jpeg-quality95-subsampling0-no-exif-no-rotation-v1'`
 
-
 **거부 조건:** [`not all(math.isfinite(x) and x &gt; 0 for x in (width, height))`](../../7%EC%B0%A8/prepare_dataset.py#L116)
 
 **오류 메시지:** COCO 이미지 크기가 잘못됐습니다.
@@ -2402,14 +2330,11 @@ UAVVaste는 항공 시점 외부 테스트로 CCTV 정확도와 구분합니다.
 
 **오류 메시지:** 수신 본문이 요청한 원본 범위를 초과했습니다.
 
-
 ### [train_pipeline.py](../../7%EC%B0%A8/train_pipeline.py)
-
 
 **설정·옵션:** [`EVALUATOR`](../../7%EC%B0%A8/train_pipeline.py#L12)
 
 **코드의 선언:** `정의='single-class confidence-greedy IoU; 101-point interpolated AP; v2'`
-
 
 **거부 조건:** [`not results`](../../7%EC%B0%A8/train_pipeline.py#L69)
 
@@ -2467,9 +2392,7 @@ UAVVaste는 항공 시점 외부 테스트로 CCTV 정확도와 구분합니다.
 
 **오류 메시지:** 완료 표식 없는 정리된 checkpoint입니다. 자동 재학습 하지 않습니다.
 
-
 ### [verify_sources.py](../../7%EC%B0%A8/verify_sources.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -2483,9 +2406,7 @@ UAVVaste는 항공 시점 외부 테스트로 CCTV 정확도와 구분합니다.
 
 **오류 메시지:** 검토한 두 후보 명세가 다릅니다.
 
-
 ### [worker.py](../../7%EC%B0%A8/worker.py)
-
 
 **표 항목:** 설정·옵션 · 코드의 선언
 
@@ -2527,24 +2448,19 @@ UAVVaste는 항공 시점 외부 테스트로 CCTV 정확도와 구분합니다.
 
 **오류 메시지:** 준비 또는 학습 작업이 이미 진행 중입니다.
 
-
 </details>
 
 <a name="results"></a>
 
 <a name="-처리-결과와-출력-읽기"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 처리 결과와 출력 읽기
 
-**precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함께 읽습니다.**
+precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함께 읽습니다.
 
 객체 탐지, 영상 사건 후보, 실제 투기 행위 판단은 다른 평가 대상입니다. 목표 90%와 완료된 시험 성적을 구분합니다.
 
 <a name="️-제약과-문제-해결"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 제약과 문제 해결
 
@@ -2557,8 +2473,6 @@ UAVVaste는 항공 시점 외부 테스트로 CCTV 정확도와 구분합니다.
 <a name="changes"></a>
 
 <a name="-직전-자료와-전체-비교"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 직전 자료와 전체 비교
 
@@ -2580,4 +2494,3 @@ UAVVaste는 항공 시점 외부 테스트로 CCTV 정확도와 구분합니다.
 [프로젝트](../../README.md) · [전체 차수](../REVISION_INDEX.md) · [원본 자료](../../7%EC%B0%A8) · [← 이전: 5차](round-5.md) · [다음: 8차 →](round-8.md)
 
 </details>
-

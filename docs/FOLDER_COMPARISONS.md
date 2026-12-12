@@ -2,9 +2,6 @@
 
 # 전체 공개 파일 비교
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
-
 [← 차수 목차](REVISION_INDEX.md)
 
 | 자료 | 현재 파일 | 전체 비교·파일 해시 |

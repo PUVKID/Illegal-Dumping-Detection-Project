@@ -1,7 +1,6 @@
 <!-- ky-reader:start -->
-<p align="center"><a href="../../README.md"><img src="../../assets/ky/mark.svg" alt="Home" width="24"/></a> &nbsp; <a href="round-14.md">한국어</a> &nbsp; · &nbsp; <a href="../../en/README.md">English overview</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Illegal-Dumping-Detection-Project&amp;view=doc&amp;file=docs%2Fversions%2Fround-14.md"><strong>웹에서 보기 ↗</strong></a></p>
-<p align="center"><a href="#reading-level-1"><img src="../../assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="#reading-level-2"><img src="../../assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="#reading-level-3"><img src="../../assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="#reading-level-4"><img src="../../assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="#reading-level-5"><img src="../../assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="../../assets/ky/rule.svg" alt="" width="560"/></p>
+<p><a href="../../README.md">프로젝트</a> &nbsp;·&nbsp; <a href="round-14.md">한국어</a> &nbsp;·&nbsp; <a href="../../en/README.md">English overview</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Illegal-Dumping-Detection-Project&amp;view=doc&amp;file=docs%2Fversions%2Fround-14.md">웹에서 보기 ↗</a></p>
+<p><a href="#reading-level-1">LEVEL 1</a> &nbsp;·&nbsp; <a href="#reading-level-2">LEVEL 2</a> &nbsp;·&nbsp; <a href="#reading-level-3">LEVEL 3</a> &nbsp;·&nbsp; <a href="#reading-level-4">LEVEL 4</a> &nbsp;·&nbsp; <a href="#reading-level-5">LEVEL 5</a></p>
 <!-- ky-reader:end -->
 
 # 14차 ICT 안전 프로젝트의 DMF 문서 무결성 적용
@@ -13,11 +12,9 @@
 
 <a id="reading-level-1"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## LEVEL 1 - Beginner
 
-**프로젝트 설명에 메모를 덧붙이는 일과 개인정보 보호 원칙을 지우는 일은 다르게 다뤄야 합니다. 14차는 문서 네 개가 어떻게 바뀌었는지 확인하는 로컬 검사입니다.**
+프로젝트 설명에 메모를 덧붙이는 일과 개인정보 보호 원칙을 지우는 일은 다르게 다뤄야 합니다. 14차는 문서 네 개가 어떻게 바뀌었는지 확인하는 로컬 검사입니다.
 
 해시는 파일 바이트를 계산해 만든 지문 같은 값입니다. 사진에서 쓰레기를 더 잘 찾도록 학습하거나 수치의 진실성을 자동 판정하는 기능은 아닙니다.
 
@@ -75,11 +72,9 @@ python -B -X utf8 -m unittest discover -s "14차/tests" -v
 
 원본 18개 검사 기록과 재현 범위는 [원문 전문](#readme-reading-level-5), [사용법](../../14차/docs/사용법.md), [적용 범위](../../14차/docs/적용범위.md), [검증결과](../../14차/실행결과/검증결과.json)에서 확인합니다. [원고](../../14차/docs/보고서원고.md) · [Word](../../14차/보고서/ICT%20안전%20프로젝트%20DMF%20적용%20보고서.docx) · [동일 원고 PDF](../../14차/보고서/ICT%20안전%20프로젝트%20DMF%20적용%20보고서.pdf)를 연결합니다.
 
-
 [같은 수준의 프로젝트 안내](../읽기안내/레벨1.md) · [자료 폴더](../../14차) · [전체 비교](../comparisons/13-to-14.md)
 
 [이전 차수의 같은 수준 설명](round-13.md#user-content-reading-level-1)
-
 
 </details>
 
@@ -88,11 +83,9 @@ python -B -X utf8 -m unittest discover -s "14차/tests" -v
 
 <a id="reading-level-2"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## LEVEL 2 - Explorer
 
-**문서의 바이트 → 모듈 → manifest와 불변 봉인 → 버전 → 감사 행이 연결되는 구조입니다.**
+문서의 바이트 → 모듈 → manifest와 불변 봉인 → 버전 → 감사 행이 연결되는 구조입니다.
 
 문서 내용을 숫자 형식으로 다시 저장하지 않고 원래 UTF-8 바이트를 해시합니다. 네 모듈 가운데 안전경계만 봉인 대상이며 관측사실은 제한, 개요와 개발내용은 가변입니다.
 
@@ -150,11 +143,9 @@ python -B -X utf8 -m unittest discover -s "14차/tests" -v
 
 원본 18개 검사 기록과 재현 범위는 [원문 전문](#readme-reading-level-5), [사용법](../../14차/docs/사용법.md), [적용 범위](../../14차/docs/적용범위.md), [검증결과](../../14차/실행결과/검증결과.json)에서 확인합니다. [원고](../../14차/docs/보고서원고.md) · [Word](../../14차/보고서/ICT%20안전%20프로젝트%20DMF%20적용%20보고서.docx) · [동일 원고 PDF](../../14차/보고서/ICT%20안전%20프로젝트%20DMF%20적용%20보고서.pdf)를 연결합니다.
 
-
 [같은 수준의 프로젝트 안내](../읽기안내/레벨2.md) · [자료 폴더](../../14차) · [전체 비교](../comparisons/13-to-14.md)
 
 [이전 차수의 같은 수준 설명](round-13.md#user-content-reading-level-2)
-
 
 </details>
 
@@ -162,8 +153,6 @@ python -B -X utf8 -m unittest discover -s "14차/tests" -v
 <summary><strong>LEVEL 3 · Practitioner — 준비·실행·결과 확인</strong></summary>
 
 <a id="reading-level-3"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 3 - Practitioner
 
@@ -230,11 +219,9 @@ python -B -X utf8 -m unittest discover -s "14차/tests" -v
 
 원본 18개 검사 기록과 재현 범위는 [원문 전문](#readme-reading-level-5), [사용법](../../14차/docs/사용법.md), [적용 범위](../../14차/docs/적용범위.md), [검증결과](../../14차/실행결과/검증결과.json)에서 확인합니다. [원고](../../14차/docs/보고서원고.md) · [Word](../../14차/보고서/ICT%20안전%20프로젝트%20DMF%20적용%20보고서.docx) · [동일 원고 PDF](../../14차/보고서/ICT%20안전%20프로젝트%20DMF%20적용%20보고서.pdf)를 연결합니다.
 
-
 [같은 수준의 프로젝트 안내](../읽기안내/레벨3.md) · [자료 폴더](../../14차) · [전체 비교](../comparisons/13-to-14.md)
 
 [이전 차수의 같은 수준 설명](round-13.md#user-content-reading-level-3)
-
 
 </details>
 
@@ -242,8 +229,6 @@ python -B -X utf8 -m unittest discover -s "14차/tests" -v
 <summary><strong>LEVEL 4 · Advanced — 구현·설계·실패 처리</strong></summary>
 
 <a id="reading-level-4"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 4 - Advanced
 
@@ -304,11 +289,9 @@ python -B -X utf8 -m unittest discover -s "14차/tests" -v
 
 원본 18개 검사 기록과 재현 범위는 [원문 전문](#readme-reading-level-5), [사용법](../../14차/docs/사용법.md), [적용 범위](../../14차/docs/적용범위.md), [검증결과](../../14차/실행결과/검증결과.json)에서 확인합니다. [원고](../../14차/docs/보고서원고.md) · [Word](../../14차/보고서/ICT%20안전%20프로젝트%20DMF%20적용%20보고서.docx) · [동일 원고 PDF](../../14차/보고서/ICT%20안전%20프로젝트%20DMF%20적용%20보고서.pdf)를 연결합니다.
 
-
 [같은 수준의 프로젝트 안내](../읽기안내/레벨4.md) · [자료 폴더](../../14차) · [전체 비교](../comparisons/13-to-14.md)
 
 [이전 차수의 같은 수준 설명](round-13.md#user-content-reading-level-4)
-
 
 </details>
 
@@ -316,8 +299,6 @@ python -B -X utf8 -m unittest discover -s "14차/tests" -v
 <summary><strong>LEVEL 5 · Expert — 근거·프로토콜·한계 검토</strong></summary>
 
 <a id="reading-level-5"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 5 - Expert
 
@@ -374,7 +355,6 @@ python -B -X utf8 -m unittest discover -s "14차/tests" -v
 
 원본 18개 검사 기록과 재현 범위는 [원문 전문](#readme-reading-level-5), [사용법](../../14차/docs/사용법.md), [적용 범위](../../14차/docs/적용범위.md), [검증결과](../../14차/실행결과/검증결과.json)에서 확인합니다. [원고](../../14차/docs/보고서원고.md) · [Word](../../14차/보고서/ICT%20안전%20프로젝트%20DMF%20적용%20보고서.docx) · [동일 원고 PDF](../../14차/보고서/ICT%20안전%20프로젝트%20DMF%20적용%20보고서.pdf)를 연결합니다.
 
-
 [같은 수준의 프로젝트 안내](../읽기안내/레벨5.md) · [자료 폴더](../../14차) · [전체 비교](../comparisons/13-to-14.md)
 
 [이전 차수의 같은 수준 설명](round-13.md#user-content-reading-level-5)
@@ -382,8 +362,6 @@ python -B -X utf8 -m unittest discover -s "14차/tests" -v
 ### 전체 상세와 실행 조건
 
 다음은 [14차 원본 README](../../14차/README.md)의 내용을 보존한 발췌입니다. 중복 앵커를 피하기 위해 복제 부분의 앵커 이름과 상대 링크를 조정했습니다.
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## ICT 안전 문서에 DMF 적용
 
@@ -409,8 +387,6 @@ CCTV 불법 쓰레기 탐지 프로젝트의 설명과 안전 경계, 보존된 
 [사용법](../../14차/docs/사용법.md) · [적용 범위와 한계](../../14차/docs/적용범위.md) · [변경 기록](../../14차/변경기록.md) · [직전 차수](../../13차) · [DMF 원본](https://github.com/leecursion/DMF/tree/cf550e3b2ceb0946ba89f64e43b7d6c2f5164383)
 
 <a id="readme-reading-level-1"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 1 - Beginner
 
@@ -443,8 +419,6 @@ CCTV 불법 쓰레기 탐지 프로젝트의 설명과 안전 경계, 보존된 
 
 <a id="readme-reading-level-2"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## LEVEL 2 - Explorer
 
 **DMF는 문서를 모듈 참조의 순서 있는 묶음으로 표현합니다.**
@@ -471,8 +445,6 @@ CCTV 불법 쓰레기 탐지 프로젝트의 설명과 안전 경계, 보존된 
 
 <a id="readme-reading-level-3"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## LEVEL 3 - Practitioner
 
 Python 표준 라이브러리만 사용하므로 패키지 설치 없이 실행합니다. [사용법](../../14차/docs/사용법.md)의 명령은 프로젝트 루트에서 실행하며 원본 DMF는 정확한 커밋의 20 파일이어야합니다. `configs/입력명세.json`에 선택된 네 입력만 읽습니다.
@@ -496,8 +468,6 @@ Python 표준 라이브러리만 사용하므로 패키지 설치 없이 실행�
 세부 산출물과 거부 조건은 [사용법](../../14차/docs/사용법.md)에 있습니다. 14개 로컬 검사는 G1~G9 전체 승격 검사나 탐지 정확도 평가가 아닙니다.
 
 <a id="readme-reading-level-4"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 4 - Advanced
 
@@ -523,8 +493,6 @@ Python 표준 라이브러리만 사용하므로 패키지 설치 없이 실행�
 
 <a id="readme-reading-level-5"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## LEVEL 5 - Expert
 
 기준 원본은 leecursion/DMF의 커밋 `cf550e3b2ceb0946ba89f64e43b7d6c2f5164383`, Git tree `906a2d35af5abe9449a417f2e3dbc740abb0e4e8`입니다. [고정 해시 정책](../../14차/configs/DMF고정해시.json)은 원본 20개 파일의 크기·Git blob·SHA를 담고 원문 코드는 포함하지 않습니다.
@@ -547,6 +515,4 @@ Python 표준 라이브러리만 사용하므로 패키지 설치 없이 실행�
 
 동일 권한으로 코드와 모든 해시 기록을 일관되게 재작성할 수 있는 주체의 공격은 외부 앵커 없이 방어할 수 없습니다. [연결 코드](../../14차/dmf_adapter.py)·[검사](../../14차/tests/test_dmf_adapter.py)·[변경 기록](../../14차/변경기록.md)을 대조하고 독립 verifier 결과는 별도 절차에서 확인해야 합니다.
 
-
 </details>
-

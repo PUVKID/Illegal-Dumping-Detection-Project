@@ -1,7 +1,6 @@
 <!-- ky-reader:start -->
-<p align="center"><a href="../../README.md"><img src="../../assets/ky/mark.svg" alt="Home" width="24"/></a> &nbsp; <a href="round-5.md">한국어</a> &nbsp; · &nbsp; <a href="../../en/README.md">English overview</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Illegal-Dumping-Detection-Project&amp;view=doc&amp;file=docs%2Fversions%2Fround-5.md"><strong>웹에서 보기 ↗</strong></a></p>
-<p align="center"><a href="#reading-level-1"><img src="../../assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="#reading-level-2"><img src="../../assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="#reading-level-3"><img src="../../assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="#reading-level-4"><img src="../../assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="#reading-level-5"><img src="../../assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="../../assets/ky/rule.svg" alt="" width="560"/></p>
+<p><a href="../../README.md">프로젝트</a> &nbsp;·&nbsp; <a href="round-5.md">한국어</a> &nbsp;·&nbsp; <a href="../../en/README.md">English overview</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Illegal-Dumping-Detection-Project&amp;view=doc&amp;file=docs%2Fversions%2Fround-5.md">웹에서 보기 ↗</a></p>
+<p><a href="#reading-level-1">LEVEL 1</a> &nbsp;·&nbsp; <a href="#reading-level-2">LEVEL 2</a> &nbsp;·&nbsp; <a href="#reading-level-3">LEVEL 3</a> &nbsp;·&nbsp; <a href="#reading-level-4">LEVEL 4</a> &nbsp;·&nbsp; <a href="#reading-level-5">LEVEL 5</a></p>
 <!-- ky-reader:end -->
 
 <div align="center">
@@ -10,7 +9,7 @@
 
 # 5차
 
-**대시보드와 독립 실행 빌드, 데이터 준비·학습·평가 코드 및 검사를 보관합니다.**
+대시보드와 독립 실행 빌드, 데이터 준비·학습·평가 코드 및 검사를 보관합니다.
 
 기존 테스트 150장은 이미 사용한 벤치마크이며 새로운 독립 평가가 아닙니다. 기존 보고서와 평가 조건이 달라 단순 개선률로 해석하지 않습니다.
 
@@ -29,19 +28,17 @@
 
 <a id="reading-level-1"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## LEVEL 1 - Beginner
 
 ### LEVEL 1 · 이 자료가 하는 일과 달라진 점
 
-**대시보드와 독립 실행 빌드, 데이터 준비·학습·평가 코드 및 검사를 보관합니다.**
+대시보드와 독립 실행 빌드, 데이터 준비·학습·평가 코드 및 검사를 보관합니다.
 
 기존 테스트 150장은 이미 사용한 벤치마크이며 새로운 독립 평가가 아닙니다. 기존 보고서와 평가 조건이 달라 단순 개선률로 해석하지 않습니다.
 
 ### LEVEL 1 · 실제 동작을 따라 읽기
 
-**대시보드와 독립 실행 빌드, 데이터 준비·학습·평가 코드 및 검사를 보관합니다.**
+대시보드와 독립 실행 빌드, 데이터 준비·학습·평가 코드 및 검사를 보관합니다.
 
 기존 테스트 150장은 이미 사용한 벤치마크이며 새로운 독립 평가가 아닙니다. 기존 보고서와 평가 조건이 달라 단순 개선률로 해석하지 않습니다.
 
@@ -55,7 +52,7 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 ### LEVEL 1 · 준비하고 확인할 것
 
-**선택한 차수의 노트북·requirements·Docker 및 설정을 확인합니다.**
+선택한 차수의 노트북·requirements·Docker 및 설정을 확인합니다.
 
 데이터셋·학습 가중치·실행 환경은 공개 코드와 별도일 수 있습니다. 이전 차수의 모델을 요구하는 경로는 해당 모델과 계약이 함께 필요합니다.
 
@@ -75,14 +72,12 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 각 옵션의 기본 값·필수값·부작용은 해당 main과 인자 정의를 함께 확인합니다.
 
-
 <details>
 <summary><strong>함수 역할·기본값·입력 거부 조건의 세부 참조</strong></summary>
 
 다음 항목은 이 자료의 Python 소스에 명시된 선언입니다. 전체 분기와 호출 순서는 각 행의 코드 위치에서 이어서 읽을 수 있습니다.
 
 #### LEVEL 1 · [build_exe.py](../../5%EC%B0%A8/build_exe.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -93,7 +88,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 | [`not available`](../../5%EC%B0%A8/build_exe.py#L19) | 빌드하려면 별도로 PyInstaller를 준비해야 합니다.<br>자동 설치하지 않습니다. |
 
 #### LEVEL 1 · [dashboard.py](../../5%EC%B0%A8/dashboard.py)
-
 
 **설정·옵션:** [`LOG_LIMIT`](../../5%EC%B0%A8/dashboard.py#L14)
 
@@ -110,7 +104,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 **설정·옵션:** [`ROOT`](../../5%EC%B0%A8/dashboard.py#L17)
 
 **코드의 선언:** `정의=Path(sys.executable).resolve().parent if getattr(sys, 'frozen', False) else Path(__file__).resolve().parent`
-
 
 **거부 조건:** [`not isinstance(value, dict) or not isinstance(value.get('ok'), bool)`](../../5%EC%B0%A8/dashboard.py#L50)
 
@@ -160,9 +153,7 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 **오류 메시지:** 영상 업로드가 중단되었습니다.
 
-
 #### LEVEL 1 · [gpu_worker.py](../../5%EC%B0%A8/gpu_worker.py)
-
 
 **설정·옵션:** [`--action`](../../5%EC%B0%A8/gpu_worker.py#L223)
 
@@ -199,7 +190,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 **설정·옵션:** [`VIDEO_ROOTS`](../../5%EC%B0%A8/gpu_worker.py#L22)
 
 **코드의 선언:** `정의=[WORK / "uploads", PROJECT / "최종/3차/테스트영상", ARCHIVE / "videos"]`
-
 
 **거부 조건:** [`not any(path.is_relative_to(p.resolve()) for p in VIDEO_ROOTS)`](../../5%EC%B0%A8/gpu_worker.py#L50)
 
@@ -261,9 +251,7 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 **오류 메시지:** 지원하지 않는 학습 설정입니다.
 
-
 #### LEVEL 1 · [launcher.py](../../5%EC%B0%A8/launcher.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -277,7 +265,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 | [`response.status != 200`](../../5%EC%B0%A8/launcher.py#L20) | 루프백 상태 검사에 실패했습니다. |
 
 #### LEVEL 1 · [pipeline.py](../../5%EC%B0%A8/pipeline.py)
-
 
 **설정·옵션:** [`--action`](../../5%EC%B0%A8/pipeline.py#L183)
 
@@ -323,7 +310,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 **코드의 선언:** `정의={".mp4", ".avi", ".mov", ".mkv", ".m4v"}`
 
-
 **거부 조건:** [`not p.is_file() or p.suffix.lower() not in EXTENSIONS`](../../5%EC%B0%A8/pipeline.py#L47)
 
 **오류 메시지:** 지원하는 영상 파일을 선택하세요.
@@ -344,9 +330,7 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 **오류 메시지:** 지원하지 않는 작업입니다.
 
-
 #### LEVEL 1 · [prepare_training.py](../../5%EC%B0%A8/prepare_training.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -491,14 +475,11 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 **오류 메시지:** 이미지 확보가 연속 3개 실패했습니다. 원인을 확인한 뒤 재개하세요.
 
-
 #### LEVEL 1 · [train_pipeline.py](../../5%EC%B0%A8/train_pipeline.py)
-
 
 **설정·옵션:** [`THRESHOLDS`](../../5%EC%B0%A8/train_pipeline.py#L12)
 
 **코드의 선언:** `정의=[.05, .1, .15, .17, .2, .25, .3, .35, .4, .45, .5, .55, .6, .65, .7, .75, .8, .9]`
-
 
 **거부 조건:** [`not choices`](../../5%EC%B0%A8/train_pipeline.py#L24)
 
@@ -536,7 +517,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 **오류 메시지:** 완료 학습 가중치가 없습니다.
 
-
 </details>
 
 1. 이 묶음이 학습·추론·화면·보고서 중 무엇을 제공하는지 아래 고유 내용을 확인합니다.
@@ -546,7 +526,7 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 ### LEVEL 1 · 결과와 주의할 범위
 
-**precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함께 읽습니다.**
+precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함께 읽습니다.
 
 객체 탐지, 영상 사건 후보, 실제 투기 행위 판단은 다른 평가 대상입니다. 목표 90%와 완료된 시험 성적을 구분합니다.
 
@@ -558,7 +538,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 [자료 폴더](../../5%EC%B0%A8) · [직전 비교·자료 범위](../comparisons/final-to-5.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 
-
 </details>
 
 <details>
@@ -566,13 +545,11 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 <a id="reading-level-2"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## LEVEL 2 - Explorer
 
 ### LEVEL 2 · 목적과 구성의 연결
 
-**대시보드와 독립 실행 빌드, 데이터 준비·학습·평가 코드 및 검사를 보관합니다.**
+대시보드와 독립 실행 빌드, 데이터 준비·학습·평가 코드 및 검사를 보관합니다.
 
 기존 테스트 150장은 이미 사용한 벤치마크이며 새로운 독립 평가가 아닙니다. 기존 보고서와 평가 조건이 달라 단순 개선률로 해석하지 않습니다.
 
@@ -615,14 +592,12 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 각 옵션의 기본 값·필수값·부작용은 해당 main과 인자 정의를 함께 확인합니다.
 
-
 <details>
 <summary><strong>함수 역할·기본값·입력 거부 조건의 세부 참조</strong></summary>
 
 다음 항목은 이 자료의 Python 소스에 명시된 선언입니다. 전체 분기와 호출 순서는 각 행의 코드 위치에서 이어서 읽을 수 있습니다.
 
 #### LEVEL 2 · [build_exe.py](../../5%EC%B0%A8/build_exe.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -633,7 +608,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 | [`not available`](../../5%EC%B0%A8/build_exe.py#L19) | 빌드하려면 별도로 PyInstaller를 준비해야 합니다.<br>자동 설치하지 않습니다. |
 
 #### LEVEL 2 · [dashboard.py](../../5%EC%B0%A8/dashboard.py)
-
 
 **설정·옵션:** [`LOG_LIMIT`](../../5%EC%B0%A8/dashboard.py#L14)
 
@@ -650,7 +624,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 **설정·옵션:** [`ROOT`](../../5%EC%B0%A8/dashboard.py#L17)
 
 **코드의 선언:** `정의=Path(sys.executable).resolve().parent if getattr(sys, 'frozen', False) else Path(__file__).resolve().parent`
-
 
 **거부 조건:** [`not isinstance(value, dict) or not isinstance(value.get('ok'), bool)`](../../5%EC%B0%A8/dashboard.py#L50)
 
@@ -700,9 +673,7 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 **오류 메시지:** 영상 업로드가 중단되었습니다.
 
-
 #### LEVEL 2 · [gpu_worker.py](../../5%EC%B0%A8/gpu_worker.py)
-
 
 **설정·옵션:** [`--action`](../../5%EC%B0%A8/gpu_worker.py#L223)
 
@@ -739,7 +710,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 **설정·옵션:** [`VIDEO_ROOTS`](../../5%EC%B0%A8/gpu_worker.py#L22)
 
 **코드의 선언:** `정의=[WORK / "uploads", PROJECT / "최종/3차/테스트영상", ARCHIVE / "videos"]`
-
 
 **거부 조건:** [`not any(path.is_relative_to(p.resolve()) for p in VIDEO_ROOTS)`](../../5%EC%B0%A8/gpu_worker.py#L50)
 
@@ -801,9 +771,7 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 **오류 메시지:** 지원하지 않는 학습 설정입니다.
 
-
 #### LEVEL 2 · [launcher.py](../../5%EC%B0%A8/launcher.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -817,7 +785,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 | [`response.status != 200`](../../5%EC%B0%A8/launcher.py#L20) | 루프백 상태 검사에 실패했습니다. |
 
 #### LEVEL 2 · [pipeline.py](../../5%EC%B0%A8/pipeline.py)
-
 
 **설정·옵션:** [`--action`](../../5%EC%B0%A8/pipeline.py#L183)
 
@@ -863,7 +830,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 **코드의 선언:** `정의={".mp4", ".avi", ".mov", ".mkv", ".m4v"}`
 
-
 **거부 조건:** [`not p.is_file() or p.suffix.lower() not in EXTENSIONS`](../../5%EC%B0%A8/pipeline.py#L47)
 
 **오류 메시지:** 지원하는 영상 파일을 선택하세요.
@@ -884,9 +850,7 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 **오류 메시지:** 지원하지 않는 작업입니다.
 
-
 #### LEVEL 2 · [prepare_training.py](../../5%EC%B0%A8/prepare_training.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -1031,14 +995,11 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 **오류 메시지:** 이미지 확보가 연속 3개 실패했습니다. 원인을 확인한 뒤 재개하세요.
 
-
 #### LEVEL 2 · [train_pipeline.py](../../5%EC%B0%A8/train_pipeline.py)
-
 
 **설정·옵션:** [`THRESHOLDS`](../../5%EC%B0%A8/train_pipeline.py#L12)
 
 **코드의 선언:** `정의=[.05, .1, .15, .17, .2, .25, .3, .35, .4, .45, .5, .55, .6, .65, .7, .75, .8, .9]`
-
 
 **거부 조건:** [`not choices`](../../5%EC%B0%A8/train_pipeline.py#L24)
 
@@ -1076,12 +1037,11 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 **오류 메시지:** 완료 학습 가중치가 없습니다.
 
-
 </details>
 
 ### LEVEL 2 · 관측과 해석을 구분하기
 
-**precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함께 읽습니다.**
+precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함께 읽습니다.
 
 객체 탐지, 영상 사건 후보, 실제 투기 행위 판단은 다른 평가 대상입니다. 목표 90%와 완료된 시험 성적을 구분합니다.
 
@@ -1093,7 +1053,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 [자료 폴더](../../5%EC%B0%A8) · [직전 비교·자료 범위](../comparisons/final-to-5.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 
-
 </details>
 
 <details>
@@ -1101,13 +1060,11 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 <a id="reading-level-3"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## LEVEL 3 - Practitioner
 
 ### LEVEL 3 · 이 차수를 준비하는 범위
 
-**대시보드와 독립 실행 빌드, 데이터 준비·학습·평가 코드 및 검사를 보관합니다.**
+대시보드와 독립 실행 빌드, 데이터 준비·학습·평가 코드 및 검사를 보관합니다.
 
 기존 테스트 150장은 이미 사용한 벤치마크이며 새로운 독립 평가가 아닙니다. 기존 보고서와 평가 조건이 달라 단순 개선률로 해석하지 않습니다.
 
@@ -1129,14 +1086,12 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 각 옵션의 기본 값·필수값·부작용은 해당 main과 인자 정의를 함께 확인합니다.
 
-
 <details>
 <summary><strong>함수 역할·기본값·입력 거부 조건의 세부 참조</strong></summary>
 
 다음 항목은 이 자료의 Python 소스에 명시된 선언입니다. 전체 분기와 호출 순서는 각 행의 코드 위치에서 이어서 읽을 수 있습니다.
 
 #### LEVEL 3 · [build_exe.py](../../5%EC%B0%A8/build_exe.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -1147,7 +1102,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 | [`not available`](../../5%EC%B0%A8/build_exe.py#L19) | 빌드하려면 별도로 PyInstaller를 준비해야 합니다.<br>자동 설치하지 않습니다. |
 
 #### LEVEL 3 · [dashboard.py](../../5%EC%B0%A8/dashboard.py)
-
 
 **설정·옵션:** [`LOG_LIMIT`](../../5%EC%B0%A8/dashboard.py#L14)
 
@@ -1164,7 +1118,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 **설정·옵션:** [`ROOT`](../../5%EC%B0%A8/dashboard.py#L17)
 
 **코드의 선언:** `정의=Path(sys.executable).resolve().parent if getattr(sys, 'frozen', False) else Path(__file__).resolve().parent`
-
 
 **거부 조건:** [`not isinstance(value, dict) or not isinstance(value.get('ok'), bool)`](../../5%EC%B0%A8/dashboard.py#L50)
 
@@ -1214,9 +1167,7 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 **오류 메시지:** 영상 업로드가 중단되었습니다.
 
-
 #### LEVEL 3 · [gpu_worker.py](../../5%EC%B0%A8/gpu_worker.py)
-
 
 **설정·옵션:** [`--action`](../../5%EC%B0%A8/gpu_worker.py#L223)
 
@@ -1253,7 +1204,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 **설정·옵션:** [`VIDEO_ROOTS`](../../5%EC%B0%A8/gpu_worker.py#L22)
 
 **코드의 선언:** `정의=[WORK / "uploads", PROJECT / "최종/3차/테스트영상", ARCHIVE / "videos"]`
-
 
 **거부 조건:** [`not any(path.is_relative_to(p.resolve()) for p in VIDEO_ROOTS)`](../../5%EC%B0%A8/gpu_worker.py#L50)
 
@@ -1315,9 +1265,7 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 **오류 메시지:** 지원하지 않는 학습 설정입니다.
 
-
 #### LEVEL 3 · [launcher.py](../../5%EC%B0%A8/launcher.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -1331,7 +1279,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 | [`response.status != 200`](../../5%EC%B0%A8/launcher.py#L20) | 루프백 상태 검사에 실패했습니다. |
 
 #### LEVEL 3 · [pipeline.py](../../5%EC%B0%A8/pipeline.py)
-
 
 **설정·옵션:** [`--action`](../../5%EC%B0%A8/pipeline.py#L183)
 
@@ -1377,7 +1324,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 **코드의 선언:** `정의={".mp4", ".avi", ".mov", ".mkv", ".m4v"}`
 
-
 **거부 조건:** [`not p.is_file() or p.suffix.lower() not in EXTENSIONS`](../../5%EC%B0%A8/pipeline.py#L47)
 
 **오류 메시지:** 지원하는 영상 파일을 선택하세요.
@@ -1398,9 +1344,7 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 **오류 메시지:** 지원하지 않는 작업입니다.
 
-
 #### LEVEL 3 · [prepare_training.py](../../5%EC%B0%A8/prepare_training.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -1545,14 +1489,11 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 **오류 메시지:** 이미지 확보가 연속 3개 실패했습니다. 원인을 확인한 뒤 재개하세요.
 
-
 #### LEVEL 3 · [train_pipeline.py](../../5%EC%B0%A8/train_pipeline.py)
-
 
 **설정·옵션:** [`THRESHOLDS`](../../5%EC%B0%A8/train_pipeline.py#L12)
 
 **코드의 선언:** `정의=[.05, .1, .15, .17, .2, .25, .3, .35, .4, .45, .5, .55, .6, .65, .7, .75, .8, .9]`
-
 
 **거부 조건:** [`not choices`](../../5%EC%B0%A8/train_pipeline.py#L24)
 
@@ -1590,7 +1531,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 **오류 메시지:** 완료 학습 가중치가 없습니다.
 
-
 </details>
 
 ### LEVEL 3 · 실제 사용·실험 순서
@@ -1610,7 +1550,7 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 ### LEVEL 3 · 결과와 실패를 확인하기
 
-**precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함께 읽습니다.**
+precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함께 읽습니다.
 
 객체 탐지, 영상 사건 후보, 실제 투기 행위 판단은 다른 평가 대상입니다. 목표 90%와 완료된 시험 성적을 구분합니다.
 
@@ -1622,12 +1562,11 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 ### LEVEL 3 · 실행 전 대조할 차수 조건
 
-**대시보드와 독립 실행 빌드, 데이터 준비·학습·평가 코드 및 검사를 보관합니다.**
+대시보드와 독립 실행 빌드, 데이터 준비·학습·평가 코드 및 검사를 보관합니다.
 
 기존 테스트 150장은 이미 사용한 벤치마크이며 새로운 독립 평가가 아닙니다. 기존 보고서와 평가 조건이 달라 단순 개선률로 해석하지 않습니다.
 
 [자료 폴더](../../5%EC%B0%A8) · [직전 비교·자료 범위](../comparisons/final-to-5.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
-
 
 </details>
 
@@ -1636,13 +1575,11 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 <a id="reading-level-4"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## LEVEL 4 - Advanced
 
 ### LEVEL 4 · 설계 의도와 검토 경계
 
-**대시보드와 독립 실행 빌드, 데이터 준비·학습·평가 코드 및 검사를 보관합니다.**
+대시보드와 독립 실행 빌드, 데이터 준비·학습·평가 코드 및 검사를 보관합니다.
 
 기존 테스트 150장은 이미 사용한 벤치마크이며 새로운 독립 평가가 아닙니다. 기존 보고서와 평가 조건이 달라 단순 개선률로 해석하지 않습니다.
 
@@ -1670,7 +1607,7 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 ### LEVEL 4 · 조건·변경·결과를 함께 검토하기
 
-**선택한 차수의 노트북·requirements·Docker 및 설정을 확인합니다.**
+선택한 차수의 노트북·requirements·Docker 및 설정을 확인합니다.
 
 데이터셋·학습 가중치·실행 환경은 공개 코드와 별도일 수 있습니다. 이전 차수의 모델을 요구하는 경로는 해당 모델과 계약이 함께 필요합니다.
 
@@ -1690,14 +1627,12 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 각 옵션의 기본 값·필수값·부작용은 해당 main과 인자 정의를 함께 확인합니다.
 
-
 <details>
 <summary><strong>함수 역할·기본값·입력 거부 조건의 세부 참조</strong></summary>
 
 다음 항목은 이 자료의 Python 소스에 명시된 선언입니다. 전체 분기와 호출 순서는 각 행의 코드 위치에서 이어서 읽을 수 있습니다.
 
 #### LEVEL 4 · [build_exe.py](../../5%EC%B0%A8/build_exe.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -1708,7 +1643,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 | [`not available`](../../5%EC%B0%A8/build_exe.py#L19) | 빌드하려면 별도로 PyInstaller를 준비해야 합니다.<br>자동 설치하지 않습니다. |
 
 #### LEVEL 4 · [dashboard.py](../../5%EC%B0%A8/dashboard.py)
-
 
 **설정·옵션:** [`LOG_LIMIT`](../../5%EC%B0%A8/dashboard.py#L14)
 
@@ -1725,7 +1659,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 **설정·옵션:** [`ROOT`](../../5%EC%B0%A8/dashboard.py#L17)
 
 **코드의 선언:** `정의=Path(sys.executable).resolve().parent if getattr(sys, 'frozen', False) else Path(__file__).resolve().parent`
-
 
 **거부 조건:** [`not isinstance(value, dict) or not isinstance(value.get('ok'), bool)`](../../5%EC%B0%A8/dashboard.py#L50)
 
@@ -1775,9 +1708,7 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 **오류 메시지:** 영상 업로드가 중단되었습니다.
 
-
 #### LEVEL 4 · [gpu_worker.py](../../5%EC%B0%A8/gpu_worker.py)
-
 
 **설정·옵션:** [`--action`](../../5%EC%B0%A8/gpu_worker.py#L223)
 
@@ -1814,7 +1745,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 **설정·옵션:** [`VIDEO_ROOTS`](../../5%EC%B0%A8/gpu_worker.py#L22)
 
 **코드의 선언:** `정의=[WORK / "uploads", PROJECT / "최종/3차/테스트영상", ARCHIVE / "videos"]`
-
 
 **거부 조건:** [`not any(path.is_relative_to(p.resolve()) for p in VIDEO_ROOTS)`](../../5%EC%B0%A8/gpu_worker.py#L50)
 
@@ -1876,9 +1806,7 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 **오류 메시지:** 지원하지 않는 학습 설정입니다.
 
-
 #### LEVEL 4 · [launcher.py](../../5%EC%B0%A8/launcher.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -1892,7 +1820,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 | [`response.status != 200`](../../5%EC%B0%A8/launcher.py#L20) | 루프백 상태 검사에 실패했습니다. |
 
 #### LEVEL 4 · [pipeline.py](../../5%EC%B0%A8/pipeline.py)
-
 
 **설정·옵션:** [`--action`](../../5%EC%B0%A8/pipeline.py#L183)
 
@@ -1938,7 +1865,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 **코드의 선언:** `정의={".mp4", ".avi", ".mov", ".mkv", ".m4v"}`
 
-
 **거부 조건:** [`not p.is_file() or p.suffix.lower() not in EXTENSIONS`](../../5%EC%B0%A8/pipeline.py#L47)
 
 **오류 메시지:** 지원하는 영상 파일을 선택하세요.
@@ -1959,9 +1885,7 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 **오류 메시지:** 지원하지 않는 작업입니다.
 
-
 #### LEVEL 4 · [prepare_training.py](../../5%EC%B0%A8/prepare_training.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -2106,14 +2030,11 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 **오류 메시지:** 이미지 확보가 연속 3개 실패했습니다. 원인을 확인한 뒤 재개하세요.
 
-
 #### LEVEL 4 · [train_pipeline.py](../../5%EC%B0%A8/train_pipeline.py)
-
 
 **설정·옵션:** [`THRESHOLDS`](../../5%EC%B0%A8/train_pipeline.py#L12)
 
 **코드의 선언:** `정의=[.05, .1, .15, .17, .2, .25, .3, .35, .4, .45, .5, .55, .6, .65, .7, .75, .8, .9]`
-
 
 **거부 조건:** [`not choices`](../../5%EC%B0%A8/train_pipeline.py#L24)
 
@@ -2150,7 +2071,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 **거부 조건:** [`not best.is_file()`](../../5%EC%B0%A8/train_pipeline.py#L216)
 
 **오류 메시지:** 완료 학습 가중치가 없습니다.
-
 
 </details>
 
@@ -2184,23 +2104,18 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 <a id="reading-level-5"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## LEVEL 5 - Expert
 
 기존의 전체 설명·표·코드·함수 참조·파일별 비교는 아래에 그대로 이어집니다. [자료 폴더](../../5%EC%B0%A8) · [직전 비교·자료 범위](../comparisons/final-to-5.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 <!-- reading-levels:end -->
 
-
 [프로젝트](../../README.md) · [전체 차수](../REVISION_INDEX.md) · [원본 자료](../../5%EC%B0%A8) · [← 이전: 최종/최종](stage-5.md) · [다음: 6차 →](round-6.md)
 
 <a name="-목적과-이-차수의-역할"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 목적과 이 차수의 역할
 
-**대시보드와 독립 실행 빌드, 데이터 준비·학습·평가 코드 및 검사를 보관합니다.**
+대시보드와 독립 실행 빌드, 데이터 준비·학습·평가 코드 및 검사를 보관합니다.
 
 기존 테스트 150장은 이미 사용한 벤치마크이며 새로운 독립 평가가 아닙니다. 기존 보고서와 평가 조건이 달라 단순 개선률로 해석하지 않습니다.
 
@@ -2208,18 +2123,13 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 <a name="-핵심-기능과-보존-범위"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 핵심 기능과 보존 범위
 
 **항목:** 1
 
 **이 차수에서 확인할 내용:** 대시보드와 독립 실행 빌드, 데이터 준비·학습·평가 코드 및 검사를 보관합니다. 기존 테스트 150장은 이미 사용한 벤치마크이며 새로운 독립 평가가 아닙니다. 기존 보고서와 평가 조건이 달라 단순 개선률로 해석하지 않습니다.
 
-
 <a name="-입력처리출력"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 입력·처리·출력
 
@@ -2233,8 +2143,6 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 <a name="️-화면과-사용-흐름"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 화면과 사용 흐름
 
 1.
@@ -2247,8 +2155,6 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 <a name="structure"></a>
 
 <a name="-실제-자료-구성"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 실제 자료 구성
 
@@ -2272,8 +2178,6 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 <a name="-주요-모듈과-코드-읽기"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 주요 모듈과 코드 읽기
 
 | 파일 | 원문에 정의된 역할·구성 |
@@ -2292,11 +2196,9 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 <a name="-설치-환경과-실행사용법"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 설치 환경과 실행·사용법
 
-**선택한 차수의 노트북·requirements·Docker 및 설정을 확인합니다.**
+선택한 차수의 노트북·requirements·Docker 및 설정을 확인합니다.
 
 데이터셋·학습 가중치·실행 환경은 공개 코드와 별도일 수 있습니다. 이전 차수의 모델을 요구하는 경로는 해당 모델과 계약이 함께 필요합니다.
 
@@ -2318,14 +2220,12 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 각 옵션의 기본 값·필수값·부작용은 해당 main과 인자 정의를 함께 확인합니다.
 
-
 <details>
 <summary><strong>함수 역할·기본값·입력 거부 조건의 세부 참조</strong></summary>
 
 다음 항목은 이 자료의 Python 소스에 명시된 선언입니다. 전체 분기와 호출 순서는 각 행의 코드 위치에서 이어서 읽을 수 있습니다.
 
 ### [build_exe.py](../../5%EC%B0%A8/build_exe.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -2336,7 +2236,6 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 | [`not available`](../../5%EC%B0%A8/build_exe.py#L19) | 빌드하려면 별도로 PyInstaller를 준비해야 합니다.<br>자동 설치하지 않습니다. |
 
 ### [dashboard.py](../../5%EC%B0%A8/dashboard.py)
-
 
 **설정·옵션:** [`LOG_LIMIT`](../../5%EC%B0%A8/dashboard.py#L14)
 
@@ -2353,7 +2252,6 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 **설정·옵션:** [`ROOT`](../../5%EC%B0%A8/dashboard.py#L17)
 
 **코드의 선언:** `정의=Path(sys.executable).resolve().parent if getattr(sys, 'frozen', False) else Path(__file__).resolve().parent`
-
 
 **거부 조건:** [`not isinstance(value, dict) or not isinstance(value.get('ok'), bool)`](../../5%EC%B0%A8/dashboard.py#L50)
 
@@ -2403,9 +2301,7 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 **오류 메시지:** 영상 업로드가 중단되었습니다.
 
-
 ### [gpu_worker.py](../../5%EC%B0%A8/gpu_worker.py)
-
 
 **설정·옵션:** [`--action`](../../5%EC%B0%A8/gpu_worker.py#L223)
 
@@ -2442,7 +2338,6 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 **설정·옵션:** [`VIDEO_ROOTS`](../../5%EC%B0%A8/gpu_worker.py#L22)
 
 **코드의 선언:** `정의=[WORK / "uploads", PROJECT / "최종/3차/테스트영상", ARCHIVE / "videos"]`
-
 
 **거부 조건:** [`not any(path.is_relative_to(p.resolve()) for p in VIDEO_ROOTS)`](../../5%EC%B0%A8/gpu_worker.py#L50)
 
@@ -2504,9 +2399,7 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 **오류 메시지:** 지원하지 않는 학습 설정입니다.
 
-
 ### [launcher.py](../../5%EC%B0%A8/launcher.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -2520,7 +2413,6 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 | [`response.status != 200`](../../5%EC%B0%A8/launcher.py#L20) | 루프백 상태 검사에 실패했습니다. |
 
 ### [pipeline.py](../../5%EC%B0%A8/pipeline.py)
-
 
 **설정·옵션:** [`--action`](../../5%EC%B0%A8/pipeline.py#L183)
 
@@ -2566,7 +2458,6 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 **코드의 선언:** `정의={".mp4", ".avi", ".mov", ".mkv", ".m4v"}`
 
-
 **거부 조건:** [`not p.is_file() or p.suffix.lower() not in EXTENSIONS`](../../5%EC%B0%A8/pipeline.py#L47)
 
 **오류 메시지:** 지원하는 영상 파일을 선택하세요.
@@ -2587,9 +2478,7 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 **오류 메시지:** 지원하지 않는 작업입니다.
 
-
 ### [prepare_training.py](../../5%EC%B0%A8/prepare_training.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -2734,14 +2623,11 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 **오류 메시지:** 이미지 확보가 연속 3개 실패했습니다. 원인을 확인한 뒤 재개하세요.
 
-
 ### [train_pipeline.py](../../5%EC%B0%A8/train_pipeline.py)
-
 
 **설정·옵션:** [`THRESHOLDS`](../../5%EC%B0%A8/train_pipeline.py#L12)
 
 **코드의 선언:** `정의=[.05, .1, .15, .17, .2, .25, .3, .35, .4, .45, .5, .55, .6, .65, .7, .75, .8, .9]`
-
 
 **거부 조건:** [`not choices`](../../5%EC%B0%A8/train_pipeline.py#L24)
 
@@ -2779,24 +2665,19 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 **오류 메시지:** 완료 학습 가중치가 없습니다.
 
-
 </details>
 
 <a name="results"></a>
 
 <a name="-처리-결과와-출력-읽기"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 처리 결과와 출력 읽기
 
-**precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함께 읽습니다.**
+precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함께 읽습니다.
 
 객체 탐지, 영상 사건 후보, 실제 투기 행위 판단은 다른 평가 대상입니다. 목표 90%와 완료된 시험 성적을 구분합니다.
 
 <a name="️-제약과-문제-해결"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 제약과 문제 해결
 
@@ -2809,8 +2690,6 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 <a name="changes"></a>
 
 <a name="-직전-자료와-전체-비교"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 직전 자료와 전체 비교
 
@@ -2830,4 +2709,3 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 [프로젝트](../../README.md) · [전체 차수](../REVISION_INDEX.md) · [원본 자료](../../5%EC%B0%A8) · [← 이전: 최종/최종](stage-5.md) · [다음: 6차 →](round-6.md)
 
 </details>
-

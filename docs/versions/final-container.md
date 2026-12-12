@@ -1,7 +1,6 @@
 <!-- ky-reader:start -->
-<p align="center"><a href="../../README.md"><img src="../../assets/ky/mark.svg" alt="Home" width="24"/></a> &nbsp; <a href="final-container.md">한국어</a> &nbsp; · &nbsp; <a href="../../en/README.md">English overview</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Illegal-Dumping-Detection-Project&amp;view=doc&amp;file=docs%2Fversions%2Ffinal-container.md"><strong>웹에서 보기 ↗</strong></a></p>
-<p align="center"><a href="#reading-level-1"><img src="../../assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="#reading-level-2"><img src="../../assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="#reading-level-3"><img src="../../assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="#reading-level-4"><img src="../../assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="#reading-level-5"><img src="../../assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="../../assets/ky/rule.svg" alt="" width="560"/></p>
+<p><a href="../../README.md">프로젝트</a> &nbsp;·&nbsp; <a href="final-container.md">한국어</a> &nbsp;·&nbsp; <a href="../../en/README.md">English overview</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Illegal-Dumping-Detection-Project&amp;view=doc&amp;file=docs%2Fversions%2Ffinal-container.md">웹에서 보기 ↗</a></p>
+<p><a href="#reading-level-1">LEVEL 1</a> &nbsp;·&nbsp; <a href="#reading-level-2">LEVEL 2</a> &nbsp;·&nbsp; <a href="#reading-level-3">LEVEL 3</a> &nbsp;·&nbsp; <a href="#reading-level-4">LEVEL 4</a> &nbsp;·&nbsp; <a href="#reading-level-5">LEVEL 5</a></p>
 <!-- ky-reader:end -->
 
 <div align="center">
@@ -27,8 +26,6 @@
 <summary><strong>LEVEL 1 · Beginner — 목적과 동작부터</strong></summary>
 
 <a id="reading-level-1"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 1 - Beginner
 
@@ -98,9 +95,7 @@ matplotlib
 
 **정의된 옵션 이름:** `--dataset_dir`, `--test_percentage`, `--val_percentage`, `--nr_trials`
 
-
 각 옵션의 기본 값·필수값·부작용은 해당 main과 인자 정의를 함께 확인합니다.
-
 
 <details>
 <summary><strong>함수 역할·기본값·입력 거부 조건의 세부 참조</strong></summary>
@@ -108,7 +103,6 @@ matplotlib
 다음 항목은 이 자료의 Python 소스에 명시된 선언입니다. 전체 분기와 호출 순서는 각 행의 코드 위치에서 이어서 읽을 수 있습니다.
 
 #### LEVEL 1 · [3차/데이터/taco/detector/detector.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EB%8D%B0%EC%9D%B4%ED%84%B0/taco/detector/detector.py)
-
 
 **설정·옵션:** [`command`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EB%8D%B0%EC%9D%B4%ED%84%B0/taco/detector/detector.py#L201)
 
@@ -154,9 +148,7 @@ matplotlib
 
 **코드의 선언:** `정의=os.path.join(ROOT_DIR, "logs")`
 
-
 #### LEVEL 1 · [3차/데이터/taco/detector/split_dataset.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EB%8D%B0%EC%9D%B4%ED%84%B0/taco/detector/split_dataset.py)
-
 
 **설정·옵션:** [`--dataset_dir`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EB%8D%B0%EC%9D%B4%ED%84%B0/taco/detector/split_dataset.py#L10)
 
@@ -174,9 +166,7 @@ matplotlib
 
 **코드의 선언:** `type=int; default=10; required=False; help='Number of splits'`
 
-
 #### LEVEL 1 · [3차/데이터/taco/detector/visualize.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EB%8D%B0%EC%9D%B4%ED%84%B0/taco/detector/visualize.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -184,14 +174,11 @@ matplotlib
 
 #### LEVEL 1 · [3차/데이터/taco/download.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EB%8D%B0%EC%9D%B4%ED%84%B0/taco/download.py)
 
-
 **설정·옵션:** [`--dataset_path`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EB%8D%B0%EC%9D%B4%ED%84%B0/taco/download.py#L15)
 
 **코드의 선언:** `required=False; default='./data/annotations.json'; help='Path to annotations'`
 
-
 #### LEVEL 1 · [3차/클린뷰/backend.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/backend.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -237,9 +224,7 @@ matplotlib
 
 **오류 메시지:** 잘못된 작업 ID
 
-
 #### LEVEL 1 · [3차/클린뷰/data_pipeline.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/data_pipeline.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -248,7 +233,6 @@ matplotlib
 | [`SEED`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/data_pipeline.py#L11) | `정의=20261013` |
 
 #### LEVEL 1 · [3차/클린뷰/detector.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/detector.py)
-
 
 **거부 조건:** [`not any(weights.is_relative_to(r.resolve()) for r in [ROOT/'runs']) or not weights.is_file() or weights.suffix!='.pt'`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/detector.py#L60)
 
@@ -270,9 +254,7 @@ matplotlib
 
 **오류 메시지:** 구역은 0~1 좌표의 다각형이어야 합니다.
 
-
 #### LEVEL 1 · [3차/클린뷰/finalize_round3.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/finalize_round3.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -285,7 +267,6 @@ matplotlib
 
 #### LEVEL 1 · [3차/클린뷰/finish_on_exit.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/finish_on_exit.py)
 
-
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
 | [`SOURCE`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/finish_on_exit.py#L5) | `정의=Path(__file__).resolve().parent` |
@@ -295,7 +276,6 @@ matplotlib
 | [`FLAGS`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/finish_on_exit.py#L10) | `정의=subprocess.CREATE_NO_WINDOW` |
 
 #### LEVEL 1 · [3차/클린뷰/launcher.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/launcher.py)
-
 
 **설정·옵션:** [`--no-browser`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/launcher.py#L132)
 
@@ -329,7 +309,6 @@ matplotlib
 
 **코드의 선언:** `정의=subprocess.CREATE_NO_WINDOW if os.name=='nt' else 0`
 
-
 **거부 조건:** [`'..' in p.parts or not p.is_relative_to(PurePosixPath(REMOTE+'/results'))`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/launcher.py#L58)
 
 **오류 메시지:** 잘못된 결과 경로
@@ -350,9 +329,7 @@ matplotlib
 
 **오류 메시지:** 영상 업로드가 중단되었습니다.
 
-
 #### LEVEL 1 · [3차/클린뷰/make_report.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/make_report.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -378,15 +355,12 @@ matplotlib
 
 [자료 폴더](../../%EC%B5%9C%EC%A2%85) · [직전 비교·자료 범위](../comparisons/final-container.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 2 · Explorer — 구성과 연결 원리</strong></summary>
 
 <a id="reading-level-2"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 2 - Explorer
 
@@ -462,9 +436,7 @@ matplotlib
 
 **정의된 옵션 이름:** `--dataset_dir`, `--test_percentage`, `--val_percentage`, `--nr_trials`
 
-
 각 옵션의 기본 값·필수값·부작용은 해당 main과 인자 정의를 함께 확인합니다.
-
 
 <details>
 <summary><strong>함수 역할·기본값·입력 거부 조건의 세부 참조</strong></summary>
@@ -472,7 +444,6 @@ matplotlib
 다음 항목은 이 자료의 Python 소스에 명시된 선언입니다. 전체 분기와 호출 순서는 각 행의 코드 위치에서 이어서 읽을 수 있습니다.
 
 #### LEVEL 2 · [3차/데이터/taco/detector/detector.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EB%8D%B0%EC%9D%B4%ED%84%B0/taco/detector/detector.py)
-
 
 **설정·옵션:** [`command`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EB%8D%B0%EC%9D%B4%ED%84%B0/taco/detector/detector.py#L201)
 
@@ -518,9 +489,7 @@ matplotlib
 
 **코드의 선언:** `정의=os.path.join(ROOT_DIR, "logs")`
 
-
 #### LEVEL 2 · [3차/데이터/taco/detector/split_dataset.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EB%8D%B0%EC%9D%B4%ED%84%B0/taco/detector/split_dataset.py)
-
 
 **설정·옵션:** [`--dataset_dir`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EB%8D%B0%EC%9D%B4%ED%84%B0/taco/detector/split_dataset.py#L10)
 
@@ -538,9 +507,7 @@ matplotlib
 
 **코드의 선언:** `type=int; default=10; required=False; help='Number of splits'`
 
-
 #### LEVEL 2 · [3차/데이터/taco/detector/visualize.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EB%8D%B0%EC%9D%B4%ED%84%B0/taco/detector/visualize.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -548,14 +515,11 @@ matplotlib
 
 #### LEVEL 2 · [3차/데이터/taco/download.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EB%8D%B0%EC%9D%B4%ED%84%B0/taco/download.py)
 
-
 **설정·옵션:** [`--dataset_path`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EB%8D%B0%EC%9D%B4%ED%84%B0/taco/download.py#L15)
 
 **코드의 선언:** `required=False; default='./data/annotations.json'; help='Path to annotations'`
 
-
 #### LEVEL 2 · [3차/클린뷰/backend.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/backend.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -601,9 +565,7 @@ matplotlib
 
 **오류 메시지:** 잘못된 작업 ID
 
-
 #### LEVEL 2 · [3차/클린뷰/data_pipeline.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/data_pipeline.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -612,7 +574,6 @@ matplotlib
 | [`SEED`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/data_pipeline.py#L11) | `정의=20261013` |
 
 #### LEVEL 2 · [3차/클린뷰/detector.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/detector.py)
-
 
 **거부 조건:** [`not any(weights.is_relative_to(r.resolve()) for r in [ROOT/'runs']) or not weights.is_file() or weights.suffix!='.pt'`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/detector.py#L60)
 
@@ -634,9 +595,7 @@ matplotlib
 
 **오류 메시지:** 구역은 0~1 좌표의 다각형이어야 합니다.
 
-
 #### LEVEL 2 · [3차/클린뷰/finalize_round3.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/finalize_round3.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -649,7 +608,6 @@ matplotlib
 
 #### LEVEL 2 · [3차/클린뷰/finish_on_exit.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/finish_on_exit.py)
 
-
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
 | [`SOURCE`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/finish_on_exit.py#L5) | `정의=Path(__file__).resolve().parent` |
@@ -659,7 +617,6 @@ matplotlib
 | [`FLAGS`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/finish_on_exit.py#L10) | `정의=subprocess.CREATE_NO_WINDOW` |
 
 #### LEVEL 2 · [3차/클린뷰/launcher.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/launcher.py)
-
 
 **설정·옵션:** [`--no-browser`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/launcher.py#L132)
 
@@ -693,7 +650,6 @@ matplotlib
 
 **코드의 선언:** `정의=subprocess.CREATE_NO_WINDOW if os.name=='nt' else 0`
 
-
 **거부 조건:** [`'..' in p.parts or not p.is_relative_to(PurePosixPath(REMOTE+'/results'))`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/launcher.py#L58)
 
 **오류 메시지:** 잘못된 결과 경로
@@ -714,9 +670,7 @@ matplotlib
 
 **오류 메시지:** 영상 업로드가 중단되었습니다.
 
-
 #### LEVEL 2 · [3차/클린뷰/make_report.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/make_report.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -738,15 +692,12 @@ matplotlib
 
 [자료 폴더](../../%EC%B5%9C%EC%A2%85) · [직전 비교·자료 범위](../comparisons/final-container.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 3 · Practitioner — 준비·실행·결과 확인</strong></summary>
 
 <a id="reading-level-3"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 3 - Practitioner
 
@@ -794,9 +745,7 @@ matplotlib
 
 **정의된 옵션 이름:** `--dataset_dir`, `--test_percentage`, `--val_percentage`, `--nr_trials`
 
-
 각 옵션의 기본 값·필수값·부작용은 해당 main과 인자 정의를 함께 확인합니다.
-
 
 <details>
 <summary><strong>함수 역할·기본값·입력 거부 조건의 세부 참조</strong></summary>
@@ -804,7 +753,6 @@ matplotlib
 다음 항목은 이 자료의 Python 소스에 명시된 선언입니다. 전체 분기와 호출 순서는 각 행의 코드 위치에서 이어서 읽을 수 있습니다.
 
 #### LEVEL 3 · [3차/데이터/taco/detector/detector.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EB%8D%B0%EC%9D%B4%ED%84%B0/taco/detector/detector.py)
-
 
 **설정·옵션:** [`command`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EB%8D%B0%EC%9D%B4%ED%84%B0/taco/detector/detector.py#L201)
 
@@ -850,9 +798,7 @@ matplotlib
 
 **코드의 선언:** `정의=os.path.join(ROOT_DIR, "logs")`
 
-
 #### LEVEL 3 · [3차/데이터/taco/detector/split_dataset.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EB%8D%B0%EC%9D%B4%ED%84%B0/taco/detector/split_dataset.py)
-
 
 **설정·옵션:** [`--dataset_dir`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EB%8D%B0%EC%9D%B4%ED%84%B0/taco/detector/split_dataset.py#L10)
 
@@ -870,9 +816,7 @@ matplotlib
 
 **코드의 선언:** `type=int; default=10; required=False; help='Number of splits'`
 
-
 #### LEVEL 3 · [3차/데이터/taco/detector/visualize.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EB%8D%B0%EC%9D%B4%ED%84%B0/taco/detector/visualize.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -880,14 +824,11 @@ matplotlib
 
 #### LEVEL 3 · [3차/데이터/taco/download.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EB%8D%B0%EC%9D%B4%ED%84%B0/taco/download.py)
 
-
 **설정·옵션:** [`--dataset_path`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EB%8D%B0%EC%9D%B4%ED%84%B0/taco/download.py#L15)
 
 **코드의 선언:** `required=False; default='./data/annotations.json'; help='Path to annotations'`
 
-
 #### LEVEL 3 · [3차/클린뷰/backend.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/backend.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -933,9 +874,7 @@ matplotlib
 
 **오류 메시지:** 잘못된 작업 ID
 
-
 #### LEVEL 3 · [3차/클린뷰/data_pipeline.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/data_pipeline.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -944,7 +883,6 @@ matplotlib
 | [`SEED`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/data_pipeline.py#L11) | `정의=20261013` |
 
 #### LEVEL 3 · [3차/클린뷰/detector.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/detector.py)
-
 
 **거부 조건:** [`not any(weights.is_relative_to(r.resolve()) for r in [ROOT/'runs']) or not weights.is_file() or weights.suffix!='.pt'`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/detector.py#L60)
 
@@ -966,9 +904,7 @@ matplotlib
 
 **오류 메시지:** 구역은 0~1 좌표의 다각형이어야 합니다.
 
-
 #### LEVEL 3 · [3차/클린뷰/finalize_round3.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/finalize_round3.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -981,7 +917,6 @@ matplotlib
 
 #### LEVEL 3 · [3차/클린뷰/finish_on_exit.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/finish_on_exit.py)
 
-
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
 | [`SOURCE`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/finish_on_exit.py#L5) | `정의=Path(__file__).resolve().parent` |
@@ -991,7 +926,6 @@ matplotlib
 | [`FLAGS`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/finish_on_exit.py#L10) | `정의=subprocess.CREATE_NO_WINDOW` |
 
 #### LEVEL 3 · [3차/클린뷰/launcher.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/launcher.py)
-
 
 **설정·옵션:** [`--no-browser`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/launcher.py#L132)
 
@@ -1025,7 +959,6 @@ matplotlib
 
 **코드의 선언:** `정의=subprocess.CREATE_NO_WINDOW if os.name=='nt' else 0`
 
-
 **거부 조건:** [`'..' in p.parts or not p.is_relative_to(PurePosixPath(REMOTE+'/results'))`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/launcher.py#L58)
 
 **오류 메시지:** 잘못된 결과 경로
@@ -1046,9 +979,7 @@ matplotlib
 
 **오류 메시지:** 영상 업로드가 중단되었습니다.
 
-
 #### LEVEL 3 · [3차/클린뷰/make_report.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/make_report.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -1096,15 +1027,12 @@ matplotlib
 
 [자료 폴더](../../%EC%B5%9C%EC%A2%85) · [직전 비교·자료 범위](../comparisons/final-container.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 4 · Advanced — 구현·설계·실패 처리</strong></summary>
 
 <a id="reading-level-4"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 4 - Advanced
 
@@ -1161,7 +1089,6 @@ matplotlib
 
 **원문에 정의된 역할·구성:** 소스 본문과 설정을 함께 읽는 구성요소
 
-
 | 단계 | 내용 |
 | :---: | :--- |
 | **입력** | 하위 3차·4차·최종의 코드·기록·보고서 |
@@ -1209,9 +1136,7 @@ matplotlib
 
 **정의된 옵션 이름:** `--dataset_dir`, `--test_percentage`, `--val_percentage`, `--nr_trials`
 
-
 각 옵션의 기본 값·필수값·부작용은 해당 main과 인자 정의를 함께 확인합니다.
-
 
 <details>
 <summary><strong>함수 역할·기본값·입력 거부 조건의 세부 참조</strong></summary>
@@ -1219,7 +1144,6 @@ matplotlib
 다음 항목은 이 자료의 Python 소스에 명시된 선언입니다. 전체 분기와 호출 순서는 각 행의 코드 위치에서 이어서 읽을 수 있습니다.
 
 #### LEVEL 4 · [3차/데이터/taco/detector/detector.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EB%8D%B0%EC%9D%B4%ED%84%B0/taco/detector/detector.py)
-
 
 **설정·옵션:** [`command`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EB%8D%B0%EC%9D%B4%ED%84%B0/taco/detector/detector.py#L201)
 
@@ -1265,9 +1189,7 @@ matplotlib
 
 **코드의 선언:** `정의=os.path.join(ROOT_DIR, "logs")`
 
-
 #### LEVEL 4 · [3차/데이터/taco/detector/split_dataset.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EB%8D%B0%EC%9D%B4%ED%84%B0/taco/detector/split_dataset.py)
-
 
 **설정·옵션:** [`--dataset_dir`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EB%8D%B0%EC%9D%B4%ED%84%B0/taco/detector/split_dataset.py#L10)
 
@@ -1285,9 +1207,7 @@ matplotlib
 
 **코드의 선언:** `type=int; default=10; required=False; help='Number of splits'`
 
-
 #### LEVEL 4 · [3차/데이터/taco/detector/visualize.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EB%8D%B0%EC%9D%B4%ED%84%B0/taco/detector/visualize.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -1295,14 +1215,11 @@ matplotlib
 
 #### LEVEL 4 · [3차/데이터/taco/download.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EB%8D%B0%EC%9D%B4%ED%84%B0/taco/download.py)
 
-
 **설정·옵션:** [`--dataset_path`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EB%8D%B0%EC%9D%B4%ED%84%B0/taco/download.py#L15)
 
 **코드의 선언:** `required=False; default='./data/annotations.json'; help='Path to annotations'`
 
-
 #### LEVEL 4 · [3차/클린뷰/backend.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/backend.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -1348,9 +1265,7 @@ matplotlib
 
 **오류 메시지:** 잘못된 작업 ID
 
-
 #### LEVEL 4 · [3차/클린뷰/data_pipeline.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/data_pipeline.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -1359,7 +1274,6 @@ matplotlib
 | [`SEED`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/data_pipeline.py#L11) | `정의=20261013` |
 
 #### LEVEL 4 · [3차/클린뷰/detector.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/detector.py)
-
 
 **거부 조건:** [`not any(weights.is_relative_to(r.resolve()) for r in [ROOT/'runs']) or not weights.is_file() or weights.suffix!='.pt'`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/detector.py#L60)
 
@@ -1381,9 +1295,7 @@ matplotlib
 
 **오류 메시지:** 구역은 0~1 좌표의 다각형이어야 합니다.
 
-
 #### LEVEL 4 · [3차/클린뷰/finalize_round3.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/finalize_round3.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -1396,7 +1308,6 @@ matplotlib
 
 #### LEVEL 4 · [3차/클린뷰/finish_on_exit.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/finish_on_exit.py)
 
-
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
 | [`SOURCE`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/finish_on_exit.py#L5) | `정의=Path(__file__).resolve().parent` |
@@ -1406,7 +1317,6 @@ matplotlib
 | [`FLAGS`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/finish_on_exit.py#L10) | `정의=subprocess.CREATE_NO_WINDOW` |
 
 #### LEVEL 4 · [3차/클린뷰/launcher.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/launcher.py)
-
 
 **설정·옵션:** [`--no-browser`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/launcher.py#L132)
 
@@ -1440,7 +1350,6 @@ matplotlib
 
 **코드의 선언:** `정의=subprocess.CREATE_NO_WINDOW if os.name=='nt' else 0`
 
-
 **거부 조건:** [`'..' in p.parts or not p.is_relative_to(PurePosixPath(REMOTE+'/results'))`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/launcher.py#L58)
 
 **오류 메시지:** 잘못된 결과 경로
@@ -1461,9 +1370,7 @@ matplotlib
 
 **오류 메시지:** 영상 업로드가 중단되었습니다.
 
-
 #### LEVEL 4 · [3차/클린뷰/make_report.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/make_report.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -1498,19 +1405,14 @@ matplotlib
 
 <a id="reading-level-5"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## LEVEL 5 - Expert
 
 기존의 전체 설명·표·코드·함수 참조·파일별 비교는 아래에 그대로 이어집니다. [자료 폴더](../../%EC%B5%9C%EC%A2%85) · [직전 비교·자료 범위](../comparisons/final-container.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 <!-- reading-levels:end -->
 
-
 [프로젝트](../../README.md) · [전체 차수](../REVISION_INDEX.md) · [원본 자료](../../%EC%B5%9C%EC%A2%85)
 
 <a name="-목적과-이-차수의-역할"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 목적과 이 차수의 역할
 
@@ -1520,8 +1422,6 @@ matplotlib
 <a name="features"></a>
 
 <a name="-핵심-기능과-보존-범위"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 핵심 기능과 보존 범위
 
@@ -1541,10 +1441,7 @@ matplotlib
 
 **이 차수에서 확인할 내용:** 최종 폴더에는 학습·추론 코드, 설명 이미지와 성능보고서를 함께 정리했습니다.
 
-
 <a name="-입력처리출력"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 입력·처리·출력
 
@@ -1558,8 +1455,6 @@ matplotlib
 
 <a name="️-화면과-사용-흐름"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 화면과 사용 흐름
 
 1.
@@ -1572,8 +1467,6 @@ matplotlib
 
 <a name="-실제-자료-구성"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 실제 자료 구성
 
 | 경로 | 자료 종류 |
@@ -1584,8 +1477,6 @@ matplotlib
 | **[폴더안내.txt](../../%EC%B5%9C%EC%A2%85/%ED%8F%B4%EB%8D%94%EC%95%88%EB%82%B4.txt)** | TXT 파일 |
 
 <a name="-주요-모듈과-코드-읽기"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 주요 모듈과 코드 읽기
 
@@ -1625,12 +1516,9 @@ matplotlib
 
 **원문에 정의된 역할·구성:** 소스 본문과 설정을 함께 읽는 구성요소
 
-
 <a name="setup"></a>
 
 <a name="-설치-환경과-실행사용법"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 설치 환경과 실행·사용법
 
@@ -1677,9 +1565,7 @@ matplotlib
 
 **정의된 옵션 이름:** `--dataset_dir`, `--test_percentage`, `--val_percentage`, `--nr_trials`
 
-
 각 옵션의 기본 값·필수값·부작용은 해당 main과 인자 정의를 함께 확인합니다.
-
 
 <details>
 <summary><strong>함수 역할·기본값·입력 거부 조건의 세부 참조</strong></summary>
@@ -1687,7 +1573,6 @@ matplotlib
 다음 항목은 이 자료의 Python 소스에 명시된 선언입니다. 전체 분기와 호출 순서는 각 행의 코드 위치에서 이어서 읽을 수 있습니다.
 
 ### [3차/데이터/taco/detector/detector.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EB%8D%B0%EC%9D%B4%ED%84%B0/taco/detector/detector.py)
-
 
 **설정·옵션:** [`command`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EB%8D%B0%EC%9D%B4%ED%84%B0/taco/detector/detector.py#L201)
 
@@ -1733,9 +1618,7 @@ matplotlib
 
 **코드의 선언:** `정의=os.path.join(ROOT_DIR, "logs")`
 
-
 ### [3차/데이터/taco/detector/split_dataset.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EB%8D%B0%EC%9D%B4%ED%84%B0/taco/detector/split_dataset.py)
-
 
 **설정·옵션:** [`--dataset_dir`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EB%8D%B0%EC%9D%B4%ED%84%B0/taco/detector/split_dataset.py#L10)
 
@@ -1753,9 +1636,7 @@ matplotlib
 
 **코드의 선언:** `type=int; default=10; required=False; help='Number of splits'`
 
-
 ### [3차/데이터/taco/detector/visualize.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EB%8D%B0%EC%9D%B4%ED%84%B0/taco/detector/visualize.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -1763,14 +1644,11 @@ matplotlib
 
 ### [3차/데이터/taco/download.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EB%8D%B0%EC%9D%B4%ED%84%B0/taco/download.py)
 
-
 **설정·옵션:** [`--dataset_path`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%EB%8D%B0%EC%9D%B4%ED%84%B0/taco/download.py#L15)
 
 **코드의 선언:** `required=False; default='./data/annotations.json'; help='Path to annotations'`
 
-
 ### [3차/클린뷰/backend.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/backend.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -1816,9 +1694,7 @@ matplotlib
 
 **오류 메시지:** 잘못된 작업 ID
 
-
 ### [3차/클린뷰/data_pipeline.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/data_pipeline.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -1827,7 +1703,6 @@ matplotlib
 | [`SEED`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/data_pipeline.py#L11) | `정의=20261013` |
 
 ### [3차/클린뷰/detector.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/detector.py)
-
 
 **거부 조건:** [`not any(weights.is_relative_to(r.resolve()) for r in [ROOT/'runs']) or not weights.is_file() or weights.suffix!='.pt'`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/detector.py#L60)
 
@@ -1849,9 +1724,7 @@ matplotlib
 
 **오류 메시지:** 구역은 0~1 좌표의 다각형이어야 합니다.
 
-
 ### [3차/클린뷰/finalize_round3.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/finalize_round3.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -1864,7 +1737,6 @@ matplotlib
 
 ### [3차/클린뷰/finish_on_exit.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/finish_on_exit.py)
 
-
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
 | [`SOURCE`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/finish_on_exit.py#L5) | `정의=Path(__file__).resolve().parent` |
@@ -1874,7 +1746,6 @@ matplotlib
 | [`FLAGS`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/finish_on_exit.py#L10) | `정의=subprocess.CREATE_NO_WINDOW` |
 
 ### [3차/클린뷰/launcher.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/launcher.py)
-
 
 **설정·옵션:** [`--no-browser`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/launcher.py#L132)
 
@@ -1908,7 +1779,6 @@ matplotlib
 
 **코드의 선언:** `정의=subprocess.CREATE_NO_WINDOW if os.name=='nt' else 0`
 
-
 **거부 조건:** [`'..' in p.parts or not p.is_relative_to(PurePosixPath(REMOTE+'/results'))`](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/launcher.py#L58)
 
 **오류 메시지:** 잘못된 결과 경로
@@ -1929,9 +1799,7 @@ matplotlib
 
 **오류 메시지:** 영상 업로드가 중단되었습니다.
 
-
 ### [3차/클린뷰/make_report.py](../../%EC%B5%9C%EC%A2%85/3%EC%B0%A8/%ED%81%B4%EB%A6%B0%EB%B7%B0/make_report.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -1944,8 +1812,6 @@ matplotlib
 
 <a name="-처리-결과와-출력-읽기"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 처리 결과와 출력 읽기
 
 **최종 보고서의 성능은 3차 고정 평가 조건에 속합니다.**
@@ -1953,8 +1819,6 @@ matplotlib
 상위 폴더 이름 최종 이 모든 후속 차수의 최신 모델을 의미하지 않습니다.
 
 <a name="️-제약과-문제-해결"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 제약과 문제 해결
 
@@ -1967,8 +1831,6 @@ matplotlib
 
 <a name="-직전-자료와-전체-비교"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 직전 자료와 전체 비교
 
 이 자료의 보존 범위와 기준 파일을 연결합니다.
@@ -1978,4 +1840,3 @@ matplotlib
 추가·수정·삭제, 주석·공백·개행과 바이너리 크기·해시는 연결된 원래 비교 자료에서 확인합니다.
 
 </details>
-

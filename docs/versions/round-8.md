@@ -1,7 +1,6 @@
 <!-- ky-reader:start -->
-<p align="center"><a href="../../README.md"><img src="../../assets/ky/mark.svg" alt="Home" width="24"/></a> &nbsp; <a href="round-8.md">한국어</a> &nbsp; · &nbsp; <a href="../../en/README.md">English overview</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Illegal-Dumping-Detection-Project&amp;view=doc&amp;file=docs%2Fversions%2Fround-8.md"><strong>웹에서 보기 ↗</strong></a></p>
-<p align="center"><a href="#reading-level-1"><img src="../../assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="#reading-level-2"><img src="../../assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="#reading-level-3"><img src="../../assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="#reading-level-4"><img src="../../assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="#reading-level-5"><img src="../../assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="../../assets/ky/rule.svg" alt="" width="560"/></p>
+<p><a href="../../README.md">프로젝트</a> &nbsp;·&nbsp; <a href="round-8.md">한국어</a> &nbsp;·&nbsp; <a href="../../en/README.md">English overview</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Illegal-Dumping-Detection-Project&amp;view=doc&amp;file=docs%2Fversions%2Fround-8.md">웹에서 보기 ↗</a></p>
+<p><a href="#reading-level-1">LEVEL 1</a> &nbsp;·&nbsp; <a href="#reading-level-2">LEVEL 2</a> &nbsp;·&nbsp; <a href="#reading-level-3">LEVEL 3</a> &nbsp;·&nbsp; <a href="#reading-level-4">LEVEL 4</a> &nbsp;·&nbsp; <a href="#reading-level-5">LEVEL 5</a></p>
 <!-- ky-reader:end -->
 
 <div align="center">
@@ -29,8 +28,6 @@
 
 <a id="reading-level-1"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## LEVEL 1 - Beginner
 
 ### LEVEL 1 · 이 자료가 하는 일과 달라진 점
@@ -55,7 +52,7 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 ### LEVEL 1 · 준비하고 확인할 것
 
-**선택한 차수의 노트북·requirements·Docker 및 설정을 확인합니다.**
+선택한 차수의 노트북·requirements·Docker 및 설정을 확인합니다.
 
 데이터셋·학습 가중치·실행 환경은 공개 코드와 별도일 수 있습니다. 이전 차수의 모델을 요구하는 경로는 해당 모델과 계약이 함께 필요합니다.
 
@@ -71,14 +68,12 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 각 옵션의 기본 값·필수값·부작용은 해당 main과 인자 정의를 함께 확인합니다.
 
-
 <details>
 <summary><strong>함수 역할·기본값·입력 거부 조건의 세부 참조</strong></summary>
 
 다음 항목은 이 자료의 Python 소스에 명시된 선언입니다. 전체 분기와 호출 순서는 각 행의 코드 위치에서 이어서 읽을 수 있습니다.
 
 #### LEVEL 1 · [dashboard.py](../../8%EC%B0%A8/dashboard.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -96,9 +91,7 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 **오류 메시지:** 허용되지 않은 작업 로그입니다.
 
-
 #### LEVEL 1 · [launcher.py](../../8%EC%B0%A8/launcher.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -112,7 +105,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 | [`response.status != 200`](../../8%EC%B0%A8/launcher.py#L20) | 루프백 상태 검사에 실패했습니다. |
 
 #### LEVEL 1 · [pipeline.py](../../8%EC%B0%A8/pipeline.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -146,9 +138,7 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 **오류 메시지:** 학습 곡선에 유효하지 않은 값이 있습니다.
 
-
 #### LEVEL 1 · [verify_sources.py](../../8%EC%B0%A8/verify_sources.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -173,15 +163,12 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 [자료 폴더](../../8%EC%B0%A8) · [직전 비교·자료 범위](../comparisons/7-to-8.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 2 · Explorer — 구성과 연결 원리</strong></summary>
 
 <a id="reading-level-2"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 2 - Explorer
 
@@ -228,14 +215,12 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 각 옵션의 기본 값·필수값·부작용은 해당 main과 인자 정의를 함께 확인합니다.
 
-
 <details>
 <summary><strong>함수 역할·기본값·입력 거부 조건의 세부 참조</strong></summary>
 
 다음 항목은 이 자료의 Python 소스에 명시된 선언입니다. 전체 분기와 호출 순서는 각 행의 코드 위치에서 이어서 읽을 수 있습니다.
 
 #### LEVEL 2 · [dashboard.py](../../8%EC%B0%A8/dashboard.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -253,9 +238,7 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 **오류 메시지:** 허용되지 않은 작업 로그입니다.
 
-
 #### LEVEL 2 · [launcher.py](../../8%EC%B0%A8/launcher.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -269,7 +252,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 | [`response.status != 200`](../../8%EC%B0%A8/launcher.py#L20) | 루프백 상태 검사에 실패했습니다. |
 
 #### LEVEL 2 · [pipeline.py](../../8%EC%B0%A8/pipeline.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -303,9 +285,7 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 **오류 메시지:** 학습 곡선에 유효하지 않은 값이 있습니다.
 
-
 #### LEVEL 2 · [verify_sources.py](../../8%EC%B0%A8/verify_sources.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -325,15 +305,12 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 [자료 폴더](../../8%EC%B0%A8) · [직전 비교·자료 범위](../comparisons/7-to-8.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 3 · Practitioner — 준비·실행·결과 확인</strong></summary>
 
 <a id="reading-level-3"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 3 - Practitioner
 
@@ -357,14 +334,12 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 각 옵션의 기본 값·필수값·부작용은 해당 main과 인자 정의를 함께 확인합니다.
 
-
 <details>
 <summary><strong>함수 역할·기본값·입력 거부 조건의 세부 참조</strong></summary>
 
 다음 항목은 이 자료의 Python 소스에 명시된 선언입니다. 전체 분기와 호출 순서는 각 행의 코드 위치에서 이어서 읽을 수 있습니다.
 
 #### LEVEL 3 · [dashboard.py](../../8%EC%B0%A8/dashboard.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -382,9 +357,7 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 **오류 메시지:** 허용되지 않은 작업 로그입니다.
 
-
 #### LEVEL 3 · [launcher.py](../../8%EC%B0%A8/launcher.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -398,7 +371,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 | [`response.status != 200`](../../8%EC%B0%A8/launcher.py#L20) | 루프백 상태 검사에 실패했습니다. |
 
 #### LEVEL 3 · [pipeline.py](../../8%EC%B0%A8/pipeline.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -432,9 +404,7 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 **오류 메시지:** 학습 곡선에 유효하지 않은 값이 있습니다.
 
-
 #### LEVEL 3 · [verify_sources.py](../../8%EC%B0%A8/verify_sources.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -475,15 +445,12 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 [자료 폴더](../../8%EC%B0%A8) · [직전 비교·자료 범위](../comparisons/7-to-8.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 4 · Advanced — 구현·설계·실패 처리</strong></summary>
 
 <a id="reading-level-4"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 4 - Advanced
 
@@ -515,7 +482,7 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 ### LEVEL 4 · 조건·변경·결과를 함께 검토하기
 
-**선택한 차수의 노트북·requirements·Docker 및 설정을 확인합니다.**
+선택한 차수의 노트북·requirements·Docker 및 설정을 확인합니다.
 
 데이터셋·학습 가중치·실행 환경은 공개 코드와 별도일 수 있습니다. 이전 차수의 모델을 요구하는 경로는 해당 모델과 계약이 함께 필요합니다.
 
@@ -531,14 +498,12 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 각 옵션의 기본 값·필수값·부작용은 해당 main과 인자 정의를 함께 확인합니다.
 
-
 <details>
 <summary><strong>함수 역할·기본값·입력 거부 조건의 세부 참조</strong></summary>
 
 다음 항목은 이 자료의 Python 소스에 명시된 선언입니다. 전체 분기와 호출 순서는 각 행의 코드 위치에서 이어서 읽을 수 있습니다.
 
 #### LEVEL 4 · [dashboard.py](../../8%EC%B0%A8/dashboard.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -556,9 +521,7 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 **오류 메시지:** 허용되지 않은 작업 로그입니다.
 
-
 #### LEVEL 4 · [launcher.py](../../8%EC%B0%A8/launcher.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -572,7 +535,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 | [`response.status != 200`](../../8%EC%B0%A8/launcher.py#L20) | 루프백 상태 검사에 실패했습니다. |
 
 #### LEVEL 4 · [pipeline.py](../../8%EC%B0%A8/pipeline.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -606,9 +568,7 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 **오류 메시지:** 학습 곡선에 유효하지 않은 값이 있습니다.
 
-
 #### LEVEL 4 · [verify_sources.py](../../8%EC%B0%A8/verify_sources.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -644,19 +604,14 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 <a id="reading-level-5"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## LEVEL 5 - Expert
 
 기존의 전체 설명·표·코드·함수 참조·파일별 비교는 아래에 그대로 이어집니다. [자료 폴더](../../8%EC%B0%A8) · [직전 비교·자료 범위](../comparisons/7-to-8.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 <!-- reading-levels:end -->
 
-
 [프로젝트](../../README.md) · [전체 차수](../REVISION_INDEX.md) · [원본 자료](../../8%EC%B0%A8) · [← 이전: 7차](round-7.md) · [다음: 9차 →](round-9.md)
 
 <a name="-목적과-이-차수의-역할"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 목적과 이 차수의 역할
 
@@ -668,18 +623,13 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 <a name="-핵심-기능과-보존-범위"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 핵심 기능과 보존 범위
 
 **항목:** 1
 
 **이 차수에서 확인할 내용:** 원래 5차 화면 복원과 7차 현재 상태 연결을 수행합니다. 한국 시각·마지막 관측·지연을 구분합니다. 기존 학습을 재시작하거나 학습 성능을 높였다는 차수가 아닙니다. 실제 변경 목록·미세 텍스트 차이·검증·공개 제외는 연결 문서에서 확인합니다.
 
-
 <a name="-입력처리출력"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 입력·처리·출력
 
@@ -693,8 +643,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 <a name="️-화면과-사용-흐름"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 화면과 사용 흐름
 
 1.
@@ -707,8 +655,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 <a name="structure"></a>
 
 <a name="-실제-자료-구성"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 실제 자료 구성
 
@@ -727,8 +673,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 <a name="-주요-모듈과-코드-읽기"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 주요 모듈과 코드 읽기
 
 | 파일 | 원문에 정의된 역할·구성 |
@@ -743,11 +687,9 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 <a name="-설치-환경과-실행사용법"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 설치 환경과 실행·사용법
 
-**선택한 차수의 노트북·requirements·Docker 및 설정을 확인합니다.**
+선택한 차수의 노트북·requirements·Docker 및 설정을 확인합니다.
 
 데이터셋·학습 가중치·실행 환경은 공개 코드와 별도일 수 있습니다. 이전 차수의 모델을 요구하는 경로는 해당 모델과 계약이 함께 필요합니다.
 
@@ -765,14 +707,12 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 각 옵션의 기본 값·필수값·부작용은 해당 main과 인자 정의를 함께 확인합니다.
 
-
 <details>
 <summary><strong>함수 역할·기본값·입력 거부 조건의 세부 참조</strong></summary>
 
 다음 항목은 이 자료의 Python 소스에 명시된 선언입니다. 전체 분기와 호출 순서는 각 행의 코드 위치에서 이어서 읽을 수 있습니다.
 
 ### [dashboard.py](../../8%EC%B0%A8/dashboard.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -790,9 +730,7 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 **오류 메시지:** 허용되지 않은 작업 로그입니다.
 
-
 ### [launcher.py](../../8%EC%B0%A8/launcher.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -806,7 +744,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 | [`response.status != 200`](../../8%EC%B0%A8/launcher.py#L20) | 루프백 상태 검사에 실패했습니다. |
 
 ### [pipeline.py](../../8%EC%B0%A8/pipeline.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -840,9 +777,7 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 **오류 메시지:** 학습 곡선에 유효하지 않은 값이 있습니다.
 
-
 ### [verify_sources.py](../../8%EC%B0%A8/verify_sources.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -854,15 +789,11 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 <a name="-처리-결과와-출력-읽기"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 처리 결과와 출력 읽기
 
 화면에서 읽은 상태와 실제 학습 성능을 구분합니다. 3D 단계나 진행률은 작업 상태의 표현이며 90% 정확도 달성값이 아닙니다.
 
 <a name="️-제약과-문제-해결"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 제약과 문제 해결
 
@@ -875,8 +806,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 <a name="changes"></a>
 
 <a name="-직전-자료와-전체-비교"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 직전 자료와 전체 비교
 
@@ -896,4 +825,3 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 [프로젝트](../../README.md) · [전체 차수](../REVISION_INDEX.md) · [원본 자료](../../8%EC%B0%A8) · [← 이전: 7차](round-7.md) · [다음: 9차 →](round-9.md)
 
 </details>
-

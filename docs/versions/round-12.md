@@ -1,7 +1,6 @@
 <!-- ky-reader:start -->
-<p align="center"><a href="../../README.md"><img src="../../assets/ky/mark.svg" alt="Home" width="24"/></a> &nbsp; <a href="round-12.md">한국어</a> &nbsp; · &nbsp; <a href="../../en/README.md">English overview</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Illegal-Dumping-Detection-Project&amp;view=doc&amp;file=docs%2Fversions%2Fround-12.md"><strong>웹에서 보기 ↗</strong></a></p>
-<p align="center"><a href="#reading-level-1"><img src="../../assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="#reading-level-2"><img src="../../assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="#reading-level-3"><img src="../../assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="#reading-level-4"><img src="../../assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="#reading-level-5"><img src="../../assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="../../assets/ky/rule.svg" alt="" width="560"/></p>
+<p><a href="../../README.md">프로젝트</a> &nbsp;·&nbsp; <a href="round-12.md">한국어</a> &nbsp;·&nbsp; <a href="../../en/README.md">English overview</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Illegal-Dumping-Detection-Project&amp;view=doc&amp;file=docs%2Fversions%2Fround-12.md">웹에서 보기 ↗</a></p>
+<p><a href="#reading-level-1">LEVEL 1</a> &nbsp;·&nbsp; <a href="#reading-level-2">LEVEL 2</a> &nbsp;·&nbsp; <a href="#reading-level-3">LEVEL 3</a> &nbsp;·&nbsp; <a href="#reading-level-4">LEVEL 4</a> &nbsp;·&nbsp; <a href="#reading-level-5">LEVEL 5</a></p>
 <!-- ky-reader:end -->
 
 <div align="center">
@@ -10,7 +9,7 @@
 
 # 12차·실험 종료 후 보고서 생성 도구
 
-**이미 지정된 실험이 끝나고 결과·테스트·가중치 해시가 일치할 때 작성자 관점의 Word와 같은 원고 PDF를 만드는 후처리 소프트웨어입니다.**
+이미 지정된 실험이 끝나고 결과·테스트·가중치 해시가 일치할 때 작성자 관점의 Word와 같은 원고 PDF를 만드는 후처리 소프트웨어입니다.
 
 이 도구는 자료 다운로드나 학습을 시작하지 않습니다. 실패·중단을 성공으로 바꾸지 않으며 실 측 전 성능을 만들지 않습니다.
 
@@ -29,8 +28,6 @@
 
 <a id="reading-level-1"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## LEVEL 1 - Beginner
 
 ### LEVEL 1 · 이 자료가 하는 일과 달라진 점
@@ -41,7 +38,7 @@
 
 ### LEVEL 1 · 실제 동작을 따라 읽기
 
-**이미 지정된 실험이 끝나고 결과·테스트·가중치 해시가 일치할 때 작성자 관점의 Word와 같은 원고 PDF를 만드는 후처리 소프트웨어입니다.**
+이미 지정된 실험이 끝나고 결과·테스트·가중치 해시가 일치할 때 작성자 관점의 Word와 같은 원고 PDF를 만드는 후처리 소프트웨어입니다.
 
 이 도구는 자료 다운로드나 학습을 시작하지 않습니다. 실패·중단을 성공으로 바꾸지 않으며 실 측 전 성능을 만들지 않습니다.
 
@@ -61,7 +58,7 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 ### LEVEL 1 · 준비하고 확인할 것
 
-**report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 해시·계획/렌더 서식을 확인합니다.**
+report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 해시·계획/렌더 서식을 확인합니다.
 
 기존 완료 실험과 해당 문서 렌더 환경이 필요합니다.
 
@@ -75,7 +72,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 | **[make_fixture.py](../../12%EC%B0%A8/tests/make_fixture.py)** | `--output`, `--font`, `--author` |
 
 각 옵션의 기본 값·필수값·부작용은 해당 main과 인자 정의를 함께 확인합니다.
-
 
 <details>
 <summary><strong>함수 역할·기본값·입력 거부 조건의 세부 참조</strong></summary>
@@ -106,7 +102,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 **설정·옵션:** [`SECTIONS`](../../12%EC%B0%A8/report_core.py#L14)
 
 **코드의 선언:** `정의=('overview', 'problem', 'development', 'architecture', 'dataset', 'preprocess',             'training', 'selection', 'results', 'analysis', 'application', 'limits', 'conclusion')`
-
 
 **거부 조건:** [`not path.is_relative_to(project)`](../../12%EC%B0%A8/report_core.py#L38)
 
@@ -200,7 +195,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 **오류 메시지:** 고정 정답 라벨 형식이 잘못됐습니다.
 
-
 #### LEVEL 1 · [report_outputs.py](../../12%EC%B0%A8/report_outputs.py)
 
 | 정의 | 소스에 적힌 역할 |
@@ -212,7 +206,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 **설정·옵션:** [`LABELS`](../../12%EC%B0%A8/report_outputs.py#L17)
 
 **코드의 선언:** `정의={'historical_taco': '과거 TACO 고정 테스트', 'new_plastopol': 'PlastOPol 고정 테스트',           'source_heldout_uav': 'UAVVaste 외부 출처 테스트'}`
-
 
 **거부 조건:** [`not config or config.get('approved') is not True`](../../12%EC%B0%A8/report_outputs.py#L253)
 
@@ -234,9 +227,7 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 **오류 메시지:** PDF 또는 전체 페이지 렌더 결과가 없습니다.
 
-
 #### LEVEL 1 · [verify_sources.py](../../12%EC%B0%A8/verify_sources.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -245,7 +236,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 **거부 조건:** [`sha(ROOT/'report_sections.json')!=contract['narrative_sha256']`](../../12%EC%B0%A8/verify_sources.py#L55)
 
 **오류 메시지:** 별도 담당자가 동결한 본문이 변경됐습니다.
-
 
 #### LEVEL 1 · [watcher.py](../../12%EC%B0%A8/watcher.py)
 
@@ -314,7 +304,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 **오류 메시지:** 미완료 보고서와 현재 지정 작업의 상태가 다릅니다.
 
-
 </details>
 
 1. 기존 7차 동결 환경과 10·11차 고정 의존성을 확인합니다.
@@ -324,7 +313,7 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 ### LEVEL 1 · 결과와 주의할 범위
 
-**결과 해시·테스트·가중치 결합을 확인한 뒤 만든 Word·PDF의 표·그림·수치를 대조합니다.**
+결과 해시·테스트·가중치 결합을 확인한 뒤 만든 Word·PDF의 표·그림·수치를 대조합니다.
 
 공개 템플릿 자체가 작성 완료 보고서는 아닙니다.
 
@@ -335,15 +324,12 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 [자료 폴더](../../12%EC%B0%A8) · [직전 비교·자료 범위](../comparisons/11-to-12.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 2 · Explorer — 구성과 연결 원리</strong></summary>
 
 <a id="reading-level-2"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 2 - Explorer
 
@@ -395,7 +381,6 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 
 각 옵션의 기본 값·필수값·부작용은 해당 main과 인자 정의를 함께 확인합니다.
 
-
 <details>
 <summary><strong>함수 역할·기본값·입력 거부 조건의 세부 참조</strong></summary>
 
@@ -425,7 +410,6 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 **설정·옵션:** [`SECTIONS`](../../12%EC%B0%A8/report_core.py#L14)
 
 **코드의 선언:** `정의=('overview', 'problem', 'development', 'architecture', 'dataset', 'preprocess',             'training', 'selection', 'results', 'analysis', 'application', 'limits', 'conclusion')`
-
 
 **거부 조건:** [`not path.is_relative_to(project)`](../../12%EC%B0%A8/report_core.py#L38)
 
@@ -519,7 +503,6 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 
 **오류 메시지:** 고정 정답 라벨 형식이 잘못됐습니다.
 
-
 #### LEVEL 2 · [report_outputs.py](../../12%EC%B0%A8/report_outputs.py)
 
 | 정의 | 소스에 적힌 역할 |
@@ -531,7 +514,6 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 **설정·옵션:** [`LABELS`](../../12%EC%B0%A8/report_outputs.py#L17)
 
 **코드의 선언:** `정의={'historical_taco': '과거 TACO 고정 테스트', 'new_plastopol': 'PlastOPol 고정 테스트',           'source_heldout_uav': 'UAVVaste 외부 출처 테스트'}`
-
 
 **거부 조건:** [`not config or config.get('approved') is not True`](../../12%EC%B0%A8/report_outputs.py#L253)
 
@@ -553,9 +535,7 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 
 **오류 메시지:** PDF 또는 전체 페이지 렌더 결과가 없습니다.
 
-
 #### LEVEL 2 · [verify_sources.py](../../12%EC%B0%A8/verify_sources.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -564,7 +544,6 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 **거부 조건:** [`sha(ROOT/'report_sections.json')!=contract['narrative_sha256']`](../../12%EC%B0%A8/verify_sources.py#L55)
 
 **오류 메시지:** 별도 담당자가 동결한 본문이 변경됐습니다.
-
 
 #### LEVEL 2 · [watcher.py](../../12%EC%B0%A8/watcher.py)
 
@@ -633,12 +612,11 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 
 **오류 메시지:** 미완료 보고서와 현재 지정 작업의 상태가 다릅니다.
 
-
 </details>
 
 ### LEVEL 2 · 관측과 해석을 구분하기
 
-**결과 해시·테스트·가중치 결합을 확인한 뒤 만든 Word·PDF의 표·그림·수치를 대조합니다.**
+결과 해시·테스트·가중치 결합을 확인한 뒤 만든 Word·PDF의 표·그림·수치를 대조합니다.
 
 공개 템플릿 자체가 작성 완료 보고서는 아닙니다.
 
@@ -649,15 +627,12 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 
 [자료 폴더](../../12%EC%B0%A8) · [직전 비교·자료 범위](../comparisons/11-to-12.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 3 · Practitioner — 준비·실행·결과 확인</strong></summary>
 
 <a id="reading-level-3"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 3 - Practitioner
 
@@ -679,7 +654,6 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 | **[make_fixture.py](../../12%EC%B0%A8/tests/make_fixture.py)** | `--output`, `--font`, `--author` |
 
 각 옵션의 기본 값·필수값·부작용은 해당 main과 인자 정의를 함께 확인합니다.
-
 
 <details>
 <summary><strong>함수 역할·기본값·입력 거부 조건의 세부 참조</strong></summary>
@@ -710,7 +684,6 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 **설정·옵션:** [`SECTIONS`](../../12%EC%B0%A8/report_core.py#L14)
 
 **코드의 선언:** `정의=('overview', 'problem', 'development', 'architecture', 'dataset', 'preprocess',             'training', 'selection', 'results', 'analysis', 'application', 'limits', 'conclusion')`
-
 
 **거부 조건:** [`not path.is_relative_to(project)`](../../12%EC%B0%A8/report_core.py#L38)
 
@@ -804,7 +777,6 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 
 **오류 메시지:** 고정 정답 라벨 형식이 잘못됐습니다.
 
-
 #### LEVEL 3 · [report_outputs.py](../../12%EC%B0%A8/report_outputs.py)
 
 | 정의 | 소스에 적힌 역할 |
@@ -816,7 +788,6 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 **설정·옵션:** [`LABELS`](../../12%EC%B0%A8/report_outputs.py#L17)
 
 **코드의 선언:** `정의={'historical_taco': '과거 TACO 고정 테스트', 'new_plastopol': 'PlastOPol 고정 테스트',           'source_heldout_uav': 'UAVVaste 외부 출처 테스트'}`
-
 
 **거부 조건:** [`not config or config.get('approved') is not True`](../../12%EC%B0%A8/report_outputs.py#L253)
 
@@ -838,9 +809,7 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 
 **오류 메시지:** PDF 또는 전체 페이지 렌더 결과가 없습니다.
 
-
 #### LEVEL 3 · [verify_sources.py](../../12%EC%B0%A8/verify_sources.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -849,7 +818,6 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 **거부 조건:** [`sha(ROOT/'report_sections.json')!=contract['narrative_sha256']`](../../12%EC%B0%A8/verify_sources.py#L55)
 
 **오류 메시지:** 별도 담당자가 동결한 본문이 변경됐습니다.
-
 
 #### LEVEL 3 · [watcher.py](../../12%EC%B0%A8/watcher.py)
 
@@ -918,7 +886,6 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 
 **오류 메시지:** 미완료 보고서와 현재 지정 작업의 상태가 다릅니다.
 
-
 </details>
 
 ### LEVEL 3 · 실제 사용·실험 순서
@@ -938,7 +905,7 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 
 ### LEVEL 3 · 결과와 실패를 확인하기
 
-**결과 해시·테스트·가중치 결합을 확인한 뒤 만든 Word·PDF의 표·그림·수치를 대조합니다.**
+결과 해시·테스트·가중치 결합을 확인한 뒤 만든 Word·PDF의 표·그림·수치를 대조합니다.
 
 공개 템플릿 자체가 작성 완료 보고서는 아닙니다.
 
@@ -949,7 +916,7 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 
 ### LEVEL 3 · 실행 전 대조할 차수 조건
 
-**이미 지정된 실험이 끝나고 결과·테스트·가중치 해시가 일치할 때 작성자 관점의 Word와 같은 원고 PDF를 만드는 후처리 소프트웨어입니다.**
+이미 지정된 실험이 끝나고 결과·테스트·가중치 해시가 일치할 때 작성자 관점의 Word와 같은 원고 PDF를 만드는 후처리 소프트웨어입니다.
 
 이 도구는 자료 다운로드나 학습을 시작하지 않습니다. 실패·중단을 성공으로 바꾸지 않으며 실 측 전 성능을 만들지 않습니다.
 
@@ -961,15 +928,12 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 
 [자료 폴더](../../12%EC%B0%A8) · [직전 비교·자료 범위](../comparisons/11-to-12.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 4 · Advanced — 구현·설계·실패 처리</strong></summary>
 
 <a id="reading-level-4"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 4 - Advanced
 
@@ -1011,7 +975,7 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 
 ### LEVEL 4 · 조건·변경·결과를 함께 검토하기
 
-**report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 해시·계획/렌더 서식을 확인합니다.**
+report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 해시·계획/렌더 서식을 확인합니다.
 
 기존 완료 실험과 해당 문서 렌더 환경이 필요합니다.
 
@@ -1025,7 +989,6 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 | **[make_fixture.py](../../12%EC%B0%A8/tests/make_fixture.py)** | `--output`, `--font`, `--author` |
 
 각 옵션의 기본 값·필수값·부작용은 해당 main과 인자 정의를 함께 확인합니다.
-
 
 <details>
 <summary><strong>함수 역할·기본값·입력 거부 조건의 세부 참조</strong></summary>
@@ -1056,7 +1019,6 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 **설정·옵션:** [`SECTIONS`](../../12%EC%B0%A8/report_core.py#L14)
 
 **코드의 선언:** `정의=('overview', 'problem', 'development', 'architecture', 'dataset', 'preprocess',             'training', 'selection', 'results', 'analysis', 'application', 'limits', 'conclusion')`
-
 
 **거부 조건:** [`not path.is_relative_to(project)`](../../12%EC%B0%A8/report_core.py#L38)
 
@@ -1150,7 +1112,6 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 
 **오류 메시지:** 고정 정답 라벨 형식이 잘못됐습니다.
 
-
 #### LEVEL 4 · [report_outputs.py](../../12%EC%B0%A8/report_outputs.py)
 
 | 정의 | 소스에 적힌 역할 |
@@ -1162,7 +1123,6 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 **설정·옵션:** [`LABELS`](../../12%EC%B0%A8/report_outputs.py#L17)
 
 **코드의 선언:** `정의={'historical_taco': '과거 TACO 고정 테스트', 'new_plastopol': 'PlastOPol 고정 테스트',           'source_heldout_uav': 'UAVVaste 외부 출처 테스트'}`
-
 
 **거부 조건:** [`not config or config.get('approved') is not True`](../../12%EC%B0%A8/report_outputs.py#L253)
 
@@ -1184,9 +1144,7 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 
 **오류 메시지:** PDF 또는 전체 페이지 렌더 결과가 없습니다.
 
-
 #### LEVEL 4 · [verify_sources.py](../../12%EC%B0%A8/verify_sources.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -1195,7 +1153,6 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 **거부 조건:** [`sha(ROOT/'report_sections.json')!=contract['narrative_sha256']`](../../12%EC%B0%A8/verify_sources.py#L55)
 
 **오류 메시지:** 별도 담당자가 동결한 본문이 변경됐습니다.
-
 
 #### LEVEL 4 · [watcher.py](../../12%EC%B0%A8/watcher.py)
 
@@ -1264,7 +1221,6 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 
 **오류 메시지:** 미완료 보고서와 현재 지정 작업의 상태가 다릅니다.
 
-
 </details>
 
 결과 해시·테스트·가중치 결합을 확인한 뒤 만든 Word·PDF의 표·그림·수치를 대조합니다. 공개 템플릿 자체가 작성 완료 보고서는 아닙니다.
@@ -1294,19 +1250,14 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 
 <a id="reading-level-5"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## LEVEL 5 - Expert
 
 기존의 전체 설명·표·코드·함수 참조·파일별 비교는 아래에 그대로 이어집니다. [자료 폴더](../../12%EC%B0%A8) · [직전 비교·자료 범위](../comparisons/11-to-12.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 <!-- reading-levels:end -->
 
-
 [프로젝트](../../README.md) · [전체 차수](../REVISION_INDEX.md) · [원본 자료](../../12%EC%B0%A8) · [← 이전: 11차](round-11.md)
 
 <a name="-목적과-이-차수의-역할"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 목적과 이 차수의 역할
 
@@ -1317,8 +1268,6 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 <a name="features"></a>
 
 <a name="-핵심-기능과-보존-범위"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 핵심 기능과 보존 범위
 
@@ -1338,10 +1287,7 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 
 기준 해시를 현재 값으로 바꾸어 우회하지 않으며, 10차 안전 읽기와 글꼴 및 11차 복구 코드의 고정 의존성도 확인합니다.
 
-
 <a name="-입력처리출력"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 입력·처리·출력
 
@@ -1355,8 +1301,6 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 
 <a name="️-화면과-사용-흐름"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 화면과 사용 흐름
 
 1.
@@ -1369,8 +1313,6 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 <a name="structure"></a>
 
 <a name="-실제-자료-구성"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 실제 자료 구성
 
@@ -1388,8 +1330,6 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 | **[변경기록.md](../../12%EC%B0%A8/%EB%B3%80%EA%B2%BD%EA%B8%B0%EB%A1%9D.md)** | MD 파일 |
 
 <a name="-주요-모듈과-코드-읽기"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 주요 모듈과 코드 읽기
 
@@ -1409,11 +1349,9 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 
 <a name="-설치-환경과-실행사용법"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 설치 환경과 실행·사용법
 
-**report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 해시·계획/렌더 서식을 확인합니다.**
+report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 해시·계획/렌더 서식을 확인합니다.
 
 기존 완료 실험과 해당 문서 렌더 환경이 필요합니다.
 
@@ -1429,7 +1367,6 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 | **[make_fixture.py](../../12%EC%B0%A8/tests/make_fixture.py)** | `--output`, `--font`, `--author` |
 
 각 옵션의 기본 값·필수값·부작용은 해당 main과 인자 정의를 함께 확인합니다.
-
 
 <details>
 <summary><strong>함수 역할·기본값·입력 거부 조건의 세부 참조</strong></summary>
@@ -1460,7 +1397,6 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 **설정·옵션:** [`SECTIONS`](../../12%EC%B0%A8/report_core.py#L14)
 
 **코드의 선언:** `정의=('overview', 'problem', 'development', 'architecture', 'dataset', 'preprocess',             'training', 'selection', 'results', 'analysis', 'application', 'limits', 'conclusion')`
-
 
 **거부 조건:** [`not path.is_relative_to(project)`](../../12%EC%B0%A8/report_core.py#L38)
 
@@ -1554,7 +1490,6 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 
 **오류 메시지:** 고정 정답 라벨 형식이 잘못됐습니다.
 
-
 ### [report_outputs.py](../../12%EC%B0%A8/report_outputs.py)
 
 | 정의 | 소스에 적힌 역할 |
@@ -1566,7 +1501,6 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 **설정·옵션:** [`LABELS`](../../12%EC%B0%A8/report_outputs.py#L17)
 
 **코드의 선언:** `정의={'historical_taco': '과거 TACO 고정 테스트', 'new_plastopol': 'PlastOPol 고정 테스트',           'source_heldout_uav': 'UAVVaste 외부 출처 테스트'}`
-
 
 **거부 조건:** [`not config or config.get('approved') is not True`](../../12%EC%B0%A8/report_outputs.py#L253)
 
@@ -1588,9 +1522,7 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 
 **오류 메시지:** PDF 또는 전체 페이지 렌더 결과가 없습니다.
 
-
 ### [verify_sources.py](../../12%EC%B0%A8/verify_sources.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -1599,7 +1531,6 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 **거부 조건:** [`sha(ROOT/'report_sections.json')!=contract['narrative_sha256']`](../../12%EC%B0%A8/verify_sources.py#L55)
 
 **오류 메시지:** 별도 담당자가 동결한 본문이 변경됐습니다.
-
 
 ### [watcher.py](../../12%EC%B0%A8/watcher.py)
 
@@ -1668,24 +1599,19 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 
 **오류 메시지:** 미완료 보고서와 현재 지정 작업의 상태가 다릅니다.
 
-
 </details>
 
 <a name="results"></a>
 
 <a name="-처리-결과와-출력-읽기"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 처리 결과와 출력 읽기
 
-**결과 해시·테스트·가중치 결합을 확인한 뒤 만든 Word·PDF의 표·그림·수치를 대조합니다.**
+결과 해시·테스트·가중치 결합을 확인한 뒤 만든 Word·PDF의 표·그림·수치를 대조합니다.
 
 공개 템플릿 자체가 작성 완료 보고서는 아닙니다.
 
 <a name="️-제약과-문제-해결"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 제약과 문제 해결
 
@@ -1697,8 +1623,6 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 <a name="changes"></a>
 
 <a name="-직전-자료와-전체-비교"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 직전 자료와 전체 비교
 
@@ -1718,4 +1642,3 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 [프로젝트](../../README.md) · [전체 차수](../REVISION_INDEX.md) · [원본 자료](../../12%EC%B0%A8) · [← 이전: 11차](round-11.md)
 
 </details>
-

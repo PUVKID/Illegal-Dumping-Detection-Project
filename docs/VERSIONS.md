@@ -1,7 +1,6 @@
 <!-- ky-reader:start -->
-<p align="center"><a href="../README.md"><img src="../assets/ky/mark.svg" alt="Home" width="24"/></a> &nbsp; <a href="VERSIONS.md">한국어</a> &nbsp; · &nbsp; <a href="../en/README.md">English overview</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Illegal-Dumping-Detection-Project&amp;view=doc&amp;file=docs%2FVERSIONS.md"><strong>웹에서 보기 ↗</strong></a></p>
-<p align="center"><a href="%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md"><img src="../assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md"><img src="../assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md"><img src="../assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md"><img src="../assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md"><img src="../assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="../assets/ky/rule.svg" alt="" width="560"/></p>
+<p><a href="../README.md">프로젝트</a> &nbsp;·&nbsp; <a href="VERSIONS.md">한국어</a> &nbsp;·&nbsp; <a href="../en/README.md">English overview</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Illegal-Dumping-Detection-Project&amp;view=doc&amp;file=docs%2FVERSIONS.md">웹에서 보기 ↗</a></p>
+<p><a href="%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md">LEVEL 1</a> &nbsp;·&nbsp; <a href="%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md">LEVEL 2</a> &nbsp;·&nbsp; <a href="%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md">LEVEL 3</a> &nbsp;·&nbsp; <a href="%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md">LEVEL 4</a> &nbsp;·&nbsp; <a href="%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md">LEVEL 5</a></p>
 <!-- ky-reader:end -->
 
 <a name="️-현재-공개-자료와-차수별-변화"></a>
@@ -29,8 +28,6 @@
 
 <a name="-자료별-의미와-근거"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 자료별 의미와 근거
 
 | 자료 | 실제 경로 | 목적과 내용 | 근거 |
@@ -47,8 +44,6 @@
 
 <a name="️-자료별-기능-비교"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 자료별 기능 비교
 
 | 경로 | 확인한 역할 |
@@ -61,10 +56,7 @@
 
 3차의 [데이터 준비](../최종/3차/클린뷰/data_pipeline.py), [학습](../최종/3차/클린뷰/train_round3.py), [추론](../최종/3차/클린뷰/inference.py)을 각각 확인할 수 있습니다. 4차에는 3차 모델의 설명 이미지와 문서 변환 도구를 구성했습니다.
 
-
 <a name="-연구개발-자료"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 연구·개발 자료
 
@@ -104,22 +96,15 @@
 
 **구체적인 차이와 연결:** 3차 성능 보고서를 최종 위치에 정리했습니다.
 
-
 각 안내에는 해당 주장의 파일·함수·노트북 셀 또는 원고 쪽수를 연결했습니다. 위 파일 수 표의 경로 비교와 이 표의 의미 비교는 집계 단위가 다릅니다.
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 8차
 
 [원래 클린뷰 복원](versions/round-8.md)과 [직전7차 전체 비교](comparisons/7-to-8.md)를 추가합니다. 7차 학습은 보존하며 새 화면에서 현재 상태를 읽습니다.
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 10차
 
 [입체 실험 대시보드](versions/round-10.md)는 현재 작업의 다섯 단계와 상태를 실제 WebGL 모형·문구·색상으로 연결합니다. [9차 운영 기록과 전체 비교](comparisons/9-to-10.md), [8차 화면과 전체 비교](comparisons/8-to-10.md), [변경 기록](../10차/변경기록.md), [화면 검증](../10차/design-qa.md)을 함께 확인할 수 있습니다. 7차 학습·8차 원본을 보존하며 최종 성능은 별도 평가가 필요합니다.
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 13차와 14차
 

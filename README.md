@@ -1,22 +1,17 @@
 <!-- ky-reader:start -->
-<p align="center"><img src="assets/ky/mark.svg" alt="" width="54"/></p>
 <a name="illegal-dumping-detection-project"></a>
-<h1 align="center" id="project-title">Illegal Dumping Detection Project</h1>
-<p align="center">물체의 정지 시간과 사람의 이동을 연결해 의심 장면을 찾습니다.</p>
-<p align="center"><a href="README.md">한국어</a> &nbsp; · &nbsp; <a href="en/README.md">English</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Illegal-Dumping-Detection-Project"><strong>웹에서 보기 ↗</strong></a></p>
-<p align="center"><a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md"><img src="assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md"><img src="assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md"><img src="assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md"><img src="assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md"><img src="assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="assets/ky/rule.svg" alt="" width="560"/></p>
+<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/ky/mark-static.svg"><img src="assets/ky/mark.svg" width="34" alt="" /></picture></p>
+<h1 id="project-title">Illegal Dumping Detection Project</h1>
+<p>물체의 정지 시간과 사람의 이동을 연결해 의심 장면을 찾습니다.</p>
+<p><a href="README.md">한국어</a> &nbsp;·&nbsp; <a href="en/README.md">English</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Illegal-Dumping-Detection-Project">웹에서 보기 ↗</a></p>
+<p><a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md">LEVEL 1 · Beginner</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md">LEVEL 2 · Explorer</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md">LEVEL 3 · Practitioner</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md">LEVEL 4 · Advanced</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md">LEVEL 5 · Expert</a></p>
 <!-- ky-reader:end -->
 
 <a name="-illegal-dumping-detection-project"></a>
 
-
-
 물체의 정지 시간과 사람의 이탈을 분석해 불법투기 의심 이벤트를 찾습니다.
 
 <!-- project-levels:start -->
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 읽는 수준 선택
 
@@ -30,7 +25,6 @@
 
 모든 안내는 같은 프로젝트와 전체 차수를 다룹니다. 기존 상세 본문은 아래에 계속 보존합니다.
 <!-- project-levels:end -->
-
 
 **기술 분류:** 컴퓨터 비전 › 객체 검출·추적 › 정지·주변 사람 조건의 이벤트 후보
 
@@ -46,8 +40,6 @@
 <a name="implementation-details"></a>
 
 <a name="-데이터학습화면복구보고서를-나눈-구성"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 데이터·학습·화면·복구·보고서를 나눈 구성
 
@@ -79,16 +71,11 @@
 
 [각 차수의 코드·조건·관측·전체 비교](docs/REVISION_INDEX.md)
 
-
 <a name="️-차수별-개발-흐름"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 차수별 개발 흐름
 
 [**1차부터 14차·최종까지 보기 →**](docs/REVISION_INDEX.md)
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 공개 차수와 비교
 
@@ -116,14 +103,11 @@
 | **13차** | **원본 ID 복구와 실효 계약** · [자료 폴더](13차) · [상세 설명](docs/versions/round-13.md) · [직전 전체 비교](docs/comparisons/12-to-13.md) |
 | **14차** | **DMF 문서 무결성 적용** · [자료 폴더](14차) · [상세 설명](docs/versions/round-14.md) · [직전 전체 비교](docs/comparisons/13-to-14.md) |
 
-
 <a name="️-현재-실험을-보여-주는-10차-대시보드"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 현재 실험을 보여 주는 10차 대시보드
 
-**다운로드·데이터 준비·GPU 학습·검증·최종 평가의 실제 상태를 입체 모형과 단계별 움직임으로 보여 줍니다.**
+다운로드·데이터 준비·GPU 학습·검증·최종 평가의 실제 상태를 입체 모형과 단계별 움직임으로 보여 줍니다.
 
 영상 탐지·성능 분석·작업 기록은 같은 화면에서 확인합니다. 현재 파일의 진행률과 전체 실험 진행, 관측한 값과 최종 미측정을 구분합니다.
 
@@ -135,17 +119,13 @@
 
 <a name="‍-제가-구현한-부분"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 제가 구현한 부분
 
-**쓰레기 객체 탐지 데이터 준비와 학습·평가, 영상 추론 및 실험 결과 정리 코드를 작성했습니다.**
+쓰레기 객체 탐지 데이터 준비와 학습·평가, 영상 추론 및 실험 결과 정리 코드를 작성했습니다.
 
 차수별 코드와 지표를 연결해 제가 구현한 내용을 확인할 수 있도록 정리합니다.
 
 <a name="-주요-개발-내용"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 주요 개발 내용
 
@@ -164,8 +144,6 @@
 
 <a name="-입력처리출력"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 입력·처리·출력
 
 | 단계 | 이 프로젝트에서 다루는 내용 |
@@ -174,14 +152,11 @@
 | **처리** | YOLO 검출과 IoU 연결, 정지 시간·사람 이탈 조건 |
 | **출력** | 검토 후보·결과 영상·CSV·보고서 |
 
-
 ---
 
 <a name="introduction"></a>
 
 <a name="-프로젝트-소개"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 프로젝트 소개
 
@@ -214,8 +189,6 @@ flowchart LR
 <a name="repository-structure"></a>
 
 <a name="-저장소-구성"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 저장소 구성
 
@@ -250,8 +223,6 @@ flowchart LR
 <a name="implementation"></a>
 
 <a name="-주요-기술과-실행-구조"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 주요 기술과 실행 구조
 
@@ -303,7 +274,6 @@ TACO 추가 사진과 pLitterStreet 입력을 수집하며, 기존 URL과 pHash 
 
 **최종 3차 코드의 설정:** IoU 0.50에서 정밀도와 재현율 각각 0.90 이상인지 검사
 
-
 이 표는 실험 설정과 판정 기준입니다. 이전 차수는 축소 입력을, 후속 평가는 원본 해상도를 사용합니다.
 
 <a name="-영상에서-의심-장면을-만드는-조건"></a>
@@ -312,7 +282,7 @@ TACO 추가 사진과 pLitterStreet 입력을 수집하며, 기존 URL과 pHash 
 
 `detector.Events`는 쓰레기 상자를 IoU 0.25초과로 연결하고, 정지 기준 상자와 IoU가 0.55 미만이면 정지 시간을 다시 셉니다.
 
-**기본 설정에서 기존 물체는 초기 10초 이내에 3회 이상 관측되고 기준 위치에서 최소 2초 정지하면 제외됩니다.**
+기본 설정에서 기존 물체는 초기 10초 이내에 3회 이상 관측되고 기준 위치에서 최소 2초 정지하면 제외됩니다.
 
 새 물체는 20초 이상 정지하고, 주변에서 한 번 이상 관측한 사람이 마지막으로 보인 뒤 5초 이상 지나야 후보가 됩니다.
 
@@ -364,8 +334,6 @@ TACO의 `requirements.txt`만으로 TensorFlow·Keras·imgaug·scikit-image·Sci
 
 <a name="-빠른-시작"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 빠른 시작
 
 <a name="-노트북부터-살펴보기"></a>
@@ -403,8 +371,6 @@ python launcher.py --no-browser
 
 <a name="-데이터-구성과-실험-설정"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 데이터 구성과 실험 설정
 
 <a name="-보존한-최종-성능-보고서"></a>
@@ -423,7 +389,6 @@ python launcher.py --no-browser
 
 정밀도·재현율 각각 90% 이상이라는 목표에는 미달했습니다. 보고서의 그래프 5개·집계 CSV와 기존 글꼴·OFL 라이선스를 함께 포함합니다. GitHub에서 HTML은 소스로 표시될 수 있으므로 보고서 폴더를 함께 내려받아 로컬 브라우저로 확인할 수 있습니다.
 
-
 | 구성 | 역할 |
 | :---: | :--- |
 | **TACO 관련 코드** | 쓰레기 데이터 다운로드와 탐지 데이터 처리 참고 |
@@ -440,8 +405,6 @@ python launcher.py --no-browser
 <a name="troubleshooting"></a>
 
 <a name="️-문제-해결"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 문제 해결
 
@@ -462,28 +425,19 @@ python launcher.py --no-browser
 
 </div>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 2026-10-30 실행·추가 학습 자료
 
 [D 드라이브 대시보드와 5차 코드](5차/README.md)에 실행 조건과 학습 후 오류 진단을 정리했습니다. 최종 성능 평가는 별도로 확인해야 합니다.
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 7차 대규모 자료 추가 학습
 
 [7차 코드와 실행 조건](7차/README.md)에 원본 보존·출처 균형·분할 평가·독립 작업을 정리했습니다. 2026-10-30 자료 수신 및 자동 준비 작업을 시작했으며, 장기 학습 완료와 90% 달성은 아직 확인되지 않았습니다.
 
-
 [주석·공백·문서·보고서를 포함한 전체 공개 파일 비교 →](docs/FOLDER_COMPARISONS.md)
 
-
 [주석·공백·문서·보고서를 포함한 전체 공개 파일 비교 →](docs/FOLDER_COMPARISONS.md)
-
 
 <a name="️-11차-수신-복구"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 11차수신 복구
 
@@ -501,13 +455,11 @@ python launcher.py --no-browser
 
 <a name="-12차-실험-보고서-도구"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 12차 실험 보고서 도구
 
 [보고서 생성 도구](12차/README.md) · [공개 변경 기록](docs/changes/2026-11-02-12차보고서도구.md) · [11차와 비교](docs/comparisons/11-to-12.md)
 
-**지정된 실험이 끝난 뒤 동결 결과를 확인하고 Word와 같은 원고 PDF를 만드는 후처리 도구입니다.**
+지정된 실험이 끝난 뒤 동결 결과를 확인하고 Word와 같은 원고 PDF를 만드는 후처리 도구입니다.
 
 실제 성능·목표 달성은 실험의 측정 결과로 판정하며, 공개된 고정 본문은 실제 최종 보고서가 아닙니다.
 
@@ -517,8 +469,6 @@ python launcher.py --no-browser
 
 <a name="-최종-배포-사용안내"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 최종 배포 사용안내
 
 기존 최종 보고서와 함께 [사용안내 원문](최종/최종/사용안내.txt)을 확인할 수 있습니다.
@@ -526,8 +476,6 @@ python launcher.py --no-browser
 Docker 환경·클린뷰 실행·결과 위치를 안내하는 기존 문서이며, [문서 추가 기록](docs/changes/2026-11-02-배포사용안내.md)과 [이번 전체 텍스트 비교](docs/comparisons/2026-11-02-deployment-guide.patch)를 함께 연결합니다.
 
 제품의 새 개발 차수나 새 실험 결과를 추가한 것은 아닙니다.
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## ICT 안전 수업의 DMF 적용
 

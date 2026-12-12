@@ -1,7 +1,6 @@
 <!-- ky-reader:start -->
-<p align="center"><a href="../README.md"><img src="../assets/ky/mark.svg" alt="Home" width="24"/></a> &nbsp; <a href="design-qa.md">한국어</a> &nbsp; · &nbsp; <a href="../en/README.md">English overview</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Illegal-Dumping-Detection-Project&amp;view=doc&amp;file=10%EC%B0%A8%2Fdesign-qa.md"><strong>웹에서 보기 ↗</strong></a></p>
-<p align="center"><a href="../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md"><img src="../assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md"><img src="../assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md"><img src="../assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md"><img src="../assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md"><img src="../assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="../assets/ky/rule.svg" alt="" width="560"/></p>
+<p><a href="../README.md">프로젝트</a> &nbsp;·&nbsp; <a href="design-qa.md">한국어</a> &nbsp;·&nbsp; <a href="../en/README.md">English overview</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Illegal-Dumping-Detection-Project&amp;view=doc&amp;file=10%EC%B0%A8%2Fdesign-qa.md">웹에서 보기 ↗</a></p>
+<p><a href="../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md">LEVEL 1</a> &nbsp;·&nbsp; <a href="../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md">LEVEL 2</a> &nbsp;·&nbsp; <a href="../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md">LEVEL 3</a> &nbsp;·&nbsp; <a href="../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md">LEVEL 4</a> &nbsp;·&nbsp; <a href="../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md">LEVEL 5</a></p>
 <!-- ky-reader:end -->
 
 # 10차 디자인·동작 확인
@@ -9,8 +8,6 @@
 확인일: 2026-11-02. 기준은 사용자가 선택한 `design/대시보드_시안.png`(1513×1040)입니다.  
 시안의 예시 날짜·비율은 실제 값으로 복사하지 않습니다.  
 아래 증거 식별자는 로컬 비공개 검증 파일이며 공개 다운로드 링크가 아닙니다.
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 비교 기준
 
@@ -20,8 +17,6 @@
   재질·곡면·그림자까지 픽셀이 동일하다는 주장은 하지 않습니다.  
   화면 배치와 다섯 모형의 대응을 유지하면서 움직임과 실제 상태 연결을 구현합니다.
 - 색은 활성 초록, 증거가 있는 이전 완료 단계 민트, 대기 회색, 실패 코랄, 재시도 호박색으로 구분합니다. 성능 미측정과 실제 진행 상태를 디자인보다 우선합니다.
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 반복 확인과 발견 사항
 
@@ -47,8 +42,6 @@
 5. 독립 검토에서 큐브 상승 방향, 동적 모션 축소 설정과 버튼 동기화, 분석 탭의 누적 에포크 표시를 발견했습니다.  
    환경 맵 흐림의 표본 한도 경고와 함께 수리 6에 포함했습니다.
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 기능 확인 범위
 
 실제 보관 영상 선택과 미리보기, 기존 결과 영상 재생을 확인했습니다.  
@@ -59,8 +52,6 @@
 움직임 정지·재생 버튼과 단계별 제목·현재 단계 전환을 브라우저에서 확인했습니다.  
 분석·작업 기록·영상 탐지 탭은 390px에서 가로 넘침이 없었습니다.  
 수리 후 반응형 배치와 실제 모션 프레임을 다음 절에서 확정합니다.
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 최종 판정
 

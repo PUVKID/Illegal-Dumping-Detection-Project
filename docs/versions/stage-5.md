@@ -1,7 +1,6 @@
 <!-- ky-reader:start -->
-<p align="center"><a href="../../README.md"><img src="../../assets/ky/mark.svg" alt="Home" width="24"/></a> &nbsp; <a href="stage-5.md">한국어</a> &nbsp; · &nbsp; <a href="../../en/README.md">English overview</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Illegal-Dumping-Detection-Project&amp;view=doc&amp;file=docs%2Fversions%2Fstage-5.md"><strong>웹에서 보기 ↗</strong></a></p>
-<p align="center"><a href="#reading-level-1"><img src="../../assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="#reading-level-2"><img src="../../assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="#reading-level-3"><img src="../../assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="#reading-level-4"><img src="../../assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="#reading-level-5"><img src="../../assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="../../assets/ky/rule.svg" alt="" width="560"/></p>
+<p><a href="../../README.md">프로젝트</a> &nbsp;·&nbsp; <a href="stage-5.md">한국어</a> &nbsp;·&nbsp; <a href="../../en/README.md">English overview</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Illegal-Dumping-Detection-Project&amp;view=doc&amp;file=docs%2Fversions%2Fstage-5.md">웹에서 보기 ↗</a></p>
+<p><a href="#reading-level-1">LEVEL 1</a> &nbsp;·&nbsp; <a href="#reading-level-2">LEVEL 2</a> &nbsp;·&nbsp; <a href="#reading-level-3">LEVEL 3</a> &nbsp;·&nbsp; <a href="#reading-level-4">LEVEL 4</a> &nbsp;·&nbsp; <a href="#reading-level-5">LEVEL 5</a></p>
 <!-- ky-reader:end -->
 
 <div align="center">
@@ -26,8 +25,6 @@
 <summary><strong>LEVEL 1 · Beginner — 목적과 동작부터</strong></summary>
 
 <a id="reading-level-1"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 1 - Beginner
 
@@ -74,7 +71,7 @@ CSV는 값을 쉼표로 나눈 표 파일입니다.
 
 ### LEVEL 1 · 결과와 주의할 범위
 
-**정밀도·재현율은 검증에서 고른 고정 신뢰도에서 다시 매칭한 값이고 mAP는 전체 신뢰도 곡선으로 계산합니다.**
+정밀도·재현율은 검증에서 고른 고정 신뢰도에서 다시 매칭한 값이고 mAP는 전체 신뢰도 곡선으로 계산합니다.
 
 원본 해상도 평가이므로 이전 축소 입력과 같은 조건의 개선률로 비교하지 않습니다.
 
@@ -85,15 +82,12 @@ CSV는 값을 쉼표로 나눈 표 파일입니다.
 
 [자료 폴더](../../%EC%B5%9C%EC%A2%85/%EC%B5%9C%EC%A2%85) · [직전 비교·자료 범위](../comparisons/4-to-final.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 2 · Explorer — 구성과 연결 원리</strong></summary>
 
 <a id="reading-level-2"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 2 - Explorer
 
@@ -138,7 +132,7 @@ HTML을 열 웹 브라우저와 CSV 열람 도구를 사용합니다. 학습 환
 
 ### LEVEL 2 · 관측과 해석을 구분하기
 
-**정밀도·재현율은 검증에서 고른 고정 신뢰도에서 다시 매칭한 값이고 mAP는 전체 신뢰도 곡선으로 계산합니다.**
+정밀도·재현율은 검증에서 고른 고정 신뢰도에서 다시 매칭한 값이고 mAP는 전체 신뢰도 곡선으로 계산합니다.
 
 원본 해상도 평가이므로 이전 축소 입력과 같은 조건의 개선률로 비교하지 않습니다.
 
@@ -149,15 +143,12 @@ HTML을 열 웹 브라우저와 CSV 열람 도구를 사용합니다. 학습 환
 
 [자료 폴더](../../%EC%B5%9C%EC%A2%85/%EC%B5%9C%EC%A2%85) · [직전 비교·자료 범위](../comparisons/4-to-final.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 3 · Practitioner — 준비·실행·결과 확인</strong></summary>
 
 <a id="reading-level-3"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 3 - Practitioner
 
@@ -190,7 +181,7 @@ HTML을 열 웹 브라우저와 CSV 열람 도구를 사용합니다. 학습 환
 
 ### LEVEL 3 · 결과와 실패를 확인하기
 
-**정밀도·재현율은 검증에서 고른 고정 신뢰도에서 다시 매칭한 값이고 mAP는 전체 신뢰도 곡선으로 계산합니다.**
+정밀도·재현율은 검증에서 고른 고정 신뢰도에서 다시 매칭한 값이고 mAP는 전체 신뢰도 곡선으로 계산합니다.
 
 원본 해상도 평가이므로 이전 축소 입력과 같은 조건의 개선률로 비교하지 않습니다.
 
@@ -211,15 +202,12 @@ CSV의 정밀도 61.36%·재현율 65.83%·F1 63.52%·mAP50 67.31%·mAP50 –95 
 
 [자료 폴더](../../%EC%B5%9C%EC%A2%85/%EC%B5%9C%EC%A2%85) · [직전 비교·자료 범위](../comparisons/4-to-final.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 4 · Advanced — 구현·설계·실패 처리</strong></summary>
 
 <a id="reading-level-4"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 4 - Advanced
 
@@ -259,7 +247,7 @@ CSV의 정밀도 61.36%·재현율 65.83%·F1 63.52%·mAP50 67.31%·mAP50 –95 
 
 #### LEVEL 4 · 배포 사용안내
 
-**정밀도·재현율은 검증에서 고른 고정 신뢰도에서 다시 매칭한 값이고 mAP는 전체 신뢰도 곡선으로 계산합니다.**
+정밀도·재현율은 검증에서 고른 고정 신뢰도에서 다시 매칭한 값이고 mAP는 전체 신뢰도 곡선으로 계산합니다.
 
 원본 해상도 평가이므로 이전 축소 입력과 같은 조건의 개선률로 비교하지 않습니다.
 
@@ -288,19 +276,14 @@ CSV의 정밀도 61.36%·재현율 65.83%·F1 63.52%·mAP50 67.31%·mAP50 –95 
 
 <a id="reading-level-5"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## LEVEL 5 - Expert
 
 기존의 전체 설명·표·코드·함수 참조·파일별 비교는 아래에 그대로 이어집니다. [자료 폴더](../../%EC%B5%9C%EC%A2%85/%EC%B5%9C%EC%A2%85) · [직전 비교·자료 범위](../comparisons/4-to-final.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 <!-- reading-levels:end -->
 
-
 [프로젝트](../../README.md) · [전체 차수](../REVISION_INDEX.md) · [원본 자료](../../%EC%B5%9C%EC%A2%85/%EC%B5%9C%EC%A2%85) · [← 이전: 최종/4차](stage-4.md) · [다음: 5차 →](round-5.md)
 
 <a name="-목적과-이-차수의-역할"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 목적과 이 차수의 역할
 
@@ -309,8 +292,6 @@ CSV의 정밀도 61.36%·재현율 65.83%·F1 63.52%·mAP50 67.31%·mAP50 –95 
 <a name="features"></a>
 
 <a name="-핵심-기능과-보존-범위"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 핵심 기능과 보존 범위
 
@@ -330,10 +311,7 @@ CSV의 정밀도 61.36%·재현율 65.83%·F1 63.52%·mAP50 67.31%·mAP50 –95 
 
 **이 차수에서 확인할 내용:** 객체 탐지의 성능보고서이며 CCTV 투기 행동 정확도나 분류 정확도가 아닙니다.
 
-
 <a name="-입력처리출력"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 입력·처리·출력
 
@@ -346,8 +324,6 @@ CSV의 정밀도 61.36%·재현율 65.83%·F1 63.52%·mAP50 67.31%·mAP50 –95 
 <a name="usage"></a>
 
 <a name="️-화면과-사용-흐름"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 화면과 사용 흐름
 
@@ -362,8 +338,6 @@ CSV의 정밀도 61.36%·재현율 65.83%·F1 63.52%·mAP50 67.31%·mAP50 –95 
 
 <a name="-실제-자료-구성"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 실제 자료 구성
 
 | 경로 | 자료 종류 |
@@ -374,8 +348,6 @@ CSV의 정밀도 61.36%·재현율 65.83%·F1 63.52%·mAP50 67.31%·mAP50 –95 
 <a name="setup"></a>
 
 <a name="-설치-환경과-실행사용법"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 설치 환경과 실행·사용법
 
@@ -397,17 +369,13 @@ CSV의 정밀도 61.36%·재현율 65.83%·F1 63.52%·mAP50 67.31%·mAP50 –95 
 
 <a name="-처리-결과와-출력-읽기"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 처리 결과와 출력 읽기
 
-**정밀도·재현율은 검증에서 고른 고정 신뢰도에서 다시 매칭한 값이고 mAP는 전체 신뢰도 곡선으로 계산합니다.**
+정밀도·재현율은 검증에서 고른 고정 신뢰도에서 다시 매칭한 값이고 mAP는 전체 신뢰도 곡선으로 계산합니다.
 
 원본 해상도 평가이므로 이전 축소 입력과 같은 조건의 개선률로 비교하지 않습니다.
 
 <a name="️-제약과-문제-해결"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 제약과 문제 해결
 
@@ -419,8 +387,6 @@ CSV의 정밀도 61.36%·재현율 65.83%·F1 63.52%·mAP50 67.31%·mAP50 –95 
 <a name="changes"></a>
 
 <a name="-직전-자료와-전체-비교"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 직전 자료와 전체 비교
 
@@ -442,4 +408,3 @@ CSV의 정밀도 61.36%·재현율 65.83%·F1 63.52%·mAP50 67.31%·mAP50 –95 
 [프로젝트](../../README.md) · [전체 차수](../REVISION_INDEX.md) · [원본 자료](../../%EC%B5%9C%EC%A2%85/%EC%B5%9C%EC%A2%85) · [← 이전: 최종/4차](stage-4.md) · [다음: 5차 →](round-5.md)
 
 </details>
-

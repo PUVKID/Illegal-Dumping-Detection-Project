@@ -1,7 +1,6 @@
 <!-- ky-reader:start -->
-<p align="center"><a href="../../README.md"><img src="../../assets/ky/mark.svg" alt="Home" width="24"/></a> &nbsp; <a href="round-6.md">한국어</a> &nbsp; · &nbsp; <a href="../../en/README.md">English overview</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Illegal-Dumping-Detection-Project&amp;view=doc&amp;file=docs%2Fversions%2Fround-6.md"><strong>웹에서 보기 ↗</strong></a></p>
-<p align="center"><a href="#reading-level-1"><img src="../../assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="#reading-level-2"><img src="../../assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="#reading-level-3"><img src="../../assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="#reading-level-4"><img src="../../assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="#reading-level-5"><img src="../../assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="../../assets/ky/rule.svg" alt="" width="560"/></p>
+<p><a href="../../README.md">프로젝트</a> &nbsp;·&nbsp; <a href="round-6.md">한국어</a> &nbsp;·&nbsp; <a href="../../en/README.md">English overview</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Illegal-Dumping-Detection-Project&amp;view=doc&amp;file=docs%2Fversions%2Fround-6.md">웹에서 보기 ↗</a></p>
+<p><a href="#reading-level-1">LEVEL 1</a> &nbsp;·&nbsp; <a href="#reading-level-2">LEVEL 2</a> &nbsp;·&nbsp; <a href="#reading-level-3">LEVEL 3</a> &nbsp;·&nbsp; <a href="#reading-level-4">LEVEL 4</a> &nbsp;·&nbsp; <a href="#reading-level-5">LEVEL 5</a></p>
 <!-- ky-reader:end -->
 
 <div align="center">
@@ -28,8 +27,6 @@
 <summary><strong>LEVEL 1 · Beginner — 목적과 동작부터</strong></summary>
 
 <a id="reading-level-1"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 1 - Beginner
 
@@ -70,14 +67,12 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 각 옵션의 기본 값·필수값·부작용은 해당 main과 인자 정의를 함께 확인합니다.
 
-
 <details>
 <summary><strong>함수 역할·기본값·입력 거부 조건의 세부 참조</strong></summary>
 
 다음 항목은 이 자료의 Python 소스에 명시된 선언입니다. 전체 분기와 호출 순서는 각 행의 코드 위치에서 이어서 읽을 수 있습니다.
 
 #### LEVEL 1 · [build_exe.py](../../6%EC%B0%A8/%EB%B3%80%EA%B2%BD%EC%A0%84_5%EC%B0%A8/build_exe.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -88,7 +83,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 | [`not available`](../../6%EC%B0%A8/%EB%B3%80%EA%B2%BD%EC%A0%84_5%EC%B0%A8/build_exe.py#L19) | 빌드하려면 별도로 PyInstaller를 준비해야 합니다.<br>자동 설치하지 않습니다. |
 
 #### LEVEL 1 · [pipeline.py](../../6%EC%B0%A8/%EB%B3%80%EA%B2%BD%EC%A0%84_5%EC%B0%A8/pipeline.py)
-
 
 **설정·옵션:** [`--action`](../../6%EC%B0%A8/%EB%B3%80%EA%B2%BD%EC%A0%84_5%EC%B0%A8/pipeline.py#L163)
 
@@ -134,7 +128,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 **코드의 선언:** `정의={".mp4", ".avi", ".mov", ".mkv", ".m4v"}`
 
-
 **거부 조건:** [`not p.is_file() or p.suffix.lower() not in EXTENSIONS`](../../6%EC%B0%A8/%EB%B3%80%EA%B2%BD%EC%A0%84_5%EC%B0%A8/pipeline.py#L47)
 
 **오류 메시지:** 지원하는 영상 파일을 선택하세요.
@@ -155,7 +148,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 **오류 메시지:** 지원하지 않는 작업입니다.
 
-
 </details>
 
 1. 실제 자료 구성에서 필요한 원문 파일을 엽니다.
@@ -175,15 +167,12 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 [자료 폴더](../../6%EC%B0%A8/%EB%B3%80%EA%B2%BD%EC%A0%84_5%EC%B0%A8) · [직전 비교·자료 범위](../comparisons/5-to-6-snapshot.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 2 · Explorer — 구성과 연결 원리</strong></summary>
 
 <a id="reading-level-2"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 2 - Explorer
 
@@ -226,14 +215,12 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 각 옵션의 기본 값·필수값·부작용은 해당 main과 인자 정의를 함께 확인합니다.
 
-
 <details>
 <summary><strong>함수 역할·기본값·입력 거부 조건의 세부 참조</strong></summary>
 
 다음 항목은 이 자료의 Python 소스에 명시된 선언입니다. 전체 분기와 호출 순서는 각 행의 코드 위치에서 이어서 읽을 수 있습니다.
 
 #### LEVEL 2 · [build_exe.py](../../6%EC%B0%A8/%EB%B3%80%EA%B2%BD%EC%A0%84_5%EC%B0%A8/build_exe.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -244,7 +231,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 | [`not available`](../../6%EC%B0%A8/%EB%B3%80%EA%B2%BD%EC%A0%84_5%EC%B0%A8/build_exe.py#L19) | 빌드하려면 별도로 PyInstaller를 준비해야 합니다.<br>자동 설치하지 않습니다. |
 
 #### LEVEL 2 · [pipeline.py](../../6%EC%B0%A8/%EB%B3%80%EA%B2%BD%EC%A0%84_5%EC%B0%A8/pipeline.py)
-
 
 **설정·옵션:** [`--action`](../../6%EC%B0%A8/%EB%B3%80%EA%B2%BD%EC%A0%84_5%EC%B0%A8/pipeline.py#L163)
 
@@ -290,7 +276,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 **코드의 선언:** `정의={".mp4", ".avi", ".mov", ".mkv", ".m4v"}`
 
-
 **거부 조건:** [`not p.is_file() or p.suffix.lower() not in EXTENSIONS`](../../6%EC%B0%A8/%EB%B3%80%EA%B2%BD%EC%A0%84_5%EC%B0%A8/pipeline.py#L47)
 
 **오류 메시지:** 지원하는 영상 파일을 선택하세요.
@@ -311,7 +296,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 **오류 메시지:** 지원하지 않는 작업입니다.
 
-
 </details>
 
 ### LEVEL 2 · 관측과 해석을 구분하기
@@ -327,15 +311,12 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 [자료 폴더](../../6%EC%B0%A8/%EB%B3%80%EA%B2%BD%EC%A0%84_5%EC%B0%A8) · [직전 비교·자료 범위](../comparisons/5-to-6-snapshot.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 3 · Practitioner — 준비·실행·결과 확인</strong></summary>
 
 <a id="reading-level-3"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 3 - Practitioner
 
@@ -358,14 +339,12 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 각 옵션의 기본 값·필수값·부작용은 해당 main과 인자 정의를 함께 확인합니다.
 
-
 <details>
 <summary><strong>함수 역할·기본값·입력 거부 조건의 세부 참조</strong></summary>
 
 다음 항목은 이 자료의 Python 소스에 명시된 선언입니다. 전체 분기와 호출 순서는 각 행의 코드 위치에서 이어서 읽을 수 있습니다.
 
 #### LEVEL 3 · [build_exe.py](../../6%EC%B0%A8/%EB%B3%80%EA%B2%BD%EC%A0%84_5%EC%B0%A8/build_exe.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -376,7 +355,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 | [`not available`](../../6%EC%B0%A8/%EB%B3%80%EA%B2%BD%EC%A0%84_5%EC%B0%A8/build_exe.py#L19) | 빌드하려면 별도로 PyInstaller를 준비해야 합니다.<br>자동 설치하지 않습니다. |
 
 #### LEVEL 3 · [pipeline.py](../../6%EC%B0%A8/%EB%B3%80%EA%B2%BD%EC%A0%84_5%EC%B0%A8/pipeline.py)
-
 
 **설정·옵션:** [`--action`](../../6%EC%B0%A8/%EB%B3%80%EA%B2%BD%EC%A0%84_5%EC%B0%A8/pipeline.py#L163)
 
@@ -422,7 +400,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 **코드의 선언:** `정의={".mp4", ".avi", ".mov", ".mkv", ".m4v"}`
 
-
 **거부 조건:** [`not p.is_file() or p.suffix.lower() not in EXTENSIONS`](../../6%EC%B0%A8/%EB%B3%80%EA%B2%BD%EC%A0%84_5%EC%B0%A8/pipeline.py#L47)
 
 **오류 메시지:** 지원하는 영상 파일을 선택하세요.
@@ -442,7 +419,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 **거부 조건:** [`name not in {"probe", "detect", "train", "health"}`](../../6%EC%B0%A8/%EB%B3%80%EA%B2%BD%EC%A0%84_5%EC%B0%A8/pipeline.py#L155)
 
 **오류 메시지:** 지원하지 않는 작업입니다.
-
 
 </details>
 
@@ -479,15 +455,12 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 [자료 폴더](../../6%EC%B0%A8/%EB%B3%80%EA%B2%BD%EC%A0%84_5%EC%B0%A8) · [직전 비교·자료 범위](../comparisons/5-to-6-snapshot.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 4 · Advanced — 구현·설계·실패 처리</strong></summary>
 
 <a id="reading-level-4"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 4 - Advanced
 
@@ -531,14 +504,12 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 각 옵션의 기본 값·필수값·부작용은 해당 main과 인자 정의를 함께 확인합니다.
 
-
 <details>
 <summary><strong>함수 역할·기본값·입력 거부 조건의 세부 참조</strong></summary>
 
 다음 항목은 이 자료의 Python 소스에 명시된 선언입니다. 전체 분기와 호출 순서는 각 행의 코드 위치에서 이어서 읽을 수 있습니다.
 
 #### LEVEL 4 · [build_exe.py](../../6%EC%B0%A8/%EB%B3%80%EA%B2%BD%EC%A0%84_5%EC%B0%A8/build_exe.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -549,7 +520,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 | [`not available`](../../6%EC%B0%A8/%EB%B3%80%EA%B2%BD%EC%A0%84_5%EC%B0%A8/build_exe.py#L19) | 빌드하려면 별도로 PyInstaller를 준비해야 합니다.<br>자동 설치하지 않습니다. |
 
 #### LEVEL 4 · [pipeline.py](../../6%EC%B0%A8/%EB%B3%80%EA%B2%BD%EC%A0%84_5%EC%B0%A8/pipeline.py)
-
 
 **설정·옵션:** [`--action`](../../6%EC%B0%A8/%EB%B3%80%EA%B2%BD%EC%A0%84_5%EC%B0%A8/pipeline.py#L163)
 
@@ -595,7 +565,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 **코드의 선언:** `정의={".mp4", ".avi", ".mov", ".mkv", ".m4v"}`
 
-
 **거부 조건:** [`not p.is_file() or p.suffix.lower() not in EXTENSIONS`](../../6%EC%B0%A8/%EB%B3%80%EA%B2%BD%EC%A0%84_5%EC%B0%A8/pipeline.py#L47)
 
 **오류 메시지:** 지원하는 영상 파일을 선택하세요.
@@ -615,7 +584,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 **거부 조건:** [`name not in {"probe", "detect", "train", "health"}`](../../6%EC%B0%A8/%EB%B3%80%EA%B2%BD%EC%A0%84_5%EC%B0%A8/pipeline.py#L155)
 
 **오류 메시지:** 지원하지 않는 작업입니다.
-
 
 </details>
 
@@ -645,19 +613,14 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 <a id="reading-level-5"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## LEVEL 5 - Expert
 
 기존의 전체 설명·표·코드·함수 참조·파일별 비교는 아래에 그대로 이어집니다. [자료 폴더](../../6%EC%B0%A8/%EB%B3%80%EA%B2%BD%EC%A0%84_5%EC%B0%A8) · [직전 비교·자료 범위](../comparisons/5-to-6-snapshot.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 <!-- reading-levels:end -->
 
-
 [프로젝트](../../README.md) · [전체 차수](../REVISION_INDEX.md) · [원본 자료](../../6%EC%B0%A8/%EB%B3%80%EA%B2%BD%EC%A0%84_5%EC%B0%A8) · [← 이전: 5차](round-5.md)
 
 <a name="-목적과-이-차수의-역할"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 목적과 이 차수의 역할
 
@@ -669,18 +632,13 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 <a name="-핵심-기능과-보존-범위"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 핵심 기능과 보존 범위
 
 **항목:** 1
 
 **이 차수에서 확인할 내용:** 5차 파일 다섯 개의 변경 전 보존 스냅샷입니다. 독립 모델이나 5차 전체의 복사 본으로 해석하지 않습니다.
 
-
 <a name="-입력처리출력"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 입력·처리·출력
 
@@ -694,8 +652,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 <a name="️-화면과-사용-흐름"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 화면과 사용 흐름
 
 1.
@@ -707,8 +663,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 <a name="structure"></a>
 
 <a name="-실제-자료-구성"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 실제 자료 구성
 
@@ -722,8 +676,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 <a name="-주요-모듈과-코드-읽기"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 주요 모듈과 코드 읽기
 
 | 파일 | 원문에 정의된 역할·구성 |
@@ -736,8 +688,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 <a name="setup"></a>
 
 <a name="-설치-환경과-실행사용법"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 설치 환경과 실행·사용법
 
@@ -758,14 +708,12 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 각 옵션의 기본 값·필수값·부작용은 해당 main과 인자 정의를 함께 확인합니다.
 
-
 <details>
 <summary><strong>함수 역할·기본값·입력 거부 조건의 세부 참조</strong></summary>
 
 다음 항목은 이 자료의 Python 소스에 명시된 선언입니다. 전체 분기와 호출 순서는 각 행의 코드 위치에서 이어서 읽을 수 있습니다.
 
 ### [build_exe.py](../../6%EC%B0%A8/%EB%B3%80%EA%B2%BD%EC%A0%84_5%EC%B0%A8/build_exe.py)
-
 
 | 설정·옵션 | 코드의 선언 |
 | :---: | :--- |
@@ -776,7 +724,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 | [`not available`](../../6%EC%B0%A8/%EB%B3%80%EA%B2%BD%EC%A0%84_5%EC%B0%A8/build_exe.py#L19) | 빌드하려면 별도로 PyInstaller를 준비해야 합니다.<br>자동 설치하지 않습니다. |
 
 ### [pipeline.py](../../6%EC%B0%A8/%EB%B3%80%EA%B2%BD%EC%A0%84_5%EC%B0%A8/pipeline.py)
-
 
 **설정·옵션:** [`--action`](../../6%EC%B0%A8/%EB%B3%80%EA%B2%BD%EC%A0%84_5%EC%B0%A8/pipeline.py#L163)
 
@@ -822,7 +769,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 **코드의 선언:** `정의={".mp4", ".avi", ".mov", ".mkv", ".m4v"}`
 
-
 **거부 조건:** [`not p.is_file() or p.suffix.lower() not in EXTENSIONS`](../../6%EC%B0%A8/%EB%B3%80%EA%B2%BD%EC%A0%84_5%EC%B0%A8/pipeline.py#L47)
 
 **오류 메시지:** 지원하는 영상 파일을 선택하세요.
@@ -843,14 +789,11 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 **오류 메시지:** 지원하지 않는 작업입니다.
 
-
 </details>
 
 <a name="results"></a>
 
 <a name="-처리-결과와-출력-읽기"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 처리 결과와 출력 읽기
 
@@ -859,8 +802,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 별도 학습·추론 결과는 포함하지 않습니다.
 
 <a name="️-제약과-문제-해결"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 제약과 문제 해결
 
@@ -872,8 +813,6 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 <a name="changes"></a>
 
 <a name="-직전-자료와-전체-비교"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 직전 자료와 전체 비교
 
@@ -893,4 +832,3 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 [프로젝트](../../README.md) · [전체 차수](../REVISION_INDEX.md) · [원본 자료](../../6%EC%B0%A8/%EB%B3%80%EA%B2%BD%EC%A0%84_5%EC%B0%A8) · [← 이전: 5차](round-5.md)
 
 </details>
-

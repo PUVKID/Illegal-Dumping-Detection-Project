@@ -1,7 +1,6 @@
 <!-- ky-reader:start -->
-<p align="center"><a href="../../README.md"><img src="../../assets/ky/mark.svg" alt="Home" width="24"/></a> &nbsp; <a href="stage-2.md">한국어</a> &nbsp; · &nbsp; <a href="../../en/README.md">English overview</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Illegal-Dumping-Detection-Project&amp;view=doc&amp;file=docs%2Fversions%2Fstage-2.md"><strong>웹에서 보기 ↗</strong></a></p>
-<p align="center"><a href="#reading-level-1"><img src="../../assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="#reading-level-2"><img src="../../assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="#reading-level-3"><img src="../../assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="#reading-level-4"><img src="../../assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="#reading-level-5"><img src="../../assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="../../assets/ky/rule.svg" alt="" width="560"/></p>
+<p><a href="../../README.md">프로젝트</a> &nbsp;·&nbsp; <a href="stage-2.md">한국어</a> &nbsp;·&nbsp; <a href="../../en/README.md">English overview</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Illegal-Dumping-Detection-Project&amp;view=doc&amp;file=docs%2Fversions%2Fstage-2.md">웹에서 보기 ↗</a></p>
+<p><a href="#reading-level-1">LEVEL 1</a> &nbsp;·&nbsp; <a href="#reading-level-2">LEVEL 2</a> &nbsp;·&nbsp; <a href="#reading-level-3">LEVEL 3</a> &nbsp;·&nbsp; <a href="#reading-level-4">LEVEL 4</a> &nbsp;·&nbsp; <a href="#reading-level-5">LEVEL 5</a></p>
 <!-- ky-reader:end -->
 
 <div align="center">
@@ -26,8 +25,6 @@
 <summary><strong>LEVEL 1 · Beginner — 목적과 동작부터</strong></summary>
 
 <a id="reading-level-1"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 1 - Beginner
 
@@ -55,7 +52,7 @@ epoch는 학습 자료를 한 차례 순회하는 단위입니다.
 
 ### LEVEL 1 · 준비하고 확인할 것
 
-**선택한 차수의 노트북·requirements·Docker 및 설정을 확인합니다.**
+선택한 차수의 노트북·requirements·Docker 및 설정을 확인합니다.
 
 데이터셋·학습 가중치·실행 환경은 공개 코드와 별도일 수 있습니다. 이전 차수의 모델을 요구하는 경로는 해당 모델과 계약이 함께 필요합니다.
 
@@ -76,7 +73,7 @@ epoch는 학습 자료를 한 차례 순회하는 단위입니다.
 
 ### LEVEL 1 · 결과와 주의할 범위
 
-**precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함께 읽습니다.**
+precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함께 읽습니다.
 
 객체 탐지, 영상 사건 후보, 실제 투기 행위 판단은 다른 평가 대상입니다. 목표 90%와 완료된 시험 성적을 구분합니다.
 
@@ -88,15 +85,12 @@ epoch는 학습 자료를 한 차례 순회하는 단위입니다.
 
 [자료 폴더](../../2%EC%B0%A8) · [직전 비교·자료 범위](../comparisons/1-to-2.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 2 · Explorer — 구성과 연결 원리</strong></summary>
 
 <a id="reading-level-2"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 2 - Explorer
 
@@ -145,7 +139,7 @@ epoch는 학습 자료를 한 차례 순회하는 단위입니다.
 
 ### LEVEL 2 · 관측과 해석을 구분하기
 
-**precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함께 읽습니다.**
+precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함께 읽습니다.
 
 객체 탐지, 영상 사건 후보, 실제 투기 행위 판단은 다른 평가 대상입니다. 목표 90%와 완료된 시험 성적을 구분합니다.
 
@@ -157,15 +151,12 @@ epoch는 학습 자료를 한 차례 순회하는 단위입니다.
 
 [자료 폴더](../../2%EC%B0%A8) · [직전 비교·자료 범위](../comparisons/1-to-2.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 3 · Practitioner — 준비·실행·결과 확인</strong></summary>
 
 <a id="reading-level-3"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 3 - Practitioner
 
@@ -202,7 +193,7 @@ epoch는 학습 자료를 한 차례 순회하는 단위입니다.
 
 ### LEVEL 3 · 결과와 실패를 확인하기
 
-**precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함께 읽습니다.**
+precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함께 읽습니다.
 
 객체 탐지, 영상 사건 후보, 실제 투기 행위 판단은 다른 평가 대상입니다. 목표 90%와 완료된 시험 성적을 구분합니다.
 
@@ -224,15 +215,12 @@ epoch는 학습 자료를 한 차례 순회하는 단위입니다.
 
 [자료 폴더](../../2%EC%B0%A8) · [직전 비교·자료 범위](../comparisons/1-to-2.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 4 · Advanced — 구현·설계·실패 처리</strong></summary>
 
 <a id="reading-level-4"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 4 - Advanced
 
@@ -262,7 +250,7 @@ epoch는 학습 자료를 한 차례 순회하는 단위입니다.
 
 ### LEVEL 4 · 조건·변경·결과를 함께 검토하기
 
-**선택한 차수의 노트북·requirements·Docker 및 설정을 확인합니다.**
+선택한 차수의 노트북·requirements·Docker 및 설정을 확인합니다.
 
 데이터셋·학습 가중치·실행 환경은 공개 코드와 별도일 수 있습니다. 이전 차수의 모델을 요구하는 경로는 해당 모델과 계약이 함께 필요합니다.
 
@@ -306,19 +294,14 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 <a id="reading-level-5"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## LEVEL 5 - Expert
 
 기존의 전체 설명·표·코드·함수 참조·파일별 비교는 아래에 그대로 이어집니다. [자료 폴더](../../2%EC%B0%A8) · [직전 비교·자료 범위](../comparisons/1-to-2.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 <!-- reading-levels:end -->
 
-
 [프로젝트](../../README.md) · [전체 차수](../REVISION_INDEX.md) · [원본 자료](../../2%EC%B0%A8) · [← 이전: 1차](stage-1.md) · [다음: 최종/3차 →](stage-3.md)
 
 <a name="-목적과-이-차수의-역할"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 목적과 이 차수의 역할
 
@@ -327,8 +310,6 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 <a name="features"></a>
 
 <a name="-핵심-기능과-보존-범위"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 핵심 기능과 보존 범위
 
@@ -350,10 +331,7 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 코드 존재와 실제 CCTV 행위 정확도 검증 완료는 다릅니다.
 
-
 <a name="-입력처리출력"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 입력·처리·출력
 
@@ -366,8 +344,6 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 <a name="usage"></a>
 
 <a name="️-화면과-사용-흐름"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 화면과 사용 흐름
 
@@ -382,8 +358,6 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 <a name="-실제-자료-구성"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 실제 자료 구성
 
 | 경로 | 자료 종류 |
@@ -392,8 +366,6 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 | **[illegal_dumping_detector.ipynb](../../2%EC%B0%A8/illegal_dumping_detector.ipynb)** | IPYNB 파일 |
 
 <a name="-주요-모듈과-코드-읽기"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 주요 모듈과 코드 읽기
 
@@ -405,11 +377,9 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 <a name="-설치-환경과-실행사용법"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 설치 환경과 실행·사용법
 
-**선택한 차수의 노트북·requirements·Docker 및 설정을 확인합니다.**
+선택한 차수의 노트북·requirements·Docker 및 설정을 확인합니다.
 
 데이터셋·학습 가중치·실행 환경은 공개 코드와 별도일 수 있습니다. 이전 차수의 모델을 요구하는 경로는 해당 모델과 계약이 함께 필요합니다.
 
@@ -431,17 +401,13 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 <a name="-처리-결과와-출력-읽기"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 처리 결과와 출력 읽기
 
-**precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함께 읽습니다.**
+precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함께 읽습니다.
 
 객체 탐지, 영상 사건 후보, 실제 투기 행위 판단은 다른 평가 대상입니다. 목표 90%와 완료된 시험 성적을 구분합니다.
 
 <a name="️-제약과-문제-해결"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 제약과 문제 해결
 
@@ -455,8 +421,6 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 <a name="-직전-자료와-전체-비교"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 직전 자료와 전체 비교
 
 1차에서 2차로 이어지는 실제 파일 비교입니다.
@@ -466,4 +430,3 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 추가·수정·삭제, 주석·공백·개행과 바이너리 크기·해시는 연결된 원래 비교 자료에서 확인합니다.
 
 </details>
-

@@ -1,7 +1,6 @@
 <!-- ky-reader:start -->
-<p align="center"><a href="../../README.md"><img src="../../assets/ky/mark.svg" alt="Home" width="24"/></a> &nbsp; <a href="round-11.md">한국어</a> &nbsp; · &nbsp; <a href="../../en/README.md">English overview</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Illegal-Dumping-Detection-Project&amp;view=doc&amp;file=docs%2Fversions%2Fround-11.md"><strong>웹에서 보기 ↗</strong></a></p>
-<p align="center"><a href="#reading-level-1"><img src="../../assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="#reading-level-2"><img src="../../assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="#reading-level-3"><img src="../../assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="#reading-level-4"><img src="../../assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="#reading-level-5"><img src="../../assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="../../assets/ky/rule.svg" alt="" width="560"/></p>
+<p><a href="../../README.md">프로젝트</a> &nbsp;·&nbsp; <a href="round-11.md">한국어</a> &nbsp;·&nbsp; <a href="../../en/README.md">English overview</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Illegal-Dumping-Detection-Project&amp;view=doc&amp;file=docs%2Fversions%2Fround-11.md">웹에서 보기 ↗</a></p>
+<p><a href="#reading-level-1">LEVEL 1</a> &nbsp;·&nbsp; <a href="#reading-level-2">LEVEL 2</a> &nbsp;·&nbsp; <a href="#reading-level-3">LEVEL 3</a> &nbsp;·&nbsp; <a href="#reading-level-4">LEVEL 4</a> &nbsp;·&nbsp; <a href="#reading-level-5">LEVEL 5</a></p>
 <!-- ky-reader:end -->
 
 <div align="center">
@@ -26,8 +25,6 @@
 <summary><strong>LEVEL 1 · Beginner — 목적과 동작부터</strong></summary>
 
 <a id="reading-level-1"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 1 - Beginner
 
@@ -85,7 +82,7 @@ python -B -X utf8 11차/recover.py --pipeline 7차/worker.py --start
 
 #### LEVEL 1 · 2026-11-02 · 고정 실험 계약을 보존하는 복구 실행기
 
-**7차 원자료 수신의 범위 경과 제한과 재시도 소진을 다루기 위해 별도 실행기를 추가했습니다.**
+7차 원자료 수신의 범위 경과 제한과 재시도 소진을 다루기 위해 별도 실행기를 추가했습니다.
 
 이번 구현은 7차·10차 제품 코드를 수정하거나 준비·학습 계약을 현재 값으로 갱신하지 않습니다. 기존 파일·부분 파일·원장·모델·체크포인트를 보존합니다.
 
@@ -107,7 +104,6 @@ python -B -X utf8 11차/recover.py --pipeline 7차/worker.py --start
 | **[verify_sources.py](../../11%EC%B0%A8/verify_sources.py)** | `--expected-digest`, `--print-digest` |
 
 각 옵션의 기본 값·필수값·부작용은 해당 main과 인자 정의를 함께 확인합니다.
-
 
 <details>
 <summary><strong>함수 역할·기본값·입력 거부 조건의 세부 참조</strong></summary>
@@ -217,9 +213,7 @@ python -B -X utf8 11차/recover.py --pipeline 7차/worker.py --start
 
 **오류 메시지:** 부분 파일을 모두 기록하지 못했습니다.
 
-
 #### LEVEL 1 · [verify_sources.py](../../11%EC%B0%A8/verify_sources.py)
-
 
 **설정·옵션:** [`--expected-digest`](../../11%EC%B0%A8/verify_sources.py#L43)
 
@@ -237,7 +231,6 @@ python -B -X utf8 11차/recover.py --pipeline 7차/worker.py --start
 
 **코드의 선언:** `정의=('README.md', 'docs/복구설계.md', 'original-baseline.json', 'recover.py', 'tests/test_recover.py', 'verify_sources.py', '변경기록.md')`
 
-
 **거부 조건:** [`args.expected_digest and (not re.fullmatch(r'[0-9a-f]{64}', args.expected_digest) or digest != args.expected_digest)`](../../11%EC%B0%A8/verify_sources.py#L49)
 
 **오류 메시지:** 외부 검사 명세에 고정한 11차 해시와 다릅니다.
@@ -249,7 +242,6 @@ python -B -X utf8 11차/recover.py --pipeline 7차/worker.py --start
 **거부 조건:** [`path.is_symlink() or getattr(path, 'is_junction', lambda: False)()`](../../11%EC%B0%A8/verify_sources.py#L32)
 
 **오류 메시지:** 제품 경로의 링크를 허용하지 않습니다.
-
 
 </details>
 
@@ -272,15 +264,12 @@ python -B -X utf8 11차/recover.py --pipeline 7차/worker.py --start
 
 [자료 폴더](../../11%EC%B0%A8) · [직전 비교·자료 범위](../comparisons/10-to-11.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 2 · Explorer — 구성과 연결 원리</strong></summary>
 
 <a id="reading-level-2"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 2 - Explorer
 
@@ -345,7 +334,7 @@ python -B -X utf8 11차/recover.py --pipeline 7차/worker.py --start
 
 #### LEVEL 2 · 2026-11-02 · 고정 실험 계약을 보존하는 복구 실행기
 
-**7차 원자료 수신의 범위 경과 제한과 재시도 소진을 다루기 위해 별도 실행기를 추가했습니다.**
+7차 원자료 수신의 범위 경과 제한과 재시도 소진을 다루기 위해 별도 실행기를 추가했습니다.
 
 이번 구현은 7차·10차 제품 코드를 수정하거나 준비·학습 계약을 현재 값으로 갱신하지 않습니다. 기존 파일·부분 파일·원장·모델·체크포인트를 보존합니다.
 
@@ -367,7 +356,6 @@ python -B -X utf8 11차/recover.py --pipeline 7차/worker.py --start
 | **[verify_sources.py](../../11%EC%B0%A8/verify_sources.py)** | `--expected-digest`, `--print-digest` |
 
 각 옵션의 기본 값·필수값·부작용은 해당 main과 인자 정의를 함께 확인합니다.
-
 
 <details>
 <summary><strong>함수 역할·기본값·입력 거부 조건의 세부 참조</strong></summary>
@@ -477,9 +465,7 @@ python -B -X utf8 11차/recover.py --pipeline 7차/worker.py --start
 
 **오류 메시지:** 부분 파일을 모두 기록하지 못했습니다.
 
-
 #### LEVEL 2 · [verify_sources.py](../../11%EC%B0%A8/verify_sources.py)
-
 
 **설정·옵션:** [`--expected-digest`](../../11%EC%B0%A8/verify_sources.py#L43)
 
@@ -497,7 +483,6 @@ python -B -X utf8 11차/recover.py --pipeline 7차/worker.py --start
 
 **코드의 선언:** `정의=('README.md', 'docs/복구설계.md', 'original-baseline.json', 'recover.py', 'tests/test_recover.py', 'verify_sources.py', '변경기록.md')`
 
-
 **거부 조건:** [`args.expected_digest and (not re.fullmatch(r'[0-9a-f]{64}', args.expected_digest) or digest != args.expected_digest)`](../../11%EC%B0%A8/verify_sources.py#L49)
 
 **오류 메시지:** 외부 검사 명세에 고정한 11차 해시와 다릅니다.
@@ -509,7 +494,6 @@ python -B -X utf8 11차/recover.py --pipeline 7차/worker.py --start
 **거부 조건:** [`path.is_symlink() or getattr(path, 'is_junction', lambda: False)()`](../../11%EC%B0%A8/verify_sources.py#L32)
 
 **오류 메시지:** 제품 경로의 링크를 허용하지 않습니다.
-
 
 </details>
 
@@ -527,15 +511,12 @@ python -B -X utf8 11차/recover.py --pipeline 7차/worker.py --start
 
 [자료 폴더](../../11%EC%B0%A8) · [직전 비교·자료 범위](../comparisons/10-to-11.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 3 · Practitioner — 준비·실행·결과 확인</strong></summary>
 
 <a id="reading-level-3"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 3 - Practitioner
 
@@ -579,7 +560,7 @@ python -B -X utf8 11차/recover.py --pipeline 7차/worker.py --start
 
 #### LEVEL 3 · 2026-11-02 · 고정 실험 계약을 보존하는 복구 실행기
 
-**7차 원자료 수신의 범위 경과 제한과 재시도 소진을 다루기 위해 별도 실행기를 추가했습니다.**
+7차 원자료 수신의 범위 경과 제한과 재시도 소진을 다루기 위해 별도 실행기를 추가했습니다.
 
 이번 구현은 7차·10차 제품 코드를 수정하거나 준비·학습 계약을 현재 값으로 갱신하지 않습니다. 기존 파일·부분 파일·원장·모델·체크포인트를 보존합니다.
 
@@ -601,7 +582,6 @@ python -B -X utf8 11차/recover.py --pipeline 7차/worker.py --start
 | **[verify_sources.py](../../11%EC%B0%A8/verify_sources.py)** | `--expected-digest`, `--print-digest` |
 
 각 옵션의 기본 값·필수값·부작용은 해당 main과 인자 정의를 함께 확인합니다.
-
 
 <details>
 <summary><strong>함수 역할·기본값·입력 거부 조건의 세부 참조</strong></summary>
@@ -711,9 +691,7 @@ python -B -X utf8 11차/recover.py --pipeline 7차/worker.py --start
 
 **오류 메시지:** 부분 파일을 모두 기록하지 못했습니다.
 
-
 #### LEVEL 3 · [verify_sources.py](../../11%EC%B0%A8/verify_sources.py)
-
 
 **설정·옵션:** [`--expected-digest`](../../11%EC%B0%A8/verify_sources.py#L43)
 
@@ -731,7 +709,6 @@ python -B -X utf8 11차/recover.py --pipeline 7차/worker.py --start
 
 **코드의 선언:** `정의=('README.md', 'docs/복구설계.md', 'original-baseline.json', 'recover.py', 'tests/test_recover.py', 'verify_sources.py', '변경기록.md')`
 
-
 **거부 조건:** [`args.expected_digest and (not re.fullmatch(r'[0-9a-f]{64}', args.expected_digest) or digest != args.expected_digest)`](../../11%EC%B0%A8/verify_sources.py#L49)
 
 **오류 메시지:** 외부 검사 명세에 고정한 11차 해시와 다릅니다.
@@ -743,7 +720,6 @@ python -B -X utf8 11차/recover.py --pipeline 7차/worker.py --start
 **거부 조건:** [`path.is_symlink() or getattr(path, 'is_junction', lambda: False)()`](../../11%EC%B0%A8/verify_sources.py#L32)
 
 **오류 메시지:** 제품 경로의 링크를 허용하지 않습니다.
-
 
 </details>
 
@@ -780,15 +756,12 @@ python -B -X utf8 11차/recover.py --pipeline 7차/worker.py --start
 
 [자료 폴더](../../11%EC%B0%A8) · [직전 비교·자료 범위](../comparisons/10-to-11.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 4 · Advanced — 구현·설계·실패 처리</strong></summary>
 
 <a id="reading-level-4"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 4 - Advanced
 
@@ -850,7 +823,7 @@ python -B -X utf8 11차/recover.py --pipeline 7차/worker.py --start
 
 #### LEVEL 4 · 2026-11-02 · 고정 실험 계약을 보존하는 복구 실행기
 
-**7차 원자료 수신의 범위 경과 제한과 재시도 소진을 다루기 위해 별도 실행기를 추가했습니다.**
+7차 원자료 수신의 범위 경과 제한과 재시도 소진을 다루기 위해 별도 실행기를 추가했습니다.
 
 이번 구현은 7차·10차 제품 코드를 수정하거나 준비·학습 계약을 현재 값으로 갱신하지 않습니다. 기존 파일·부분 파일·원장·모델·체크포인트를 보존합니다.
 
@@ -872,7 +845,6 @@ python -B -X utf8 11차/recover.py --pipeline 7차/worker.py --start
 | **[verify_sources.py](../../11%EC%B0%A8/verify_sources.py)** | `--expected-digest`, `--print-digest` |
 
 각 옵션의 기본 값·필수값·부작용은 해당 main과 인자 정의를 함께 확인합니다.
-
 
 <details>
 <summary><strong>함수 역할·기본값·입력 거부 조건의 세부 참조</strong></summary>
@@ -982,9 +954,7 @@ python -B -X utf8 11차/recover.py --pipeline 7차/worker.py --start
 
 **오류 메시지:** 부분 파일을 모두 기록하지 못했습니다.
 
-
 #### LEVEL 4 · [verify_sources.py](../../11%EC%B0%A8/verify_sources.py)
-
 
 **설정·옵션:** [`--expected-digest`](../../11%EC%B0%A8/verify_sources.py#L43)
 
@@ -1002,7 +972,6 @@ python -B -X utf8 11차/recover.py --pipeline 7차/worker.py --start
 
 **코드의 선언:** `정의=('README.md', 'docs/복구설계.md', 'original-baseline.json', 'recover.py', 'tests/test_recover.py', 'verify_sources.py', '변경기록.md')`
 
-
 **거부 조건:** [`args.expected_digest and (not re.fullmatch(r'[0-9a-f]{64}', args.expected_digest) or digest != args.expected_digest)`](../../11%EC%B0%A8/verify_sources.py#L49)
 
 **오류 메시지:** 외부 검사 명세에 고정한 11차 해시와 다릅니다.
@@ -1014,7 +983,6 @@ python -B -X utf8 11차/recover.py --pipeline 7차/worker.py --start
 **거부 조건:** [`path.is_symlink() or getattr(path, 'is_junction', lambda: False)()`](../../11%EC%B0%A8/verify_sources.py#L32)
 
 **오류 메시지:** 제품 경로의 링크를 허용하지 않습니다.
-
 
 </details>
 
@@ -1046,19 +1014,14 @@ python -B -X utf8 11차/recover.py --pipeline 7차/worker.py --start
 
 <a id="reading-level-5"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## LEVEL 5 - Expert
 
 기존의 전체 설명·표·코드·함수 참조·파일별 비교는 아래에 그대로 이어집니다. [자료 폴더](../../11%EC%B0%A8) · [직전 비교·자료 범위](../comparisons/10-to-11.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 <!-- reading-levels:end -->
 
-
 [프로젝트](../../README.md) · [전체 차수](../REVISION_INDEX.md) · [원본 자료](../../11%EC%B0%A8) · [← 이전: 10차](round-10.md) · [다음: 12차 →](round-12.md)
 
 <a name="-목적과-이-차수의-역할"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 목적과 이 차수의 역할
 
@@ -1068,18 +1031,13 @@ python -B -X utf8 11차/recover.py --pipeline 7차/worker.py --start
 
 <a name="-핵심-기능과-보존-범위"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 핵심 기능과 보존 범위
 
 **항목:** 1
 
 **이 차수에서 확인할 내용:** 7차의 부분 수신을 보존해 단계적으로 다시 받고, 검증된 공식 원 자료를 확보한 뒤 원래 준비·학습 절차를 호출하는 별도 도구입니다. 10차 화면과 기존 7차 원본 코드는 보존합니다. 2026-11-02 문서 작성 시점의 검사는 통제된 회귀 검사이며 장기 수신이나 GPU 학습 완료와 구분합니다.
 
-
 <a name="-입력처리출력"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 입력·처리·출력
 
@@ -1093,8 +1051,6 @@ python -B -X utf8 11차/recover.py --pipeline 7차/worker.py --start
 
 <a name="️-화면과-사용-흐름"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 화면과 사용 흐름
 
 1.
@@ -1107,8 +1063,6 @@ python -B -X utf8 11차/recover.py --pipeline 7차/worker.py --start
 <a name="structure"></a>
 
 <a name="-실제-자료-구성"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 실제 자료 구성
 
@@ -1124,8 +1078,6 @@ python -B -X utf8 11차/recover.py --pipeline 7차/worker.py --start
 
 <a name="-주요-모듈과-코드-읽기"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 주요 모듈과 코드 읽기
 
 | 파일 | 원문에 정의된 역할·구성 |
@@ -1137,8 +1089,6 @@ python -B -X utf8 11차/recover.py --pipeline 7차/worker.py --start
 <a name="setup"></a>
 
 <a name="-설치-환경과-실행사용법"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 설치 환경과 실행·사용법
 
@@ -1182,7 +1132,7 @@ python -B -X utf8 11차/recover.py --pipeline 7차/worker.py --start
 
 ### 2026-11-02 · 고정 실험 계약을 보존하는 복구 실행기
 
-**7차 원자료 수신의 범위 경과 제한과 재시도 소진을 다루기 위해 별도 실행기를 추가했습니다.**
+7차 원자료 수신의 범위 경과 제한과 재시도 소진을 다루기 위해 별도 실행기를 추가했습니다.
 
 이번 구현은 7차·10차 제품 코드를 수정하거나 준비·학습 계약을 현재 값으로 갱신하지 않습니다. 기존 파일·부분 파일·원장·모델·체크포인트를 보존합니다.
 
@@ -1208,7 +1158,6 @@ python -B -X utf8 11차/recover.py --pipeline 7차/worker.py --start
 | **[verify_sources.py](../../11%EC%B0%A8/verify_sources.py)** | `--expected-digest`, `--print-digest` |
 
 각 옵션의 기본 값·필수값·부작용은 해당 main과 인자 정의를 함께 확인합니다.
-
 
 <details>
 <summary><strong>함수 역할·기본값·입력 거부 조건의 세부 참조</strong></summary>
@@ -1318,9 +1267,7 @@ python -B -X utf8 11차/recover.py --pipeline 7차/worker.py --start
 
 **오류 메시지:** 부분 파일을 모두 기록하지 못했습니다.
 
-
 ### [verify_sources.py](../../11%EC%B0%A8/verify_sources.py)
-
 
 **설정·옵션:** [`--expected-digest`](../../11%EC%B0%A8/verify_sources.py#L43)
 
@@ -1338,7 +1285,6 @@ python -B -X utf8 11차/recover.py --pipeline 7차/worker.py --start
 
 **코드의 선언:** `정의=('README.md', 'docs/복구설계.md', 'original-baseline.json', 'recover.py', 'tests/test_recover.py', 'verify_sources.py', '변경기록.md')`
 
-
 **거부 조건:** [`args.expected_digest and (not re.fullmatch(r'[0-9a-f]{64}', args.expected_digest) or digest != args.expected_digest)`](../../11%EC%B0%A8/verify_sources.py#L49)
 
 **오류 메시지:** 외부 검사 명세에 고정한 11차 해시와 다릅니다.
@@ -1351,14 +1297,11 @@ python -B -X utf8 11차/recover.py --pipeline 7차/worker.py --start
 
 **오류 메시지:** 제품 경로의 링크를 허용하지 않습니다.
 
-
 </details>
 
 <a name="results"></a>
 
 <a name="-처리-결과와-출력-읽기"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 처리 결과와 출력 읽기
 
@@ -1367,8 +1310,6 @@ python -B -X utf8 11차/recover.py --pipeline 7차/worker.py --start
 학습·평가 완료와 별도입니다.
 
 <a name="️-제약과-문제-해결"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 제약과 문제 해결
 
@@ -1381,8 +1322,6 @@ python -B -X utf8 11차/recover.py --pipeline 7차/worker.py --start
 <a name="changes"></a>
 
 <a name="-직전-자료와-전체-비교"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 직전 자료와 전체 비교
 
@@ -1402,4 +1341,3 @@ python -B -X utf8 11차/recover.py --pipeline 7차/worker.py --start
 [프로젝트](../../README.md) · [전체 차수](../REVISION_INDEX.md) · [원본 자료](../../11%EC%B0%A8) · [← 이전: 10차](round-10.md) · [다음: 12차 →](round-12.md)
 
 </details>
-
