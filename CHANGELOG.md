@@ -1,5 +1,11 @@
 # 변경 기록
 
+<!-- portfolio-doc-nav:start -->
+
+[프로젝트 개요](README.md) · [포트폴리오에서 보기 ↗](https://puvkid.github.io/PUVKID/?lang=ko#project=Illegal-Dumping-Detection-Project&view=doc&file=CHANGELOG.md)
+
+<!-- portfolio-doc-nav:end -->
+
 ## 2026-11-20·13차 복구와 14차 DMF 적용
 
 - 13차 복구 도구와 직전 비교를 공개 탐색에 연결했습니다.

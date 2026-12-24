@@ -1,7 +1,12 @@
-<!-- ky-reader:start -->
-<p><a href="../../README.md">프로젝트</a> &nbsp;·&nbsp; <a href="round-14.md">한국어</a> &nbsp;·&nbsp; <a href="../../en/README.md">English overview</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Illegal-Dumping-Detection-Project&amp;view=doc&amp;file=docs%2Fversions%2Fround-14.md">웹에서 보기 ↗</a></p>
-<p><a href="#reading-level-1">LEVEL 1</a> &nbsp;·&nbsp; <a href="#reading-level-2">LEVEL 2</a> &nbsp;·&nbsp; <a href="#reading-level-3">LEVEL 3</a> &nbsp;·&nbsp; <a href="#reading-level-4">LEVEL 4</a> &nbsp;·&nbsp; <a href="#reading-level-5">LEVEL 5</a></p>
-<!-- ky-reader:end -->
+<!-- portfolio-doc-nav:start -->
+
+[프로젝트 개요](../../README.md) · [포트폴리오에서 보기 ↗](https://puvkid.github.io/PUVKID/?lang=ko#project=Illegal-Dumping-Detection-Project&view=doc&file=docs%2Fversions%2Fround-14.md)
+
+**읽기 수준** · [1 입문](#user-content-reading-level-1) · [2 초급](#user-content-reading-level-2) · [3 중급](#user-content-reading-level-3) · [4 고급](#user-content-reading-level-4) · [5 전문가](#user-content-reading-level-5)
+
+[한국어](round-14.md) · [English overview](../../en/README.md)
+
+<!-- portfolio-doc-nav:end -->
 
 # 14차 ICT 안전 프로젝트의 DMF 문서 무결성 적용
 
@@ -12,7 +17,9 @@
 
 <a id="reading-level-1"></a>
 
-## LEVEL 1 - Beginner
+<a id="level-1---beginner"></a>
+
+## 레벨 1 · 입문
 
 프로젝트 설명에 메모를 덧붙이는 일과 개인정보 보호 원칙을 지우는 일은 다르게 다뤄야 합니다. 14차는 문서 네 개가 어떻게 바뀌었는지 확인하는 로컬 검사입니다.
 
@@ -83,7 +90,9 @@ python -B -X utf8 -m unittest discover -s "14차/tests" -v
 
 <a id="reading-level-2"></a>
 
-## LEVEL 2 - Explorer
+<a id="level-2---explorer"></a>
+
+## 레벨 2 · 초급
 
 문서의 바이트 → 모듈 → manifest와 불변 봉인 → 버전 → 감사 행이 연결되는 구조입니다.
 
@@ -154,7 +163,9 @@ python -B -X utf8 -m unittest discover -s "14차/tests" -v
 
 <a id="reading-level-3"></a>
 
-## LEVEL 3 - Practitioner
+<a id="level-3---practitioner"></a>
+
+## 레벨 3 · 중급
 
 재현자는 고정 DMF 20 파일과 입력 네 문서 및 Python 3.10 이상을 준비합니다.
 
@@ -230,7 +241,9 @@ python -B -X utf8 -m unittest discover -s "14차/tests" -v
 
 <a id="reading-level-4"></a>
 
-## LEVEL 4 - Advanced
+<a id="level-4---advanced"></a>
+
+## 레벨 4 · 고급
 
 어댑터의 신뢰 시작점은 코드에 고정한 정책 SHA와 정책의 commit/tree·20 파일 바이트입니다.
 
@@ -300,7 +313,9 @@ python -B -X utf8 -m unittest discover -s "14차/tests" -v
 
 <a id="reading-level-5"></a>
 
-## LEVEL 5 - Expert
+<a id="level-5---expert"></a>
+
+## 레벨 5 · 전문가
 
 검토 기준은 leecursion/DMF 커밋 cf550e3b2ceb0946ba89f64e43b7d6c2f5164383과 tree 906a2d35af5abe9449a417f2e3dbc740abb0e4e8 및 [20파일 고정 정책](../../14차/configs/DMF고정해시.json)입니다.
 
@@ -388,7 +403,7 @@ CCTV 불법 쓰레기 탐지 프로젝트의 설명과 안전 경계, 보존된 
 
 <a id="readme-reading-level-1"></a>
 
-## LEVEL 1 - Beginner
+## 레벨 1 · 입문
 
 쓰레기 탐지 프로그램의 설명을 고치더라도 개인정보 공개 금지나 평가 원칙까지 함께 바뀌어서는 안 됩니다.
 
@@ -419,7 +434,7 @@ CCTV 불법 쓰레기 탐지 프로젝트의 설명과 안전 경계, 보존된 
 
 <a id="readme-reading-level-2"></a>
 
-## LEVEL 2 - Explorer
+## 레벨 2 · 초급
 
 **DMF는 문서를 모듈 참조의 순서 있는 묶음으로 표현합니다.**
 
@@ -445,7 +460,7 @@ CCTV 불법 쓰레기 탐지 프로젝트의 설명과 안전 경계, 보존된 
 
 <a id="readme-reading-level-3"></a>
 
-## LEVEL 3 - Practitioner
+## 레벨 3 · 중급
 
 Python 표준 라이브러리만 사용하므로 패키지 설치 없이 실행합니다. [사용법](../../14차/docs/사용법.md)의 명령은 프로젝트 루트에서 실행하며 원본 DMF는 정확한 커밋의 20 파일이어야합니다. `configs/입력명세.json`에 선택된 네 입력만 읽습니다.
 
@@ -469,7 +484,7 @@ Python 표준 라이브러리만 사용하므로 패키지 설치 없이 실행�
 
 <a id="readme-reading-level-4"></a>
 
-## LEVEL 4 - Advanced
+## 레벨 4 · 고급
 
 연결 코드는 원본 소스의 재구현 대신 고정 원본을 검사한 뒤 API를 임포트합니다. 20 파일의 SHA-256·크기·Git blob SHA-1을 대조하고 실제 임포트된 7 파일의 경로와 SHA를 결과에 남깁니다.
 
@@ -493,7 +508,7 @@ Python 표준 라이브러리만 사용하므로 패키지 설치 없이 실행�
 
 <a id="readme-reading-level-5"></a>
 
-## LEVEL 5 - Expert
+## 레벨 5 · 전문가
 
 기준 원본은 leecursion/DMF의 커밋 `cf550e3b2ceb0946ba89f64e43b7d6c2f5164383`, Git tree `906a2d35af5abe9449a417f2e3dbc740abb0e4e8`입니다. [고정 해시 정책](../../14차/configs/DMF고정해시.json)은 원본 20개 파일의 크기·Git blob·SHA를 담고 원문 코드는 포함하지 않습니다.
 

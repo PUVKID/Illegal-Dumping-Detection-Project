@@ -1,7 +1,12 @@
-<!-- ky-reader:start -->
-<p><a href="../../README.md">프로젝트</a> &nbsp;·&nbsp; <a href="round-13.md">한국어</a> &nbsp;·&nbsp; <a href="../../en/README.md">English overview</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Illegal-Dumping-Detection-Project&amp;view=doc&amp;file=docs%2Fversions%2Fround-13.md">웹에서 보기 ↗</a></p>
-<p><a href="#reading-level-1">LEVEL 1</a> &nbsp;·&nbsp; <a href="#reading-level-2">LEVEL 2</a> &nbsp;·&nbsp; <a href="#reading-level-3">LEVEL 3</a> &nbsp;·&nbsp; <a href="#reading-level-4">LEVEL 4</a> &nbsp;·&nbsp; <a href="#reading-level-5">LEVEL 5</a></p>
-<!-- ky-reader:end -->
+<!-- portfolio-doc-nav:start -->
+
+[프로젝트 개요](../../README.md) · [포트폴리오에서 보기 ↗](https://puvkid.github.io/PUVKID/?lang=ko#project=Illegal-Dumping-Detection-Project&view=doc&file=docs%2Fversions%2Fround-13.md)
+
+**읽기 수준** · [1 입문](#user-content-reading-level-1) · [2 초급](#user-content-reading-level-2) · [3 중급](#user-content-reading-level-3) · [4 고급](#user-content-reading-level-4) · [5 전문가](#user-content-reading-level-5)
+
+[한국어](round-13.md) · [English overview](../../en/README.md)
+
+<!-- portfolio-doc-nav:end -->
 
 # 13차 원본 ID 복구와 실효 실행 계약
 
@@ -12,7 +17,9 @@
 
 <a id="reading-level-1"></a>
 
-## LEVEL 1 - Beginner
+<a id="level-1---beginner"></a>
+
+## 레벨 1 · 입문
 
 사진을 준비하다가 멈춘 원인은 과거에 저장한 사진 이름과 다음 준비 코드가 알아보는 이름이 달랐기 때문입니다.
 
@@ -88,7 +95,9 @@ Docker에서는 43개를 통과한 기록이 있습니다.
 
 <a id="reading-level-2"></a>
 
-## LEVEL 2 - Explorer
+<a id="level-2---explorer"></a>
+
+## 레벨 2 · 초급
 
 복구의 핵심은 파일명에서 얻은 ID와 공식 주석의 ID를 연결하고, 그 연결에 사용한 코드까지 고정하는 것입니다.
 
@@ -170,7 +179,9 @@ ID 합집합은 공식 대응의 집계입니다.
 
 <a id="reading-level-3"></a>
 
-## LEVEL 3 - Practitioner
+<a id="level-3---practitioner"></a>
+
+## 레벨 3 · 중급
 
 재현에는 기존 7차 동결 설치와 보존된 공식 입력·완성 캐시·모델이 필요합니다.
 
@@ -246,7 +257,9 @@ GPU 학습 완료와 최종 성능은 이 검사로 판정할 수 없고 90% 달
 
 <a id="reading-level-4"></a>
 
-## LEVEL 4 - Advanced
+<a id="level-4---advanced"></a>
+
+## 레벨 4 · 고급
 
 정적 파생 본은 7차 prepare_dataset.py를 보존하고 check_overlay의 전체 텍스트·AST 비교로 변경 범위를 제한합니다.
 
@@ -316,7 +329,9 @@ GPU 학습 완료와 최종 성능은 이 검사로 판정할 수 없고 90% 달
 
 <a id="reading-level-5"></a>
 
-## LEVEL 5 - Expert
+<a id="level-5---expert"></a>
+
+## 레벨 5 · 전문가
 
 전문 검토에서는 보존 baseline과 파생 제품 canonical의 역할을 분리합니다. verify_sources는 원본·의존성 해시와 제품 UTF-8/Python·JSON 해석을 검사하고, check_overlay는 import·ROOT·ID 매칭 호출·원본 SHA 표현의 네 텍스트 치환 및 AST 변화만 허용합니다.
 

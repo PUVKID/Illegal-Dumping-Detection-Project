@@ -2,6 +2,14 @@
 <a name="illegal-dumping-detection-project"></a>
 <p><a href="https://puvkid.github.io/PUVKID/?lang=en#project=Illegal-Dumping-Detection-Project"><img alt="PUVKID" src="https://raw.githubusercontent.com/PUVKID/PUVKID/main/assets/pages-style/v1/logo.svg" width="38" /></a></p>
 <h1 id="project-title">Illegal Dumping Detection</h1>
+
+<!-- portfolio-doc-nav:start -->
+
+[한국어](../README.md) · [English](README.md) · [View portfolio ↗](https://puvkid.github.io/PUVKID/?lang=en#project=Illegal-Dumping-Detection-Project&view=rounds)
+
+**Reading levels** · [1 Beginner](docs/levels/level1.md) · [2 Explorer](docs/levels/level2.md) · [3 Practitioner](docs/levels/level3.md) · [4 Advanced](docs/levels/level4.md) · [5 Expert](docs/levels/level5.md)
+
+<!-- portfolio-doc-nav:end -->
 <p>Relate stationary objects to departing people to identify events for review.</p>
 <p><a href="https://puvkid.github.io/PUVKID/?lang=en#project=Illegal-Dumping-Detection-Project">Open portfolio ↗</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=en#project=Illegal-Dumping-Detection-Project&amp;view=rounds">Revisions</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=en#project=Illegal-Dumping-Detection-Project&amp;view=docs">Documents</a> &nbsp;·&nbsp; <a href="../README.md">한국어</a> &nbsp;·&nbsp; <a href="README.md">English</a></p>
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PUVKID/PUVKID/main/assets/pages-style/v1/Illegal-Dumping-Detection-Project-dark.svg" /><img alt="Video input → Detect people and objects → Track object positions → Check object dwell → Check person departure → Log event for review" src="https://raw.githubusercontent.com/PUVKID/PUVKID/main/assets/pages-style/v1/Illegal-Dumping-Detection-Project-light.svg" width="540" /></picture></p>
