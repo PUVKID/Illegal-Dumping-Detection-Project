@@ -71,7 +71,7 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 #### LEVEL 1 · 실행 조건
 
-현재 운영 환경은 Windows D:/2026/월요일 PBL/7차, Docker 컨테이너 2026 과/workspace/2026 마운트,/opt/venvs/torch/bin/python입니다.
+당시 실행 환경은 Windows의 7차 작업 폴더와 Docker 컨테이너였다. 작업 폴더는 컨테이너의 /workspace/2026에 마운트했고, Python은 /opt/venvs/torch/bin/python을 사용했다.
 
 기존 모델·자료·5차 결과가 필요하고 이 저장소에는 모델·데이터·EXE·로그·인증 정보·개인 지침을 포함하지 않습니다.
 
@@ -552,7 +552,7 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 #### LEVEL 2 · 실행 조건
 
-현재 운영 환경은 Windows D:/2026/월요일 PBL/7차, Docker 컨테이너 2026 과/workspace/2026 마운트,/opt/venvs/torch/bin/python입니다.
+당시 실행 환경은 Windows의 7차 작업 폴더와 Docker 컨테이너였다. 작업 폴더는 컨테이너의 /workspace/2026에 마운트했고, Python은 /opt/venvs/torch/bin/python을 사용했다.
 
 기존 모델·자료·5차 결과가 필요하고 이 저장소에는 모델·데이터·EXE·로그·인증 정보·개인 지침을 포함하지 않습니다.
 
@@ -1005,7 +1005,7 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 #### LEVEL 3 · 실행 조건
 
-현재 운영 환경은 Windows D:/2026/월요일 PBL/7차, Docker 컨테이너 2026 과/workspace/2026 마운트,/opt/venvs/torch/bin/python입니다.
+당시 실행 환경은 Windows의 7차 작업 폴더와 Docker 컨테이너였다. 작업 폴더는 컨테이너의 /workspace/2026에 마운트했고, Python은 /opt/venvs/torch/bin/python을 사용했다.
 
 기존 모델·자료·5차 결과가 필요하고 이 저장소에는 모델·데이터·EXE·로그·인증 정보·개인 지침을 포함하지 않습니다.
 
@@ -1505,7 +1505,7 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 #### LEVEL 4 · 실행 조건
 
-현재 운영 환경은 Windows D:/2026/월요일 PBL/7차, Docker 컨테이너 2026 과/workspace/2026 마운트,/opt/venvs/torch/bin/python입니다.
+당시 실행 환경은 Windows의 7차 작업 폴더와 Docker 컨테이너였다. 작업 폴더는 컨테이너의 /workspace/2026에 마운트했고, Python은 /opt/venvs/torch/bin/python을 사용했다.
 
 기존 모델·자료·5차 결과가 필요하고 이 저장소에는 모델·데이터·EXE·로그·인증 정보·개인 지침을 포함하지 않습니다.
 
@@ -2051,7 +2051,7 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 ### 실행 조건
 
-현재 운영 환경은 Windows D:/2026/월요일 PBL/7차, Docker 컨테이너 2026 과/workspace/2026 마운트,/opt/venvs/torch/bin/python입니다.
+당시 실행 환경은 Windows의 7차 작업 폴더와 Docker 컨테이너였다. 작업 폴더는 컨테이너의 /workspace/2026에 마운트했고, Python은 /opt/venvs/torch/bin/python을 사용했다.
 
 기존 모델·자료·5차 결과가 필요하고 이 저장소에는 모델·데이터·EXE·로그·인증 정보·개인 지침을 포함하지 않습니다.
 
