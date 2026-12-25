@@ -1,0 +1,47 @@
+# Revision 10 · Three.js experiment dashboard
+
+[Project overview](../../README.md) · [한국어](../../../docs/versions/round-10.md) · [Revision index](../../README.md#public-revisions-and-comparisons)
+
+| Reading level | Detailed evidence |
+| --- | --- |
+| [1 Beginner](#user-content-reading-level-1) · [2 Explorer](#user-content-reading-level-2) · [3 Practitioner](#user-content-reading-level-3) · [4 Advanced](#user-content-reading-level-4) · [5 Expert](#user-content-reading-level-5) | [Korean source](../../../docs/versions/round-10.md) |
+
+<a id="reading-level-1"></a>
+
+## LEVEL 1 · Beginner
+
+The dashboard shows data transfer, preparation, GPU training, validation and final evaluation as separate stages.
+
+[Same level in Korean](../../../docs/versions/round-10.md#user-content-reading-level-1) · [Previous: Revision 9](round-9.md#user-content-reading-level-1) · [Next: Revision 11](round-11.md#user-content-reading-level-1)
+
+<a id="reading-level-2"></a>
+
+## LEVEL 2 · Explorer
+
+Text and color distinguish active, completed, failed, retry and waiting states. Selecting a stage opens an explanation.
+
+[Same level in Korean](../../../docs/versions/round-10.md#user-content-reading-level-2) · [Previous: Revision 9](round-9.md#user-content-reading-level-2) · [Next: Revision 11](round-11.md#user-content-reading-level-2)
+
+<a id="reading-level-3"></a>
+
+## LEVEL 3 · Practitioner
+
+Use the screen validation record for the interface checks. The source record reports 52 Python checks and 21 JavaScript checks.
+
+[Same level in Korean](../../../docs/versions/round-10.md#user-content-reading-level-3) · [Previous: Revision 9](round-9.md#user-content-reading-level-3) · [Next: Revision 11](round-11.md#user-content-reading-level-3)
+
+<a id="reading-level-4"></a>
+
+## LEVEL 4 · Advanced
+
+Per-file progress is separate from experiment-wide progress. Speed and ETA depend on usable measurements.
+
+[Same level in Korean](../../../docs/versions/round-10.md#user-content-reading-level-4) · [Previous: Revision 9](round-9.md#user-content-reading-level-4) · [Next: Revision 11](round-11.md#user-content-reading-level-4)
+
+<a id="reading-level-5"></a>
+
+## LEVEL 5 · Expert
+
+Illustrative values from the design are not experiment results. Final model performance remains unmeasured until final evaluation.
+
+[Same level in Korean](../../../docs/versions/round-10.md#user-content-reading-level-5) · [Previous: Revision 9](round-9.md#user-content-reading-level-5) · [Next: Revision 11](round-11.md#user-content-reading-level-5)

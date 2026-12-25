@@ -4,7 +4,7 @@
 
 **읽기 수준** · [1 입문](#user-content-reading-level-1) · [2 초급](#user-content-reading-level-2) · [3 중급](#user-content-reading-level-3) · [4 고급](#user-content-reading-level-4) · [5 전문가](#user-content-reading-level-5)
 
-[한국어](round-5.md) · [English overview](../../en/README.md)
+**한국어** · [English · Revision 5](../../en/docs/revisions/round-5.md)
 
 <!-- portfolio-doc-nav:end -->
 
@@ -32,6 +32,8 @@
 <summary><strong>LEVEL 1 · Beginner — 목적과 동작부터</strong></summary>
 
 <a id="reading-level-1"></a>
+
+[English · same level](../../en/docs/revisions/round-5.md#user-content-reading-level-1)
 
 <a id="level-1---beginner"></a>
 
@@ -552,6 +554,8 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 <a id="reading-level-2"></a>
 
+[English · same level](../../en/docs/revisions/round-5.md#user-content-reading-level-2)
+
 <a id="level-2---explorer"></a>
 
 ## 레벨 2 · 초급
@@ -1069,6 +1073,8 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 <a id="reading-level-3"></a>
 
+[English · same level](../../en/docs/revisions/round-5.md#user-content-reading-level-3)
+
 <a id="level-3---practitioner"></a>
 
 ## 레벨 3 · 중급
@@ -1585,6 +1591,8 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 <summary><strong>LEVEL 4 · Advanced — 구현·설계·실패 처리</strong></summary>
 
 <a id="reading-level-4"></a>
+
+[English · same level](../../en/docs/revisions/round-5.md#user-content-reading-level-4)
 
 <a id="level-4---advanced"></a>
 
@@ -2116,6 +2124,8 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 <summary><strong>LEVEL 5 · Expert — 근거·프로토콜·한계 검토</strong></summary>
 
 <a id="reading-level-5"></a>
+
+[English · same level](../../en/docs/revisions/round-5.md#user-content-reading-level-5)
 
 <a id="level-5---expert"></a>
 

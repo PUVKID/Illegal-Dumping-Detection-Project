@@ -4,7 +4,7 @@
 
 **읽기 수준** · [1 입문](#user-content-reading-level-1) · [2 초급](#user-content-reading-level-2) · [3 중급](#user-content-reading-level-3) · [4 고급](#user-content-reading-level-4) · [5 전문가](#user-content-reading-level-5)
 
-[한국어](round-13.md) · [English overview](../../en/README.md)
+**한국어** · [English · Revision 13](../../en/docs/revisions/round-13.md)
 
 <!-- portfolio-doc-nav:end -->
 
@@ -16,6 +16,8 @@
 <summary><strong>LEVEL 1 · Beginner — 목적과 동작부터</strong></summary>
 
 <a id="reading-level-1"></a>
+
+[English · same level](../../en/docs/revisions/round-13.md#user-content-reading-level-1)
 
 <a id="level-1---beginner"></a>
 
@@ -94,6 +96,8 @@ Docker에서는 43개를 통과한 기록이 있습니다.
 <summary><strong>LEVEL 2 · Explorer — 구성과 연결 원리</strong></summary>
 
 <a id="reading-level-2"></a>
+
+[English · same level](../../en/docs/revisions/round-13.md#user-content-reading-level-2)
 
 <a id="level-2---explorer"></a>
 
@@ -179,6 +183,8 @@ ID 합집합은 공식 대응의 집계입니다.
 
 <a id="reading-level-3"></a>
 
+[English · same level](../../en/docs/revisions/round-13.md#user-content-reading-level-3)
+
 <a id="level-3---practitioner"></a>
 
 ## 레벨 3 · 중급
@@ -257,6 +263,8 @@ GPU 학습 완료와 최종 성능은 이 검사로 판정할 수 없고 90% 달
 
 <a id="reading-level-4"></a>
 
+[English · same level](../../en/docs/revisions/round-13.md#user-content-reading-level-4)
+
 <a id="level-4---advanced"></a>
 
 ## 레벨 4 · 고급
@@ -328,6 +336,8 @@ GPU 학습 완료와 최종 성능은 이 검사로 판정할 수 없고 90% 달
 <summary><strong>LEVEL 5 · Expert — 근거·프로토콜·한계 검토</strong></summary>
 
 <a id="reading-level-5"></a>
+
+[English · same level](../../en/docs/revisions/round-13.md#user-content-reading-level-5)
 
 <a id="level-5---expert"></a>
 
