@@ -14,6 +14,16 @@ Tracking connects observations over time so the program can distinguish a brief 
 
 [Full project guide](../../README.md) · [Korean level 2](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md)
 
+## Separate detection, review and reporting
+
+| Step | What it records |
+| --- | --- |
+| Object detection | On labeled images, compare detected boxes with reference labels. |
+| Candidate review | In video, follow the object track, nearby person and elapsed time. |
+| Dashboard and reporting | Read the last observed job state or open a report tied to a completed run. |
+
+The single-frame illustration in Final / Revision 4 shows the detection path. The timing evidence belongs to the video review.
+
 ## Public revisions at this level
 
 | Revision | Topic |

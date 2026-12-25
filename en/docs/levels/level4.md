@@ -14,6 +14,10 @@ A missing detection can interrupt a timer even if the object stayed still.
 
 [Full project guide](../../README.md) · [Korean level 4](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md)
 
+## Keep later job states tied to the recorded run
+
+Revision 7 defines precision and recall targets of 90% each and separates its planned external evaluation from earlier tests. Revisions 8–11 track the dashboard, interrupted transfer and controlled recovery. When reviewing their status records, distinguish transfer, preparation, training and final evaluation. Revision 12 produces a report only when the completed run and its artifacts pass the documented checks.
+
 ## Public revisions at this level
 
 | Revision | Topic |

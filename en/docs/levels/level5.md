@@ -14,6 +14,10 @@ Count repeated alerts for one event and measure the delay between departure and 
 
 [Full project guide](../../README.md) · [Korean level 5](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md)
 
+## Keep the evaluation unit explicit
+
+The fixed-image test measures object detections. A video-event evaluation needs separately labeled events, with duplicate alerts and timing counted against each event. The archived report documents the image test; revision 7 sets a goal for later evaluation. Revision 13 verifies image-identifier correspondence, and revision 14 tests document integrity. Each supports a different claim.
+
 ## Public revisions at this level
 
 | Revision | Topic |

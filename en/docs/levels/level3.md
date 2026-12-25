@@ -14,6 +14,10 @@ Check the object track, the person's departure and the elapsed time.
 
 [Full project guide](../../README.md) · [Korean level 3](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md)
 
+## Trace a result back to its test
+
+Read the Final / Final report with its companion CSV. The fixed 150-image test reports precision 61.36%, recall 65.83% and F1 63.52%. The confidence threshold was selected on validation data before the fixed test. The test used confidence 0.17 and IoU 0.50. For a video alert, check the frames before and after the alert and record whether the same object remains in view.
+
 ## Public revisions at this level
 
 | Revision | Topic |

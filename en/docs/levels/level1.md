@@ -16,6 +16,10 @@ A stationary object and a person walking away can flag a scene for review.
 
 </div>
 
+## From video to a review candidate
+
+The first two revisions work with recorded video. Revision 1 groups waste into one class; revision 2 separates bagged and loose waste and looks for persistent changes. A stationary object or a person leaving can bring a scene to an operator’s attention. The operator reviews the surrounding video before deciding what happened.
+
 ## Public revisions at this level
 
 | Revision | Topic |
