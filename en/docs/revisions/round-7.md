@@ -8,6 +8,8 @@
 
 ## Data sources and split rules
 
+[한국어 · 자료 출처와 권리](../../../7%EC%B0%A8/docs/%EC%B6%9C%EC%B2%98%EC%99%80%EC%8B%A4%ED%97%98%EA%B3%84%EC%95%BD.md#%EC%B1%84%ED%83%9D-%EC%9E%90%EB%A3%8C%EC%99%80-%EA%B6%8C%EB%A6%AC)
+
 | Source | Source record and published size | Role in Revision 7 |
 | --- | --- | --- |
 | pLitterStreet | [Zenodo 8288500](https://zenodo.org/records/8288500), CC BY 4.0. The source audit lists 13,064 images and 79,101 annotations. | Training only. The published counts describe the source before the project applies its eligibility rules. |
