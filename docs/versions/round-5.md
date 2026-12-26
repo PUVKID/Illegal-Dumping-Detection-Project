@@ -248,7 +248,7 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 **거부 조건:** [`not isinstance(params.get("resume", False), bool)`](../../5%EC%B0%A8/gpu_worker.py#L144)
 
-**오류 메시지:** 재개 설정은 true 또는 false 여야합니다.
+**오류 메시지:** 재개 설정은 true 또는 false여야 합니다.
 
 **거부 조건:** [`(WORK / "training/final.json").exists()`](../../5%EC%B0%A8/gpu_worker.py#L146)
 
@@ -772,7 +772,7 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 **거부 조건:** [`not isinstance(params.get("resume", False), bool)`](../../5%EC%B0%A8/gpu_worker.py#L144)
 
-**오류 메시지:** 재개 설정은 true 또는 false 여야합니다.
+**오류 메시지:** 재개 설정은 true 또는 false여야 합니다.
 
 **거부 조건:** [`(WORK / "training/final.json").exists()`](../../5%EC%B0%A8/gpu_worker.py#L146)
 
@@ -1270,7 +1270,7 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 **거부 조건:** [`not isinstance(params.get("resume", False), bool)`](../../5%EC%B0%A8/gpu_worker.py#L144)
 
-**오류 메시지:** 재개 설정은 true 또는 false 여야합니다.
+**오류 메시지:** 재개 설정은 true 또는 false여야 합니다.
 
 **거부 조건:** [`(WORK / "training/final.json").exists()`](../../5%EC%B0%A8/gpu_worker.py#L146)
 
@@ -1815,7 +1815,7 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 **거부 조건:** [`not isinstance(params.get("resume", False), bool)`](../../5%EC%B0%A8/gpu_worker.py#L144)
 
-**오류 메시지:** 재개 설정은 true 또는 false 여야합니다.
+**오류 메시지:** 재개 설정은 true 또는 false여야 합니다.
 
 **거부 조건:** [`(WORK / "training/final.json").exists()`](../../5%EC%B0%A8/gpu_worker.py#L146)
 
@@ -2412,7 +2412,7 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 **거부 조건:** [`not isinstance(params.get("resume", False), bool)`](../../5%EC%B0%A8/gpu_worker.py#L144)
 
-**오류 메시지:** 재개 설정은 true 또는 false 여야합니다.
+**오류 메시지:** 재개 설정은 true 또는 false여야 합니다.
 
 **거부 조건:** [`(WORK / "training/final.json").exists()`](../../5%EC%B0%A8/gpu_worker.py#L146)
 

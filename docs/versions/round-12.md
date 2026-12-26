@@ -194,7 +194,7 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 
 **거부 조건:** [`type(op.get(key)) is not int or op[key] &lt; 0`](../../12%EC%B0%A8/report_core.py#L93)
 
-**오류 메시지:** TP/FP/FN은 음수가 아닌 정수여야합니다.
+**오류 메시지:** TP/FP/FN은 음수가 아닌 정수여야 합니다.
 
 **거부 조건:** [`not isinstance(predictions, list) or any(len(p) != 5 or not all(math.isfinite(v) for v in p) for p in predictions)`](../../12%EC%B0%A8/report_core.py#L263)
 
@@ -271,7 +271,7 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 
 **거부 조건:** [`not support.is_relative_to(project / '12차/work')`](../../12%EC%B0%A8/watcher.py#L64)
 
-**오류 메시지:** 비공개 지원 자료는 12차 work 안이어야합니다.
+**오류 메시지:** 비공개 지원 자료는 12차 work 안이어야 합니다.
 
 **거부 조건:** [`output == project / '최종' or output == support`](../../12%EC%B0%A8/watcher.py#L66)
 
@@ -506,7 +506,7 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 
 **거부 조건:** [`type(op.get(key)) is not int or op[key] &lt; 0`](../../12%EC%B0%A8/report_core.py#L93)
 
-**오류 메시지:** TP/FP/FN은 음수가 아닌 정수여야합니다.
+**오류 메시지:** TP/FP/FN은 음수가 아닌 정수여야 합니다.
 
 **거부 조건:** [`not isinstance(predictions, list) or any(len(p) != 5 or not all(math.isfinite(v) for v in p) for p in predictions)`](../../12%EC%B0%A8/report_core.py#L263)
 
@@ -583,7 +583,7 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 
 **거부 조건:** [`not support.is_relative_to(project / '12차/work')`](../../12%EC%B0%A8/watcher.py#L64)
 
-**오류 메시지:** 비공개 지원 자료는 12차 work 안이어야합니다.
+**오류 메시지:** 비공개 지원 자료는 12차 work 안이어야 합니다.
 
 **거부 조건:** [`output == project / '최종' or output == support`](../../12%EC%B0%A8/watcher.py#L66)
 
@@ -784,7 +784,7 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 
 **거부 조건:** [`type(op.get(key)) is not int or op[key] &lt; 0`](../../12%EC%B0%A8/report_core.py#L93)
 
-**오류 메시지:** TP/FP/FN은 음수가 아닌 정수여야합니다.
+**오류 메시지:** TP/FP/FN은 음수가 아닌 정수여야 합니다.
 
 **거부 조건:** [`not isinstance(predictions, list) or any(len(p) != 5 or not all(math.isfinite(v) for v in p) for p in predictions)`](../../12%EC%B0%A8/report_core.py#L263)
 
@@ -861,7 +861,7 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 
 **거부 조건:** [`not support.is_relative_to(project / '12차/work')`](../../12%EC%B0%A8/watcher.py#L64)
 
-**오류 메시지:** 비공개 지원 자료는 12차 work 안이어야합니다.
+**오류 메시지:** 비공개 지원 자료는 12차 work 안이어야 합니다.
 
 **거부 조건:** [`output == project / '최종' or output == support`](../../12%EC%B0%A8/watcher.py#L66)
 
@@ -1123,7 +1123,7 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 
 **거부 조건:** [`type(op.get(key)) is not int or op[key] &lt; 0`](../../12%EC%B0%A8/report_core.py#L93)
 
-**오류 메시지:** TP/FP/FN은 음수가 아닌 정수여야합니다.
+**오류 메시지:** TP/FP/FN은 음수가 아닌 정수여야 합니다.
 
 **거부 조건:** [`not isinstance(predictions, list) or any(len(p) != 5 or not all(math.isfinite(v) for v in p) for p in predictions)`](../../12%EC%B0%A8/report_core.py#L263)
 
@@ -1200,7 +1200,7 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 
 **거부 조건:** [`not support.is_relative_to(project / '12차/work')`](../../12%EC%B0%A8/watcher.py#L64)
 
-**오류 메시지:** 비공개 지원 자료는 12차 work 안이어야합니다.
+**오류 메시지:** 비공개 지원 자료는 12차 work 안이어야 합니다.
 
 **거부 조건:** [`output == project / '최종' or output == support`](../../12%EC%B0%A8/watcher.py#L66)
 
@@ -1505,7 +1505,7 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 
 **거부 조건:** [`type(op.get(key)) is not int or op[key] &lt; 0`](../../12%EC%B0%A8/report_core.py#L93)
 
-**오류 메시지:** TP/FP/FN은 음수가 아닌 정수여야합니다.
+**오류 메시지:** TP/FP/FN은 음수가 아닌 정수여야 합니다.
 
 **거부 조건:** [`not isinstance(predictions, list) or any(len(p) != 5 or not all(math.isfinite(v) for v in p) for p in predictions)`](../../12%EC%B0%A8/report_core.py#L263)
 
@@ -1582,7 +1582,7 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 
 **거부 조건:** [`not support.is_relative_to(project / '12차/work')`](../../12%EC%B0%A8/watcher.py#L64)
 
-**오류 메시지:** 비공개 지원 자료는 12차 work 안이어야합니다.
+**오류 메시지:** 비공개 지원 자료는 12차 work 안이어야 합니다.
 
 **거부 조건:** [`output == project / '최종' or output == support`](../../12%EC%B0%A8/watcher.py#L66)
 

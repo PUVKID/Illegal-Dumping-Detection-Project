@@ -403,7 +403,7 @@ UAVVaste는 항공 시점 외부 테스트로 CCTV 정확도와 구분합니다.
 
 **거부 조건:** [`type(resume) is not bool`](../../7%EC%B0%A8/train_pipeline.py#L327)
 
-**오류 메시지:** 재개는 명시적 bool이어야합니다.
+**오류 메시지:** 재개는 명시적 bool이어야 합니다.
 
 **거부 조건:** [`not path.exists()`](../../7%EC%B0%A8/train_pipeline.py#L120)
 
@@ -886,7 +886,7 @@ UAVVaste는 항공 시점 외부 테스트로 CCTV 정확도와 구분합니다.
 
 **거부 조건:** [`type(resume) is not bool`](../../7%EC%B0%A8/train_pipeline.py#L327)
 
-**오류 메시지:** 재개는 명시적 bool이어야합니다.
+**오류 메시지:** 재개는 명시적 bool이어야 합니다.
 
 **거부 조건:** [`not path.exists()`](../../7%EC%B0%A8/train_pipeline.py#L120)
 
@@ -1341,7 +1341,7 @@ UAVVaste는 항공 시점 외부 테스트로 CCTV 정확도와 구분합니다.
 
 **거부 조건:** [`type(resume) is not bool`](../../7%EC%B0%A8/train_pipeline.py#L327)
 
-**오류 메시지:** 재개는 명시적 bool이어야합니다.
+**오류 메시지:** 재개는 명시적 bool이어야 합니다.
 
 **거부 조건:** [`not path.exists()`](../../7%EC%B0%A8/train_pipeline.py#L120)
 
@@ -1843,7 +1843,7 @@ UAVVaste는 항공 시점 외부 테스트로 CCTV 정확도와 구분합니다.
 
 **거부 조건:** [`type(resume) is not bool`](../../7%EC%B0%A8/train_pipeline.py#L327)
 
-**오류 메시지:** 재개는 명시적 bool이어야합니다.
+**오류 메시지:** 재개는 명시적 bool이어야 합니다.
 
 **거부 조건:** [`not path.exists()`](../../7%EC%B0%A8/train_pipeline.py#L120)
 
@@ -2393,7 +2393,7 @@ UAVVaste는 항공 시점 외부 테스트로 CCTV 정확도와 구분합니다.
 
 **거부 조건:** [`type(resume) is not bool`](../../7%EC%B0%A8/train_pipeline.py#L327)
 
-**오류 메시지:** 재개는 명시적 bool이어야합니다.
+**오류 메시지:** 재개는 명시적 bool이어야 합니다.
 
 **거부 조건:** [`not path.exists()`](../../7%EC%B0%A8/train_pipeline.py#L120)
 
