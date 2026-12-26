@@ -34,7 +34,7 @@ The original frozen environment requires 16 baseline files. The public copies ma
 
 ## LEVEL 4 · Advanced
 
-The 2026-11-02 record distinguishes controlled regression tests from a completed long-running transfer or GPU run.
+The 2026-11-02 record distinguishes controlled regression tests from a completed long-running transfer or GPU run. The original targets were 90% precision and 90% recall. Their attainment requires a completed evaluation.
 
 [Same level in Korean](../../../docs/versions/round-11.md#user-content-reading-level-4) · [Previous: Revision 10](round-10.md#user-content-reading-level-4) · [Next: Revision 12](round-12.md#user-content-reading-level-4)
 

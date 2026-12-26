@@ -42,6 +42,6 @@ Person overlap, newly observed objects and previously stationary objects are use
 
 ## LEVEL 5 · Expert
 
-The annotated detection benchmark and an unlabeled video have different evidence. A tracked stationary object in a video is a candidate, with no ground-truth event label.
+The annotated detection benchmark and an unlabeled video have different evidence. A tracked stationary object in a video is a candidate, with no ground-truth event label. The notes distinguish the 90% project target from measured detection or event performance.
 
 [Same level in Korean](../../../docs/versions/stage-1.md#user-content-reading-level-5) · [Next: Revision 2](stage-2.md#user-content-reading-level-5)

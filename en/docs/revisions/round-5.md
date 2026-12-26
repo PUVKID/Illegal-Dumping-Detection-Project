@@ -34,7 +34,17 @@ Use the matching configuration when inspecting the build or pipeline. Weights, d
 
 ## LEVEL 4 · Advanced
 
-The 150-image historical benchmark had already been used. Comparisons also depend on the changed evaluation conditions.
+The [archived Revision 5 summary (Korean source)](../../../5%EC%B0%A8/README.md) reports these detection scores.
+
+| Metric | Reported value |
+| --- | ---: |
+| Precision | 52.04% |
+| Recall | 53.74% |
+| F1 | 52.88% |
+| mAP50 | 47.48% |
+| mAP50–95 | 32.45% |
+
+The 150-image benchmark was reused. Interpret the scores with that benchmark and the revision-specific evaluation settings. The project’s 90% target is a separate planning figure.
 
 [Same level in Korean](../../../docs/versions/round-5.md#user-content-reading-level-4) · [Previous: Final / Final report](stage-5.md#user-content-reading-level-4) · [Next: Revision 6](round-6.md#user-content-reading-level-4)
 

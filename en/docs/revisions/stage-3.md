@@ -42,6 +42,6 @@ Validation determines thresholds and policies before the fixed test. The common 
 
 ## LEVEL 5 · Expert
 
-Use the archived final performance report for the fixed-test metrics. The resulting metrics describe object detections, with a separate evidence requirement for CCTV events.
+Use the archived final performance report for the fixed-test metrics and read the 90% project target separately. The reported metrics describe object detections. CCTV-event performance requires event-level evidence.
 
 [Same level in Korean](../../../docs/versions/stage-3.md#user-content-reading-level-5) · [Previous: Revision 2](stage-2.md#user-content-reading-level-5) · [Next: Final / Revision 4](stage-4.md#user-content-reading-level-5)

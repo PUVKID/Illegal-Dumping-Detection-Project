@@ -42,6 +42,6 @@ The archived dashboard reads the status under the original job contract. It does
 
 ## LEVEL 5 · Expert
 
-The evidence covers the dashboard restoration and status mapping. It does not measure new model performance.
+The evidence covers dashboard restoration and status mapping. The 90% figure is a project target. A recorded progress percentage describes the job state.
 
 [Same level in Korean](../../../docs/versions/round-8.md#user-content-reading-level-5) · [Previous: Revision 7](round-7.md#user-content-reading-level-5) · [Next: Revision 9](round-9.md#user-content-reading-level-5)

@@ -42,6 +42,6 @@ Per-file progress is separate from experiment-wide progress. Speed and ETA depen
 
 ## LEVEL 5 · Expert
 
-Illustrative values from the design are not experiment results. Final model performance remains unmeasured until final evaluation.
+The 90% figure is a project target. The dashboard shows illustrative values and job progress, while final model performance requires an evaluation.
 
 [Same level in Korean](../../../docs/versions/round-10.md#user-content-reading-level-5) · [Previous: Revision 9](round-9.md#user-content-reading-level-5) · [Next: Revision 11](round-11.md#user-content-reading-level-5)

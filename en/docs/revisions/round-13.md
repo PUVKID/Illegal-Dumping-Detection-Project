@@ -34,7 +34,7 @@ The checked identifier sets contained 1,999 earlier and 3,839 revision 5 items, 
 
 ## LEVEL 4 · Advanced
 
-The prepared dataset is frozen separately after recovery. The record keeps the original experiment contract and the recovery evidence distinct.
+The prepared dataset is frozen separately after recovery. The original two candidate plans retain their 60- and 45-epoch caps and six-hour limits. The 90% precision and 90% recall targets require separate evaluation.
 
 [Same level in Korean](../../../docs/versions/round-13.md#user-content-reading-level-4) · [Previous: Revision 12](round-12.md#user-content-reading-level-4) · [Next: Revision 14](round-14.md#user-content-reading-level-4)
 

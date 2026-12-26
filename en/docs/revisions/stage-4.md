@@ -18,7 +18,7 @@ The archive shows the selected ensemble on the first frame of a video and preser
 
 ## LEVEL 2 · Explorer
 
-The frame tool reads the saved model selection and applies blur to the upper region of the person detection in the illustrative output.
+The frame tool reads the saved model selection and blurs the upper 40% of the detected person’s bounding box in the illustrative output.
 
 [Same level in Korean](../../../docs/versions/stage-4.md#user-content-reading-level-2) · [Previous: Final / Revision 3](stage-3.md#user-content-reading-level-2) · [Next: Final / Final report](stage-5.md#user-content-reading-level-2)
 

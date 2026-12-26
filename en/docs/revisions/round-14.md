@@ -34,7 +34,7 @@ Use the documented fixed DMF source and local inputs. The published records dist
 
 ## LEVEL 4 · Advanced
 
-Revalidation checks the input, code and policy fingerprints alongside the generated records. It evaluates the structure and consistency of the recorded run.
+Revalidation checks the input, code and policy fingerprints alongside the generated records. It applies the documented restriction and risk rules. The 20% change-rate threshold appears in the example, and checking that rate requires a separate calculation.
 
 [Same level in Korean](../../../docs/versions/round-14.md#user-content-reading-level-4) · [Previous: Revision 13](round-13.md#user-content-reading-level-4)
 

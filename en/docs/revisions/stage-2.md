@@ -42,6 +42,6 @@ DualBackgroundSubtractor and ChangeTracker follow persistent changes. Person pro
 
 ## LEVEL 5 · Expert
 
-The configuration and synthetic checks describe the method. No event-level performance follows from these checks.
+The configuration and synthetic checks describe the method. The 90% project target is a planning figure. Event-level performance requires evaluation against labeled events.
 
 [Same level in Korean](../../../docs/versions/stage-2.md#user-content-reading-level-5) · [Previous: Revision 1](stage-1.md#user-content-reading-level-5) · [Next: Final / Revision 3](stage-3.md#user-content-reading-level-5)
