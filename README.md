@@ -445,7 +445,6 @@ python launcher.py --no-browser
 
 [주석·공백·문서·보고서를 포함한 전체 공개 파일 비교 →](docs/FOLDER_COMPARISONS.md)
 
-[주석·공백·문서·보고서를 포함한 전체 공개 파일 비교 →](docs/FOLDER_COMPARISONS.md)
 
 <a name="️-11차-수신-복구"></a>
 

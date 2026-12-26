@@ -471,7 +471,6 @@ Performance comparisons use the same data splits, models, and inference conditio
 
 [Full public-file comparisons, including comments, whitespace, documents, and reports → (Korean source)](../docs/FOLDER_COMPARISONS.md)
 
-[Full public-file comparisons, including comments, whitespace, documents, and reports → (Korean source)](../docs/FOLDER_COMPARISONS.md)
 
 <a name="️-11차-수신-복구"></a>
 
