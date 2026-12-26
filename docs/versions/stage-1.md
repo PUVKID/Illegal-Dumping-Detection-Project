@@ -31,7 +31,7 @@
 <details open>
 <summary><strong>레벨 1 · 입문 — 목적과 동작부터</strong></summary>
 
-<a id="reading-level-1"></a>
+<div id="reading-level-1"></div>
 
 [English · same level](../../en/docs/revisions/stage-1.md#user-content-reading-level-1)
 
@@ -101,7 +101,7 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 <details>
 <summary><strong>레벨 2 · 초급 — 구성과 연결 원리</strong></summary>
 
-<a id="reading-level-2"></a>
+<div id="reading-level-2"></div>
 
 [English · same level](../../en/docs/revisions/stage-1.md#user-content-reading-level-2)
 
@@ -171,7 +171,7 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 <details>
 <summary><strong>레벨 3 · 중급 — 준비·실행·결과 확인</strong></summary>
 
-<a id="reading-level-3"></a>
+<div id="reading-level-3"></div>
 
 [English · same level](../../en/docs/revisions/stage-1.md#user-content-reading-level-3)
 
@@ -239,7 +239,7 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 <details>
 <summary><strong>레벨 4 · 고급 — 구현·설계·실패 처리</strong></summary>
 
-<a id="reading-level-4"></a>
+<div id="reading-level-4"></div>
 
 [English · same level](../../en/docs/revisions/stage-1.md#user-content-reading-level-4)
 
@@ -315,7 +315,7 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 <details>
 <summary><strong>레벨 5 · 전문가 — 근거·프로토콜·한계 검토</strong></summary>
 
-<a id="reading-level-5"></a>
+<div id="reading-level-5"></div>
 
 [English · same level](../../en/docs/revisions/stage-1.md#user-content-reading-level-5)
 

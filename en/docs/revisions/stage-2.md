@@ -6,7 +6,7 @@
 | --- | --- |
 | [1 Beginner](#user-content-reading-level-1) · [2 Explorer](#user-content-reading-level-2) · [3 Practitioner](#user-content-reading-level-3) · [4 Advanced](#user-content-reading-level-4) · [5 Expert](#user-content-reading-level-5) | [Korean source](../../../docs/versions/stage-2.md) |
 
-<a id="reading-level-1"></a>
+<div id="reading-level-1"></div>
 
 ## LEVEL 1 · Beginner
 
@@ -14,7 +14,7 @@ The second notebook distinguishes bagged and loose waste and uses repeated video
 
 [Same level in Korean](../../../docs/versions/stage-2.md#user-content-reading-level-1) · [Previous: Revision 1](stage-1.md#user-content-reading-level-1) · [Next: Final / Revision 3](stage-3.md#user-content-reading-level-1)
 
-<a id="reading-level-2"></a>
+<div id="reading-level-2"></div>
 
 ## LEVEL 2 · Explorer
 
@@ -22,7 +22,7 @@ It configures YOLOv8n for 50 epochs, compared with the single-class YOLOv8m conf
 
 [Same level in Korean](../../../docs/versions/stage-2.md#user-content-reading-level-2) · [Previous: Revision 1](stage-1.md#user-content-reading-level-2) · [Next: Final / Revision 3](stage-3.md#user-content-reading-level-2)
 
-<a id="reading-level-3"></a>
+<div id="reading-level-3"></div>
 
 ## LEVEL 3 · Practitioner
 
@@ -30,7 +30,7 @@ Read the dataset and configuration cells before using the notebook. Synthetic fr
 
 [Same level in Korean](../../../docs/versions/stage-2.md#user-content-reading-level-3) · [Previous: Revision 1](stage-1.md#user-content-reading-level-3) · [Next: Final / Revision 3](stage-3.md#user-content-reading-level-3)
 
-<a id="reading-level-4"></a>
+<div id="reading-level-4"></div>
 
 ## LEVEL 4 · Advanced
 
@@ -38,7 +38,7 @@ DualBackgroundSubtractor and ChangeTracker follow persistent changes. Person pro
 
 [Same level in Korean](../../../docs/versions/stage-2.md#user-content-reading-level-4) · [Previous: Revision 1](stage-1.md#user-content-reading-level-4) · [Next: Final / Revision 3](stage-3.md#user-content-reading-level-4)
 
-<a id="reading-level-5"></a>
+<div id="reading-level-5"></div>
 
 ## LEVEL 5 · Expert
 

@@ -21,7 +21,7 @@ Near-duplicate groups that connect training and evaluation are assigned with eva
 
 [한국어 자료 출처와 고정 평가 계약](../../../7%EC%B0%A8/docs/%EC%B6%9C%EC%B2%98%EC%99%80%EC%8B%A4%ED%97%98%EA%B3%84%EC%95%BD.md)
 
-<a id="reading-level-1"></a>
+<div id="reading-level-1"></div>
 
 ## LEVEL 1 · Beginner
 
@@ -29,7 +29,7 @@ This revision adds a larger training-data workflow and matching preparation and 
 
 [Same level in Korean](../../../docs/versions/round-7.md#user-content-reading-level-1) · [Previous: Revision 6](round-6.md#user-content-reading-level-1) · [Next: Revision 8](round-8.md#user-content-reading-level-1)
 
-<a id="reading-level-2"></a>
+<div id="reading-level-2"></div>
 
 ## LEVEL 2 · Explorer
 
@@ -37,7 +37,7 @@ Its plan distinguishes historical tests from new external evaluation. Precision 
 
 [Same level in Korean](../../../docs/versions/round-7.md#user-content-reading-level-2) · [Previous: Revision 6](round-6.md#user-content-reading-level-2) · [Next: Revision 8](round-8.md#user-content-reading-level-2)
 
-<a id="reading-level-3"></a>
+<div id="reading-level-3"></div>
 
 ## LEVEL 3 · Practitioner
 
@@ -45,7 +45,7 @@ Check source, dataset split, dependencies and declared evaluation conditions tog
 
 [Same level in Korean](../../../docs/versions/round-7.md#user-content-reading-level-3) · [Previous: Revision 6](round-6.md#user-content-reading-level-3) · [Next: Revision 8](round-8.md#user-content-reading-level-3)
 
-<a id="reading-level-4"></a>
+<div id="reading-level-4"></div>
 
 ## LEVEL 4 · Advanced
 
@@ -53,7 +53,7 @@ A comparison applies to the designated baseline commit and its evaluation contra
 
 [Same level in Korean](../../../docs/versions/round-7.md#user-content-reading-level-4) · [Previous: Revision 6](round-6.md#user-content-reading-level-4) · [Next: Revision 8](round-8.md#user-content-reading-level-4)
 
-<a id="reading-level-5"></a>
+<div id="reading-level-5"></div>
 
 ## LEVEL 5 · Expert
 

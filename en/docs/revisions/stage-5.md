@@ -6,7 +6,7 @@
 | --- | --- |
 | [1 Beginner](#user-content-reading-level-1) · [2 Explorer](#user-content-reading-level-2) · [3 Practitioner](#user-content-reading-level-3) · [4 Advanced](#user-content-reading-level-4) · [5 Expert](#user-content-reading-level-5) | [Korean source](../../../docs/versions/stage-5.md) |
 
-<a id="reading-level-1"></a>
+<div id="reading-level-1"></div>
 
 ## LEVEL 1 · Beginner
 
@@ -14,7 +14,7 @@ The report records object detection on the fixed 150-image test set. Precision a
 
 [Same level in Korean](../../../docs/versions/stage-5.md#user-content-reading-level-1) · [Previous: Final / Revision 4](stage-4.md#user-content-reading-level-1) · [Next: Revision 5](round-5.md#user-content-reading-level-1)
 
-<a id="reading-level-2"></a>
+<div id="reading-level-2"></div>
 
 ## LEVEL 2 · Explorer
 
@@ -22,7 +22,7 @@ The archived ensemble/full policy used confidence 0.17 and IoU 0.50 for the repo
 
 [Same level in Korean](../../../docs/versions/stage-5.md#user-content-reading-level-2) · [Previous: Final / Revision 4](stage-4.md#user-content-reading-level-2) · [Next: Revision 5](round-5.md#user-content-reading-level-2)
 
-<a id="reading-level-3"></a>
+<div id="reading-level-3"></div>
 
 ## LEVEL 3 · Practitioner
 
@@ -30,7 +30,7 @@ Read the saved HTML and CSV together. The CSV lists precision 61.36%, recall 65.
 
 [Same level in Korean](../../../docs/versions/stage-5.md#user-content-reading-level-3) · [Previous: Final / Revision 4](stage-4.md#user-content-reading-level-3) · [Next: Revision 5](round-5.md#user-content-reading-level-3)
 
-<a id="reading-level-4"></a>
+<div id="reading-level-4"></div>
 
 ## LEVEL 4 · Advanced
 
@@ -38,7 +38,7 @@ The report lists mAP50 of 67.31% and mAP50–95 of 45.70%. Those aggregate preci
 
 [Same level in Korean](../../../docs/versions/stage-5.md#user-content-reading-level-4) · [Previous: Final / Revision 4](stage-4.md#user-content-reading-level-4) · [Next: Revision 5](round-5.md#user-content-reading-level-4)
 
-<a id="reading-level-5"></a>
+<div id="reading-level-5"></div>
 
 ## LEVEL 5 · Expert
 

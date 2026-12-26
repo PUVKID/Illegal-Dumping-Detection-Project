@@ -6,7 +6,7 @@
 | --- | --- |
 | [1 Beginner](#user-content-reading-level-1) · [2 Explorer](#user-content-reading-level-2) · [3 Practitioner](#user-content-reading-level-3) · [4 Advanced](#user-content-reading-level-4) · [5 Expert](#user-content-reading-level-5) | [Korean source](../../../docs/versions/round-13.md) |
 
-<a id="reading-level-1"></a>
+<div id="reading-level-1"></div>
 
 ## LEVEL 1 · Beginner
 
@@ -14,7 +14,7 @@ This revision reconnects image filenames to their official annotation identifier
 
 [Same level in Korean](../../../docs/versions/round-13.md#user-content-reading-level-1) · [Previous: Revision 12](round-12.md#user-content-reading-level-1) · [Next: Revision 14](round-14.md#user-content-reading-level-1)
 
-<a id="reading-level-2"></a>
+<div id="reading-level-2"></div>
 
 ## LEVEL 2 · Explorer
 
@@ -22,7 +22,7 @@ The resolver checks the full filename and rejects invalid examples, unknown iden
 
 [Same level in Korean](../../../docs/versions/round-13.md#user-content-reading-level-2) · [Previous: Revision 12](round-12.md#user-content-reading-level-2) · [Next: Revision 14](round-14.md#user-content-reading-level-2)
 
-<a id="reading-level-3"></a>
+<div id="reading-level-3"></div>
 
 ## LEVEL 3 · Practitioner
 
@@ -30,7 +30,7 @@ The checked identifier sets contained 1,999 earlier and 3,839 revision 5 items, 
 
 [Same level in Korean](../../../docs/versions/round-13.md#user-content-reading-level-3) · [Previous: Revision 12](round-12.md#user-content-reading-level-3) · [Next: Revision 14](round-14.md#user-content-reading-level-3)
 
-<a id="reading-level-4"></a>
+<div id="reading-level-4"></div>
 
 ## LEVEL 4 · Advanced
 
@@ -38,7 +38,7 @@ The prepared dataset is frozen separately after recovery. The record keeps the o
 
 [Same level in Korean](../../../docs/versions/round-13.md#user-content-reading-level-4) · [Previous: Revision 12](round-12.md#user-content-reading-level-4) · [Next: Revision 14](round-14.md#user-content-reading-level-4)
 
-<a id="reading-level-5"></a>
+<div id="reading-level-5"></div>
 
 ## LEVEL 5 · Expert
 

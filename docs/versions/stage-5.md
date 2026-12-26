@@ -29,7 +29,7 @@
 <details open>
 <summary><strong>레벨 1 · 입문 — 목적과 동작부터</strong></summary>
 
-<a id="reading-level-1"></a>
+<div id="reading-level-1"></div>
 
 [English · same level](../../en/docs/revisions/stage-5.md#user-content-reading-level-1)
 
@@ -96,7 +96,7 @@ CSV는 값을 쉼표로 나눈 표 파일입니다.
 <details>
 <summary><strong>레벨 2 · 초급 — 구성과 연결 원리</strong></summary>
 
-<a id="reading-level-2"></a>
+<div id="reading-level-2"></div>
 
 [English · same level](../../en/docs/revisions/stage-5.md#user-content-reading-level-2)
 
@@ -161,7 +161,7 @@ HTML을 열 웹 브라우저와 CSV 열람 도구를 사용합니다. 학습 환
 <details>
 <summary><strong>레벨 3 · 중급 — 준비·실행·결과 확인</strong></summary>
 
-<a id="reading-level-3"></a>
+<div id="reading-level-3"></div>
 
 [English · same level](../../en/docs/revisions/stage-5.md#user-content-reading-level-3)
 
@@ -224,7 +224,7 @@ CSV의 정밀도 61.36%·재현율 65.83%·F1 63.52%·mAP50 67.31%·mAP50 –95 
 <details>
 <summary><strong>레벨 4 · 고급 — 구현·설계·실패 처리</strong></summary>
 
-<a id="reading-level-4"></a>
+<div id="reading-level-4"></div>
 
 [English · same level](../../en/docs/revisions/stage-5.md#user-content-reading-level-4)
 
@@ -295,7 +295,7 @@ CSV의 정밀도 61.36%·재현율 65.83%·F1 63.52%·mAP50 67.31%·mAP50 –95 
 <details>
 <summary><strong>레벨 5 · 전문가 — 근거·프로토콜·한계 검토</strong></summary>
 
-<a id="reading-level-5"></a>
+<div id="reading-level-5"></div>
 
 [English · same level](../../en/docs/revisions/stage-5.md#user-content-reading-level-5)
 

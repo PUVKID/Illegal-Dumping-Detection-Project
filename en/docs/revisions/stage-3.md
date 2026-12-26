@@ -6,7 +6,7 @@
 | --- | --- |
 | [1 Beginner](#user-content-reading-level-1) · [2 Explorer](#user-content-reading-level-2) · [3 Practitioner](#user-content-reading-level-3) · [4 Advanced](#user-content-reading-level-4) · [5 Expert](#user-content-reading-level-5) | [Korean source](../../../docs/versions/stage-3.md) |
 
-<a id="reading-level-1"></a>
+<div id="reading-level-1"></div>
 
 ## LEVEL 1 · Beginner
 
@@ -14,7 +14,7 @@ This archive separates dataset preparation, model selection, fixed-test evaluati
 
 [Same level in Korean](../../../docs/versions/stage-3.md#user-content-reading-level-1) · [Previous: Revision 2](stage-2.md#user-content-reading-level-1) · [Next: Final / Revision 4](stage-4.md#user-content-reading-level-1)
 
-<a id="reading-level-2"></a>
+<div id="reading-level-2"></div>
 
 ## LEVEL 2 · Explorer
 
@@ -22,7 +22,7 @@ Data preparation and the fixed holdout are handled separately from training and 
 
 [Same level in Korean](../../../docs/versions/stage-3.md#user-content-reading-level-2) · [Previous: Revision 2](stage-2.md#user-content-reading-level-2) · [Next: Final / Revision 4](stage-4.md#user-content-reading-level-2)
 
-<a id="reading-level-3"></a>
+<div id="reading-level-3"></div>
 
 ## LEVEL 3 · Practitioner
 
@@ -30,7 +30,7 @@ Read the data pipeline, training and inference code separately. Confirm the sele
 
 [Same level in Korean](../../../docs/versions/stage-3.md#user-content-reading-level-3) · [Previous: Revision 2](stage-2.md#user-content-reading-level-3) · [Next: Final / Revision 4](stage-4.md#user-content-reading-level-3)
 
-<a id="reading-level-4"></a>
+<div id="reading-level-4"></div>
 
 ## LEVEL 4 · Advanced
 
@@ -38,7 +38,7 @@ Validation determines thresholds and policies before the fixed test. The common 
 
 [Same level in Korean](../../../docs/versions/stage-3.md#user-content-reading-level-4) · [Previous: Revision 2](stage-2.md#user-content-reading-level-4) · [Next: Final / Revision 4](stage-4.md#user-content-reading-level-4)
 
-<a id="reading-level-5"></a>
+<div id="reading-level-5"></div>
 
 ## LEVEL 5 · Expert
 

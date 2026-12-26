@@ -6,7 +6,7 @@
 | --- | --- |
 | [1 Beginner](#user-content-reading-level-1) · [2 Explorer](#user-content-reading-level-2) · [3 Practitioner](#user-content-reading-level-3) · [4 Advanced](#user-content-reading-level-4) · [5 Expert](#user-content-reading-level-5) | [Korean source](../../../docs/versions/stage-1.md) |
 
-<a id="reading-level-1"></a>
+<div id="reading-level-1"></div>
 
 ## LEVEL 1 · Beginner
 
@@ -14,7 +14,7 @@ The first notebook combines waste labels into one class. It uses video tracking 
 
 [Same level in Korean](../../../docs/versions/stage-1.md#user-content-reading-level-1) · [Next: Revision 2](stage-2.md#user-content-reading-level-1)
 
-<a id="reading-level-2"></a>
+<div id="reading-level-2"></div>
 
 ## LEVEL 2 · Explorer
 
@@ -22,7 +22,7 @@ The configured detector starts from YOLOv8m with 150 training epochs. Person det
 
 [Same level in Korean](../../../docs/versions/stage-1.md#user-content-reading-level-2) · [Next: Revision 2](stage-2.md#user-content-reading-level-2)
 
-<a id="reading-level-3"></a>
+<div id="reading-level-3"></div>
 
 ## LEVEL 3 · Practitioner
 
@@ -30,7 +30,7 @@ Review the saved data split, model-setting cell and tracking cells together. The
 
 [Same level in Korean](../../../docs/versions/stage-1.md#user-content-reading-level-3) · [Next: Revision 2](stage-2.md#user-content-reading-level-3)
 
-<a id="reading-level-4"></a>
+<div id="reading-level-4"></div>
 
 ## LEVEL 4 · Advanced
 
@@ -38,7 +38,7 @@ Person overlap, newly observed objects and previously stationary objects are use
 
 [Same level in Korean](../../../docs/versions/stage-1.md#user-content-reading-level-4) · [Next: Revision 2](stage-2.md#user-content-reading-level-4)
 
-<a id="reading-level-5"></a>
+<div id="reading-level-5"></div>
 
 ## LEVEL 5 · Expert
 

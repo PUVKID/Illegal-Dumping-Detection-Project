@@ -6,7 +6,7 @@
 | --- | --- |
 | [1 Beginner](#user-content-reading-level-1) · [2 Explorer](#user-content-reading-level-2) · [3 Practitioner](#user-content-reading-level-3) · [4 Advanced](#user-content-reading-level-4) · [5 Expert](#user-content-reading-level-5) | [Korean source](../../../docs/versions/stage-4.md) |
 
-<a id="reading-level-1"></a>
+<div id="reading-level-1"></div>
 
 ## LEVEL 1 · Beginner
 
@@ -14,7 +14,7 @@ The archive shows the selected ensemble on the first frame of a video and preser
 
 [Same level in Korean](../../../docs/versions/stage-4.md#user-content-reading-level-1) · [Previous: Final / Revision 3](stage-3.md#user-content-reading-level-1) · [Next: Final / Final report](stage-5.md#user-content-reading-level-1)
 
-<a id="reading-level-2"></a>
+<div id="reading-level-2"></div>
 
 ## LEVEL 2 · Explorer
 
@@ -22,7 +22,7 @@ The frame tool reads the saved model selection and applies blur to the upper reg
 
 [Same level in Korean](../../../docs/versions/stage-4.md#user-content-reading-level-2) · [Previous: Final / Revision 3](stage-3.md#user-content-reading-level-2) · [Next: Final / Final report](stage-5.md#user-content-reading-level-2)
 
-<a id="reading-level-3"></a>
+<div id="reading-level-3"></div>
 
 ## LEVEL 3 · Practitioner
 
@@ -30,7 +30,7 @@ Open the frame record and illustration together. Reproducing the archived toolin
 
 [Same level in Korean](../../../docs/versions/stage-4.md#user-content-reading-level-3) · [Previous: Final / Revision 3](stage-3.md#user-content-reading-level-3) · [Next: Final / Final report](stage-5.md#user-content-reading-level-3)
 
-<a id="reading-level-4"></a>
+<div id="reading-level-4"></div>
 
 ## LEVEL 4 · Advanced
 
@@ -38,7 +38,7 @@ The frame illustrates the detection pipeline. The record marks fixed-test metric
 
 [Same level in Korean](../../../docs/versions/stage-4.md#user-content-reading-level-4) · [Previous: Final / Revision 3](stage-3.md#user-content-reading-level-4) · [Next: Final / Final report](stage-5.md#user-content-reading-level-4)
 
-<a id="reading-level-5"></a>
+<div id="reading-level-5"></div>
 
 ## LEVEL 5 · Expert
 
