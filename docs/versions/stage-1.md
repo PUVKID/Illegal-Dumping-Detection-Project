@@ -334,7 +334,7 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 여러 쓰레기 자료를 한 클래스로 통합해 YOLOv8m을 학습하고 영상 후보를 추적합니다.
 
-<a name="features"></a>
+<div id="features"></div>
 
 <a name="-핵심-기능과-보존-범위"></a>
 
@@ -366,7 +366,7 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 | **처리** | 자료 준비·모델/영상 처리·평가 또는 상태 표시 |
 | **출력** | 탐지 후보·평가 지표·화면·보고서 |
 
-<a name="usage"></a>
+<div id="usage"></div>
 
 <a name="️-화면과-사용-흐름"></a>
 
@@ -379,7 +379,7 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 3. 해당 차수의 실행 안내에 따라 처리하거나 이미 생성된 결과를 읽습니다.
 4. 결과의 자료 출처·분할·선택 정책·측정 범위를 함께 확인합니다.
 
-<a name="structure"></a>
+<div id="structure"></div>
 
 <a name="-실제-자료-구성"></a>
 
@@ -398,7 +398,7 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 | :--- | :--- |
 | **[illegal_dumping_trash_all_new_datasets.ipynb](../../1%EC%B0%A8/illegal_dumping_trash_all_new_datasets.ipynb)** | 노트북 24개 셀 |
 
-<a name="setup"></a>
+<div id="setup"></div>
 
 <a name="-설치-환경과-실행사용법"></a>
 
@@ -422,7 +422,7 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 기본 모델 설정은 `yolov8m.pt`이며 쓰레기 한 클래스 학습과 사람 탐지를 별도로 구성합니다. 모델명과 사람 모델 설명 주석이 서로 다른 부분이 있어 실제 설정 셀을 기준으로 읽습니다.
 
-<a name="results"></a>
+<div id="results"></div>
 
 <a name="-처리-결과와-출력-읽기"></a>
 
@@ -442,7 +442,7 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 | **원본 계약 검사 실패** | 원래 코드·설정·자료 해시를 대조합니다.<br>현재 해시로 기준을 바꿔 우회하지 않습니다. |
 | **지표 해석이 어려움** | 검증으로 선택한 정책과 고정 테스트, 기존 시험과 새 출처 외부 시험을 구분합니다. |
 
-<a name="changes"></a>
+<div id="changes"></div>
 
 <a name="-직전-자료와-전체-비교"></a>
 

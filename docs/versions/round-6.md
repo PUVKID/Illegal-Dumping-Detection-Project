@@ -653,7 +653,7 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 독립 모델이나 5차 전체의 복사 본으로 해석하지 않습니다.
 
-<a name="features"></a>
+<div id="features"></div>
 
 <a name="-핵심-기능과-보존-범위"></a>
 
@@ -673,7 +673,7 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 | **처리** | 5차 변경 대상 구현과 검사 비교 |
 | **출력** | 다섯 파일의 이전 구현 기준 |
 
-<a name="usage"></a>
+<div id="usage"></div>
 
 <a name="️-화면과-사용-흐름"></a>
 
@@ -685,7 +685,7 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 2. 고유 설명에 적힌 입력 조건·경로·대상을 확인합니다.
 3. 연결된 비교와 기록의 관측 범위를 대조합니다.
 
-<a name="structure"></a>
+<div id="structure"></div>
 
 <a name="-실제-자료-구성"></a>
 
@@ -710,7 +710,7 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 | **[tests/test_dashboard.py](../../6%EC%B0%A8/%EB%B3%80%EA%B2%BD%EC%A0%84_5%EC%B0%A8/tests/test_dashboard.py)** | 실제 HTTP 경계와 파이프라인 오류 전달을 검사합니다. |
 | **[tests/test_pipeline.py](../../6%EC%B0%A8/%EB%B3%80%EA%B2%BD%EC%A0%84_5%EC%B0%A8/tests/test_pipeline.py)** | 허용 경로와 API 설정 실패 경로를 확인합니다. |
 
-<a name="setup"></a>
+<div id="setup"></div>
 
 <a name="-설치-환경과-실행사용법"></a>
 
@@ -816,7 +816,7 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 </details>
 
-<a name="results"></a>
+<div id="results"></div>
 
 <a name="-처리-결과와-출력-읽기"></a>
 
@@ -835,7 +835,7 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 | **실행 자료가 부족함** | 이 묶음의 보존 범위와 원래 참조 차수를 확인합니다. |
 | **결과 범위 해석** | 자료 열람·기능 확인·실험 성적을 각각 구분합니다. |
 
-<a name="changes"></a>
+<div id="changes"></div>
 
 <a name="-직전-자료와-전체-비교"></a>
 

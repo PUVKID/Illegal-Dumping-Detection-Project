@@ -1436,7 +1436,7 @@ matplotlib
 - 최종/3차에는 데이터 준비·학습·추론 앱 코드가 있습니다.
 - 최종/4차는 저장 모델의 단일 프레임 확인과 문서 렌더 작업을, 최종/최종은 보존된 3차 보고서를 담습니다.
 
-<a name="features"></a>
+<div id="features"></div>
 
 <a name="-핵심-기능과-보존-범위"></a>
 
@@ -1468,7 +1468,7 @@ matplotlib
 | **처리** | 실험 구성과 단일 프레임, 최종 성능보고서를 각각 연결 |
 | **출력** | 자료별 설명과 원본 탐색 |
 
-<a name="usage"></a>
+<div id="usage"></div>
 
 <a name="️-화면과-사용-흐름"></a>
 
@@ -1480,7 +1480,7 @@ matplotlib
 2. 고유 설명에 적힌 입력 조건·경로·대상을 확인합니다.
 3. 연결된 비교와 기록의 관측 범위를 대조합니다.
 
-<a name="structure"></a>
+<div id="structure"></div>
 
 <a name="-실제-자료-구성"></a>
 
@@ -1533,7 +1533,7 @@ matplotlib
 
 **원문에 정의된 역할·구성:** 소스 본문과 설정을 함께 읽는 구성요소
 
-<a name="setup"></a>
+<div id="setup"></div>
 
 <a name="-설치-환경과-실행사용법"></a>
 
@@ -1825,7 +1825,7 @@ matplotlib
 
 </details>
 
-<a name="results"></a>
+<div id="results"></div>
 
 <a name="-처리-결과와-출력-읽기"></a>
 
@@ -1844,7 +1844,7 @@ matplotlib
 | **실행 자료가 부족함** | 이 묶음의 보존 범위와 원래 참조 차수를 확인합니다. |
 | **결과 범위 해석** | 자료 열람·기능 확인·실험 성적을 각각 구분합니다. |
 
-<a name="changes"></a>
+<div id="changes"></div>
 
 <a name="-직전-자료와-전체-비교"></a>
 

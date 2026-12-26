@@ -288,7 +288,7 @@ test_metrics_recomputed =False로 시험 지표를 재계산하지 않습니다.
 
 최종 앙상블의 단일 프레임 표시와 문서 PDF 렌더 작업을 보관합니다.
 
-<a name="features"></a>
+<div id="features"></div>
 
 <a name="-핵심-기능과-보존-범위"></a>
 
@@ -322,7 +322,7 @@ test_metrics_recomputed =False로 시험 지표를 재계산하지 않습니다.
 | **처리** | 앙상블 쓰레기 탐지와 사람 검출 → 상단 40% 블러 → PNG/JSON 기록 |
 | **출력** | 단일 프레임 그림과 프레임_확인.json |
 
-<a name="usage"></a>
+<div id="usage"></div>
 
 <a name="️-화면과-사용-흐름"></a>
 
@@ -334,7 +334,7 @@ test_metrics_recomputed =False로 시험 지표를 재계산하지 않습니다.
 2. 고유 설명에 적힌 입력 조건·경로·대상을 확인합니다.
 3. 연결된 비교와 기록의 관측 범위를 대조합니다.
 
-<a name="structure"></a>
+<div id="structure"></div>
 
 <a name="-실제-자료-구성"></a>
 
@@ -353,7 +353,7 @@ test_metrics_recomputed =False로 시험 지표를 재계산하지 않습니다.
 | :--- | :--- |
 | **[_작업/make_frame.py](../../%EC%B5%9C%EC%A2%85/4%EC%B0%A8/_%EC%9E%91%EC%97%85/make_frame.py)** | 소스 본문과 설정을 함께 읽는 구성요소 |
 
-<a name="setup"></a>
+<div id="setup"></div>
 
 <a name="-설치-환경과-실행사용법"></a>
 
@@ -365,7 +365,7 @@ make_frame.py는 원래 Docker 컨테이너2026-2와/root/환경 PBL/trash_round
 
 관련 파일을 아래 링크에서 열어 순서대로 대조합니다.
 
-<a name="results"></a>
+<div id="results"></div>
 
 <a name="-처리-결과와-출력-읽기"></a>
 
@@ -384,7 +384,7 @@ test_metrics_recomputed =False로 시험 지표를 재계산하지 않습니다.
 | **실행 자료가 부족함** | 이 묶음의 보존 범위와 원래 참조 차수를 확인합니다. |
 | **결과 범위 해석** | 자료 열람·기능 확인·실험 성적을 각각 구분합니다. |
 
-<a name="changes"></a>
+<div id="changes"></div>
 
 <a name="-직전-자료와-전체-비교"></a>
 

@@ -1052,7 +1052,7 @@ python -B -X utf8 11차/recover.py --pipeline 7차/worker.py --start
 
 7차의 부분 수신을 보존해 단계적으로 다시 받고, 검증된 공식 원 자료를 확보한 뒤 원래 준비·학습 절차를 호출하는 별도 도구입니다. 10차 화면과 기존 7차 원본 코드는 보존합니다. 2026-11-02 문서 작성 시점의 검사는 통제된 회귀 검사이며 장기 수신이나 GPU 학습 완료와 구분합니다.
 
-<a name="features"></a>
+<div id="features"></div>
 
 <a name="-핵심-기능과-보존-범위"></a>
 
@@ -1072,7 +1072,7 @@ python -B -X utf8 11차/recover.py --pipeline 7차/worker.py --start
 | **처리** | 불변 기준 대조 → 안전한 복구 조건 판별 |
 | **출력** | 복구 검사·상태 기록 |
 
-<a name="usage"></a>
+<div id="usage"></div>
 
 <a name="️-화면과-사용-흐름"></a>
 
@@ -1085,7 +1085,7 @@ python -B -X utf8 11차/recover.py --pipeline 7차/worker.py --start
 3. 해당 차수의 실행 안내에 따라 처리하거나 이미 생성된 결과를 읽습니다.
 4. 결과의 자료 출처·분할·선택 정책·측정 범위를 함께 확인합니다.
 
-<a name="structure"></a>
+<div id="structure"></div>
 
 <a name="-실제-자료-구성"></a>
 
@@ -1111,7 +1111,7 @@ python -B -X utf8 11차/recover.py --pipeline 7차/worker.py --start
 | **[verify_sources.py](../../11%EC%B0%A8/verify_sources.py)** | 외부에서 고정한 11차 전체 해시와 7차 원본 불변을 검사합니다. |
 | **[tests/test_recover.py](../../11%EC%B0%A8/tests/test_recover.py)** | 작은 공식 범위 수신과 기존 작업자 연결의 실패 경로를 검사합니다. |
 
-<a name="setup"></a>
+<div id="setup"></div>
 
 <a name="-설치-환경과-실행사용법"></a>
 
@@ -1324,7 +1324,7 @@ python -B -X utf8 11차/recover.py --pipeline 7차/worker.py --start
 
 </details>
 
-<a name="results"></a>
+<div id="results"></div>
 
 <a name="-처리-결과와-출력-읽기"></a>
 
@@ -1344,7 +1344,7 @@ python -B -X utf8 11차/recover.py --pipeline 7차/worker.py --start
 | **원본 계약 검사 실패** | 원래 코드·설정·자료 해시를 대조합니다.<br>현재 해시로 기준을 바꿔 우회하지 않습니다. |
 | **지표 해석이 어려움** | 검증으로 선택한 정책과 고정 테스트, 기존 시험과 새 출처 외부 시험을 구분합니다. |
 
-<a name="changes"></a>
+<div id="changes"></div>
 
 <a name="-직전-자료와-전체-비교"></a>
 

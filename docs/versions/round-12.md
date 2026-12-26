@@ -1290,7 +1290,7 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 
 자료 다운로드나 학습을 시작하지 않고, 실패·중단과 미측정 상태를 그대로 유지하는 후처리 단계입니다.
 
-<a name="features"></a>
+<div id="features"></div>
 
 <a name="-핵심-기능과-보존-범위"></a>
 
@@ -1322,7 +1322,7 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 | **처리** | 완료 상태·해시 일치 확인 → 고정 템플릿에 실측값 반영 → Word·PDF 생성 |
 | **출력** | 같은 원고의 Word·PDF 보고서 |
 
-<a name="usage"></a>
+<div id="usage"></div>
 
 <a name="️-화면과-사용-흐름"></a>
 
@@ -1335,7 +1335,7 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 3. 보고서 생성기의 작성자 설정과 출력 위치를 준비합니다.
 4. 같은 원고의 Word·PDF를 생성하고 실제 표·그림·수치를 검토합니다.
 
-<a name="structure"></a>
+<div id="structure"></div>
 
 <a name="-실제-자료-구성"></a>
 
@@ -1370,7 +1370,7 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 | **[tests/test_report.py](../../12%EC%B0%A8/tests/test_report.py)** | 실제 학습 없이 고정 결과의 완료 판정과 보고서 정합성을 검사합니다. |
 | **[tests/test_watcher.py](../../12%EC%B0%A8/tests/test_watcher.py)** | 운영 작업 없이 1회 생성과 불완료 및 보안 경계를 검사합니다. |
 
-<a name="setup"></a>
+<div id="setup"></div>
 
 <a name="-설치-환경과-실행사용법"></a>
 
@@ -1626,7 +1626,7 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 
 </details>
 
-<a name="results"></a>
+<div id="results"></div>
 
 <a name="-처리-결과와-출력-읽기"></a>
 
@@ -1645,7 +1645,7 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 | **결과 준비 대기** | watcher의 완료 상태와 해시 계약을 확인합니다. |
 | **렌더 실패** | 보고서 출력 도구와 렌더 설정, 출력 파일을 확인합니다. |
 
-<a name="changes"></a>
+<div id="changes"></div>
 
 <a name="-직전-자료와-전체-비교"></a>
 

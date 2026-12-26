@@ -411,7 +411,7 @@ CCTV 불법 쓰레기 탐지 프로젝트의 설명과 안전 경계, 보존된 
 
 [사용법](../../14차/docs/사용법.md) · [적용 범위와 한계](../../14차/docs/적용범위.md) · [변경 기록](../../14차/변경기록.md) · [직전 차수](../../13차) · [DMF 원본](https://github.com/leecursion/DMF/tree/cf550e3b2ceb0946ba89f64e43b7d6c2f5164383)
 
-<a id="readme-reading-level-1"></a>
+<div id="readme-reading-level-1"></div>
 
 ## 레벨 1 · 입문
 
@@ -442,7 +442,7 @@ CCTV 불법 쓰레기 탐지 프로젝트의 설명과 안전 경계, 보존된 
 
 이전 탐지 성능은 그대로이고, 운영 데이터베이스와 전자서명, 외부 시간 인증 및 G1~G9 전체 승격 검사는 아직 없습니다.
 
-<a id="readme-reading-level-2"></a>
+<div id="readme-reading-level-2"></div>
 
 ## 레벨 2 · 초급
 
@@ -468,7 +468,7 @@ CCTV 불법 쓰레기 탐지 프로젝트의 설명과 안전 경계, 보존된 
 
 로컬 전체 기록과 코드까지 같은 권한으로 다시 쓰는 사람에 대한 외부 신뢰 경계는 제공하지 않습니다. [재현 절차](../../14차/docs/사용법.md)와 [세부 한계](../../14차/docs/적용범위.md)를 함께 확인합니다.
 
-<a id="readme-reading-level-3"></a>
+<div id="readme-reading-level-3"></div>
 
 ## 레벨 3 · 중급
 
@@ -492,7 +492,7 @@ Python 표준 라이브러리만 사용하므로 패키지 설치 없이 실행�
 
 세부 산출물과 거부 조건은 [사용법](../../14차/docs/사용법.md)에 있습니다. 14개 로컬 검사는 G1~G9 전체 승격 검사나 탐지 정확도 평가가 아닙니다.
 
-<a id="readme-reading-level-4"></a>
+<div id="readme-reading-level-4"></div>
 
 ## 레벨 4 · 고급
 
@@ -516,7 +516,7 @@ Python 표준 라이브러리만 사용하므로 패키지 설치 없이 실행�
 
 명시 범위와 실제 검증의 차이는 [적용 범위](../../14차/docs/적용범위.md)에 보존합니다.
 
-<a id="readme-reading-level-5"></a>
+<div id="readme-reading-level-5"></div>
 
 ## 레벨 5 · 전문가
 
