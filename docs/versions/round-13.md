@@ -13,7 +13,7 @@
 [LEVEL 1 - Beginner](#user-content-reading-level-1) · [LEVEL 2 - Explorer](#user-content-reading-level-2) · [LEVEL 3 - Practitioner](#user-content-reading-level-3) · [LEVEL 4 - Advanced](#user-content-reading-level-4) · [LEVEL 5 - Expert](#user-content-reading-level-5)
 
 <details open>
-<summary><strong>LEVEL 1 · Beginner — 목적과 동작부터</strong></summary>
+<summary><strong>레벨 1 · 입문 — 목적과 동작부터</strong></summary>
 
 <a id="reading-level-1"></a>
 
@@ -93,7 +93,7 @@ Docker에서는 43개를 통과한 기록이 있습니다.
 </details>
 
 <details>
-<summary><strong>LEVEL 2 · Explorer — 구성과 연결 원리</strong></summary>
+<summary><strong>레벨 2 · 초급 — 구성과 연결 원리</strong></summary>
 
 <a id="reading-level-2"></a>
 
@@ -179,7 +179,7 @@ ID 합집합은 공식 대응의 집계입니다.
 </details>
 
 <details>
-<summary><strong>LEVEL 3 · Practitioner — 준비·실행·결과 확인</strong></summary>
+<summary><strong>레벨 3 · 중급 — 준비·실행·결과 확인</strong></summary>
 
 <a id="reading-level-3"></a>
 
@@ -259,7 +259,7 @@ GPU 학습 완료와 최종 성능은 이 검사로 판정할 수 없고 90% 달
 </details>
 
 <details>
-<summary><strong>LEVEL 4 · Advanced — 구현·설계·실패 처리</strong></summary>
+<summary><strong>레벨 4 · 고급 — 구현·설계·실패 처리</strong></summary>
 
 <a id="reading-level-4"></a>
 
@@ -333,7 +333,7 @@ GPU 학습 완료와 최종 성능은 이 검사로 판정할 수 없고 90% 달
 </details>
 
 <details>
-<summary><strong>LEVEL 5 · Expert — 근거·프로토콜·한계 검토</strong></summary>
+<summary><strong>레벨 5 · 전문가 — 근거·프로토콜·한계 검토</strong></summary>
 
 <a id="reading-level-5"></a>
 
