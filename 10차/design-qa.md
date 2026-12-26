@@ -23,13 +23,11 @@
 1. 최초 동일 크기 비교에서 작은 글꼴, 반대 시점, 각진 받침과 사진 부품을 확인해 수정했습니다. 증거: `cua-native-1.jpg`.
 2. 실제 실패 뒤 새 정상 작업으로 전환해도 과거 오류 안내가 남는 문제를 확인하고 수정했습니다.  
    증거: `cua-native-3-live.jpg`, 수리 후 `cua-native-5-live-ready.jpg`.
-3.
+3. 검증용 인공 상태를 실제 실험과 분리해 다운로드·준비·학습·검증·평가·실패·재시도·완료 화면을 확인했습니다.
 
-검증용 인공 상태를 실제 실험과 분리해 다운로드·준비·학습·검증·평가·실패·재시도·완료 화면을 확인했습니다.
+   모든 인공 상태 화면에 ‘검증용 합성 상태 · 실제 실험 아님’을 표시합니다.
 
-모든 인공 상태 화면에 ‘검증용 합성 상태 · 실제 실험 아님’을 표시합니다.
-
-증거: `phase-download.jpg`, `phase-prepare.jpg`, `phase-train.jpg`, `phase-validation.jpg`, `phase-test.jpg`, `phase-failed.jpg`, `phase-retry.jpg`, `phase-complete.jpg`.
+   증거: `phase-download.jpg`, `phase-prepare.jpg`, `phase-train.jpg`, `phase-validation.jpg`, `phase-test.jpg`, `phase-failed.jpg`, `phase-retry.jpg`, `phase-complete.jpg`.
 4. 390×844에서 성능·최근 작업 카드가 가로로 넘치는 문제, 다음 단계 부제의 고정 문구, 실패 단계 표시의 초록색 잔존을 발견했습니다.
 
 증거: `mobile-overview.jpg`.
