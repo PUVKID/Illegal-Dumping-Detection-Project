@@ -33,7 +33,7 @@
 
 <div id="reading-level-1"></div>
 
-[English · same level](../../en/docs/revisions/round-10.md#user-content-reading-level-1)
+[English · same level](../../en/docs/revisions/round-10.md#user-content-reading-level-1) · [이전 · 9차·7차 수신 재개](round-9.md#user-content-reading-level-1) · [다음 · 11차·고정 실험 계약을 보존하는 수신 복구](round-11.md#user-content-reading-level-1)
 
 <a id="level-1---beginner"></a>
 
@@ -213,7 +213,7 @@ Windows의 상태 파일 읽기는 삭제 공유를 허용하도록 구성해 �
 
 <div id="reading-level-2"></div>
 
-[English · same level](../../en/docs/revisions/round-10.md#user-content-reading-level-2)
+[English · same level](../../en/docs/revisions/round-10.md#user-content-reading-level-2) · [이전 · 9차·7차 수신 재개](round-9.md#user-content-reading-level-2) · [다음 · 11차·고정 실험 계약을 보존하는 수신 복구](round-11.md#user-content-reading-level-2)
 
 <a id="level-2---explorer"></a>
 
@@ -393,7 +393,7 @@ Windows의 상태 파일 읽기는 삭제 공유를 허용하도록 구성해 �
 
 <div id="reading-level-3"></div>
 
-[English · same level](../../en/docs/revisions/round-10.md#user-content-reading-level-3)
+[English · same level](../../en/docs/revisions/round-10.md#user-content-reading-level-3) · [이전 · 9차·7차 수신 재개](round-9.md#user-content-reading-level-3) · [다음 · 11차·고정 실험 계약을 보존하는 수신 복구](round-11.md#user-content-reading-level-3)
 
 <a id="level-3---practitioner"></a>
 
@@ -571,7 +571,7 @@ Windows 공유 읽기 검사와 원자적 교체 재현, 실화면 대조·재�
 
 <div id="reading-level-4"></div>
 
-[English · same level](../../en/docs/revisions/round-10.md#user-content-reading-level-4)
+[English · same level](../../en/docs/revisions/round-10.md#user-content-reading-level-4) · [이전 · 9차·7차 수신 재개](round-9.md#user-content-reading-level-4) · [다음 · 11차·고정 실험 계약을 보존하는 수신 복구](round-11.md#user-content-reading-level-4)
 
 <a id="level-4---advanced"></a>
 
@@ -764,7 +764,7 @@ Windows의 상태 파일 읽기는 삭제 공유를 허용하도록 구성해 �
 
 <div id="reading-level-5"></div>
 
-[English · same level](../../en/docs/revisions/round-10.md#user-content-reading-level-5)
+[English · same level](../../en/docs/revisions/round-10.md#user-content-reading-level-5) · [이전 · 9차·7차 수신 재개](round-9.md#user-content-reading-level-5) · [다음 · 11차·고정 실험 계약을 보존하는 수신 복구](round-11.md#user-content-reading-level-5)
 
 <a id="level-5---expert"></a>
 

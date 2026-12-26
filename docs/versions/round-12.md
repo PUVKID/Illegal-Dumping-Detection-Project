@@ -33,7 +33,7 @@
 
 <div id="reading-level-1"></div>
 
-[English · same level](../../en/docs/revisions/round-12.md#user-content-reading-level-1)
+[English · same level](../../en/docs/revisions/round-12.md#user-content-reading-level-1) · [이전 · 11차·고정 실험 계약을 보존하는 수신 복구](round-11.md#user-content-reading-level-1) · [다음 · 13차 원본 ID 복구와 실효 실행 계약](round-13.md#user-content-reading-level-1)
 
 <a id="level-1---beginner"></a>
 
@@ -340,7 +340,7 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 
 <div id="reading-level-2"></div>
 
-[English · same level](../../en/docs/revisions/round-12.md#user-content-reading-level-2)
+[English · same level](../../en/docs/revisions/round-12.md#user-content-reading-level-2) · [이전 · 11차·고정 실험 계약을 보존하는 수신 복구](round-11.md#user-content-reading-level-2) · [다음 · 13차 원본 ID 복구와 실효 실행 계약](round-13.md#user-content-reading-level-2)
 
 <a id="level-2---explorer"></a>
 
@@ -647,7 +647,7 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 
 <div id="reading-level-3"></div>
 
-[English · same level](../../en/docs/revisions/round-12.md#user-content-reading-level-3)
+[English · same level](../../en/docs/revisions/round-12.md#user-content-reading-level-3) · [이전 · 11차·고정 실험 계약을 보존하는 수신 복구](round-11.md#user-content-reading-level-3) · [다음 · 13차 원본 ID 복구와 실효 실행 계약](round-13.md#user-content-reading-level-3)
 
 <a id="level-3---practitioner"></a>
 
@@ -952,7 +952,7 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 
 <div id="reading-level-4"></div>
 
-[English · same level](../../en/docs/revisions/round-12.md#user-content-reading-level-4)
+[English · same level](../../en/docs/revisions/round-12.md#user-content-reading-level-4) · [이전 · 11차·고정 실험 계약을 보존하는 수신 복구](round-11.md#user-content-reading-level-4) · [다음 · 13차 원본 ID 복구와 실효 실행 계약](round-13.md#user-content-reading-level-4)
 
 <a id="level-4---advanced"></a>
 
@@ -1271,7 +1271,7 @@ report_core.py·report_outputs.py·watcher.py와 docs의 원본 계약·결과 �
 
 <div id="reading-level-5"></div>
 
-[English · same level](../../en/docs/revisions/round-12.md#user-content-reading-level-5)
+[English · same level](../../en/docs/revisions/round-12.md#user-content-reading-level-5) · [이전 · 11차·고정 실험 계약을 보존하는 수신 복구](round-11.md#user-content-reading-level-5) · [다음 · 13차 원본 ID 복구와 실효 실행 계약](round-13.md#user-content-reading-level-5)
 
 <a id="level-5---expert"></a>
 

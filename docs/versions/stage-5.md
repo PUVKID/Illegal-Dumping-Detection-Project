@@ -31,7 +31,7 @@
 
 <div id="reading-level-1"></div>
 
-[English · same level](../../en/docs/revisions/stage-5.md#user-content-reading-level-1)
+[English · same level](../../en/docs/revisions/stage-5.md#user-content-reading-level-1) · [이전 · 최종/4차](stage-4.md#user-content-reading-level-1) · [다음 · 5차 · 대시보드와 독립 실행 빌드](round-5.md#user-content-reading-level-1)
 
 <a id="level-1---beginner"></a>
 
@@ -98,7 +98,7 @@ CSV는 값을 쉼표로 나눈 표 파일입니다.
 
 <div id="reading-level-2"></div>
 
-[English · same level](../../en/docs/revisions/stage-5.md#user-content-reading-level-2)
+[English · same level](../../en/docs/revisions/stage-5.md#user-content-reading-level-2) · [이전 · 최종/4차](stage-4.md#user-content-reading-level-2) · [다음 · 5차 · 대시보드와 독립 실행 빌드](round-5.md#user-content-reading-level-2)
 
 <a id="level-2---explorer"></a>
 
@@ -163,7 +163,7 @@ HTML을 열 웹 브라우저와 CSV 열람 도구를 사용합니다. 학습 환
 
 <div id="reading-level-3"></div>
 
-[English · same level](../../en/docs/revisions/stage-5.md#user-content-reading-level-3)
+[English · same level](../../en/docs/revisions/stage-5.md#user-content-reading-level-3) · [이전 · 최종/4차](stage-4.md#user-content-reading-level-3) · [다음 · 5차 · 대시보드와 독립 실행 빌드](round-5.md#user-content-reading-level-3)
 
 <a id="level-3---practitioner"></a>
 
@@ -226,7 +226,7 @@ CSV의 정밀도 61.36%·재현율 65.83%·F1 63.52%·mAP50 67.31%·mAP50 –95 
 
 <div id="reading-level-4"></div>
 
-[English · same level](../../en/docs/revisions/stage-5.md#user-content-reading-level-4)
+[English · same level](../../en/docs/revisions/stage-5.md#user-content-reading-level-4) · [이전 · 최종/4차](stage-4.md#user-content-reading-level-4) · [다음 · 5차 · 대시보드와 독립 실행 빌드](round-5.md#user-content-reading-level-4)
 
 <a id="level-4---advanced"></a>
 
@@ -297,7 +297,7 @@ CSV의 정밀도 61.36%·재현율 65.83%·F1 63.52%·mAP50 67.31%·mAP50 –95 
 
 <div id="reading-level-5"></div>
 
-[English · same level](../../en/docs/revisions/stage-5.md#user-content-reading-level-5)
+[English · same level](../../en/docs/revisions/stage-5.md#user-content-reading-level-5) · [이전 · 최종/4차](stage-4.md#user-content-reading-level-5) · [다음 · 5차 · 대시보드와 독립 실행 빌드](round-5.md#user-content-reading-level-5)
 
 <a id="level-5---expert"></a>
 

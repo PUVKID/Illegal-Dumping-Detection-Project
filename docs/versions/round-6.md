@@ -33,7 +33,7 @@
 
 <div id="reading-level-1"></div>
 
-[English · same level](../../en/docs/revisions/round-6.md#user-content-reading-level-1)
+[English · same level](../../en/docs/revisions/round-6.md#user-content-reading-level-1) · [이전 · 5차 · 대시보드와 독립 실행 빌드](round-5.md#user-content-reading-level-1) · [다음 · 7차 · 대규모 데이터 준비와 학습·평가 계획](round-7.md#user-content-reading-level-1)
 
 <a id="level-1---beginner"></a>
 
@@ -183,7 +183,7 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 <div id="reading-level-2"></div>
 
-[English · same level](../../en/docs/revisions/round-6.md#user-content-reading-level-2)
+[English · same level](../../en/docs/revisions/round-6.md#user-content-reading-level-2) · [이전 · 5차 · 대시보드와 독립 실행 빌드](round-5.md#user-content-reading-level-2) · [다음 · 7차 · 대규모 데이터 준비와 학습·평가 계획](round-7.md#user-content-reading-level-2)
 
 <a id="level-2---explorer"></a>
 
@@ -331,7 +331,7 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 <div id="reading-level-3"></div>
 
-[English · same level](../../en/docs/revisions/round-6.md#user-content-reading-level-3)
+[English · same level](../../en/docs/revisions/round-6.md#user-content-reading-level-3) · [이전 · 5차 · 대시보드와 독립 실행 빌드](round-5.md#user-content-reading-level-3) · [다음 · 7차 · 대규모 데이터 준비와 학습·평가 계획](round-7.md#user-content-reading-level-3)
 
 <a id="level-3---practitioner"></a>
 
@@ -479,7 +479,7 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 <div id="reading-level-4"></div>
 
-[English · same level](../../en/docs/revisions/round-6.md#user-content-reading-level-4)
+[English · same level](../../en/docs/revisions/round-6.md#user-content-reading-level-4) · [이전 · 5차 · 대시보드와 독립 실행 빌드](round-5.md#user-content-reading-level-4) · [다음 · 7차 · 대규모 데이터 준비와 학습·평가 계획](round-7.md#user-content-reading-level-4)
 
 <a id="level-4---advanced"></a>
 
@@ -634,7 +634,7 @@ CLI는 명령어와 옵션을 입력해 프로그램을 실행하는 방식입�
 
 <div id="reading-level-5"></div>
 
-[English · same level](../../en/docs/revisions/round-6.md#user-content-reading-level-5)
+[English · same level](../../en/docs/revisions/round-6.md#user-content-reading-level-5) · [이전 · 5차 · 대시보드와 독립 실행 빌드](round-5.md#user-content-reading-level-5) · [다음 · 7차 · 대규모 데이터 준비와 학습·평가 계획](round-7.md#user-content-reading-level-5)
 
 <a id="level-5---expert"></a>
 
