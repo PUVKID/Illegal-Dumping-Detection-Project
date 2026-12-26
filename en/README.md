@@ -81,9 +81,9 @@ Revision 12 checks experiment termination, results, and weight hashes, then uses
 
 Running an interface or recovery tool does not establish completed training.
 
-Under the Revision 3 final report's fixed-test conditions of 150 images·conf 0.17·IoU 0.50·ensemble/full, results were precision 61.36%·recall 65.83%·F1 63.52%·mAP50 67.31%·mAP50–95 45.70%.
+The Revision 3 final report presents ensemble/full results on a fixed test set of 150 images. At confidence 0.17 and IoU 0.50, precision was 61.36%, recall was 65.83%, and F1 was 63.52%. Across the confidence curve, mAP50 was 67.31% and mAP50–95 was 45.70%.
 
-These differ from the 90% target. Object-detection metrics are not CCTV dumping-behavior classification accuracy.
+Precision and recall each had a target of 90%. Object-detection metrics are not CCTV dumping-behavior classification accuracy.
 
 A single-frame illustration likewise is neither a behavior judgment nor a recalculation of test metrics.
 
