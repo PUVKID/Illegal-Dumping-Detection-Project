@@ -166,7 +166,7 @@ These are results recorded in the experiment report.
 
 <a name="preview"></a>
 
-<a name="input-processing-output"></a>
+<div id="input-processing-output"></div>
 
 <a name="-입력처리출력"></a>
 
@@ -214,7 +214,7 @@ flowchart LR
     G --> H
 ```
 
-<a name="repository-structure"></a>
+<div id="repository-structure"></div>
 
 <a name="-저장소-구성"></a>
 
@@ -360,7 +360,7 @@ The public copy lacks the class-mapping CSV, original images, annotations, and w
 
 Check the original README and LICENSE together.
 
-<a name="quick-start"></a>
+<div id="quick-start"></div>
 
 <a name="-빠른-시작"></a>
 
@@ -399,7 +399,7 @@ This command is an entry point present in code; the public copy does not automat
 
 Original video and training weights must be prepared separately.
 
-<a name="data-settings"></a>
+<div id="data-settings"></div>
 
 <a name="-데이터-구성과-실험-설정"></a>
 

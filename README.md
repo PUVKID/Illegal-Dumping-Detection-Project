@@ -150,7 +150,7 @@
 
 <a name="preview"></a>
 
-<a name="input-processing-output"></a>
+<div id="input-processing-output"></div>
 
 <a name="-입력처리출력"></a>
 
@@ -196,7 +196,7 @@ flowchart LR
     G --> H
 ```
 
-<a name="repository-structure"></a>
+<div id="repository-structure"></div>
 
 <a name="-저장소-구성"></a>
 
@@ -340,7 +340,7 @@ TACO의 `requirements.txt`만으로 TensorFlow·Keras·imgaug·scikit-image·Sci
 
 기존 README와 LICENSE를 함께 확인하세요.
 
-<a name="quick-start"></a>
+<div id="quick-start"></div>
 
 <a name="-빠른-시작"></a>
 
@@ -377,7 +377,7 @@ python launcher.py --no-browser
 
 원본 영상과 학습 가중치는 별도로 준비해야 합니다.
 
-<a name="data-settings"></a>
+<div id="data-settings"></div>
 
 <a name="-데이터-구성과-실험-설정"></a>
 
