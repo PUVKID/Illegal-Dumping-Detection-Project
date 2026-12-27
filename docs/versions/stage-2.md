@@ -34,7 +34,7 @@
 
 <div id="reading-level-1"></div>
 
-[English · same level](../../en/docs/revisions/stage-2.md#user-content-reading-level-1) · [이전 · 1차 · 단일 클래스 쓰레기 탐지와 영상 후보 추적](stage-1.md#user-content-reading-level-1) · [다음 · 최종/3차](stage-3.md#user-content-reading-level-1)
+[같은 수준 영어로 읽기](../../en/docs/revisions/stage-2.md#user-content-reading-level-1) · [이전 · 1차 · 단일 클래스 쓰레기 탐지와 영상 후보 추적](stage-1.md#user-content-reading-level-1) · [다음 · 최종/3차](stage-3.md#user-content-reading-level-1)
 
 <a id="level-1---beginner"></a>
 
@@ -104,7 +104,7 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 <div id="reading-level-2"></div>
 
-[English · same level](../../en/docs/revisions/stage-2.md#user-content-reading-level-2) · [이전 · 1차 · 단일 클래스 쓰레기 탐지와 영상 후보 추적](stage-1.md#user-content-reading-level-2) · [다음 · 최종/3차](stage-3.md#user-content-reading-level-2)
+[같은 수준 영어로 읽기](../../en/docs/revisions/stage-2.md#user-content-reading-level-2) · [이전 · 1차 · 단일 클래스 쓰레기 탐지와 영상 후보 추적](stage-1.md#user-content-reading-level-2) · [다음 · 최종/3차](stage-3.md#user-content-reading-level-2)
 
 <a id="level-2---explorer"></a>
 
@@ -171,7 +171,7 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 <div id="reading-level-3"></div>
 
-[English · same level](../../en/docs/revisions/stage-2.md#user-content-reading-level-3) · [이전 · 1차 · 단일 클래스 쓰레기 탐지와 영상 후보 추적](stage-1.md#user-content-reading-level-3) · [다음 · 최종/3차](stage-3.md#user-content-reading-level-3)
+[같은 수준 영어로 읽기](../../en/docs/revisions/stage-2.md#user-content-reading-level-3) · [이전 · 1차 · 단일 클래스 쓰레기 탐지와 영상 후보 추적](stage-1.md#user-content-reading-level-3) · [다음 · 최종/3차](stage-3.md#user-content-reading-level-3)
 
 <a id="level-3---practitioner"></a>
 
@@ -237,7 +237,7 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 <div id="reading-level-4"></div>
 
-[English · same level](../../en/docs/revisions/stage-2.md#user-content-reading-level-4) · [이전 · 1차 · 단일 클래스 쓰레기 탐지와 영상 후보 추적](stage-1.md#user-content-reading-level-4) · [다음 · 최종/3차](stage-3.md#user-content-reading-level-4)
+[같은 수준 영어로 읽기](../../en/docs/revisions/stage-2.md#user-content-reading-level-4) · [이전 · 1차 · 단일 클래스 쓰레기 탐지와 영상 후보 추적](stage-1.md#user-content-reading-level-4) · [다음 · 최종/3차](stage-3.md#user-content-reading-level-4)
 
 <a id="level-4---advanced"></a>
 
@@ -310,7 +310,7 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 <div id="reading-level-5"></div>
 
-[English · same level](../../en/docs/revisions/stage-2.md#user-content-reading-level-5) · [이전 · 1차 · 단일 클래스 쓰레기 탐지와 영상 후보 추적](stage-1.md#user-content-reading-level-5) · [다음 · 최종/3차](stage-3.md#user-content-reading-level-5)
+[같은 수준 영어로 읽기](../../en/docs/revisions/stage-2.md#user-content-reading-level-5) · [이전 · 1차 · 단일 클래스 쓰레기 탐지와 영상 후보 추적](stage-1.md#user-content-reading-level-5) · [다음 · 최종/3차](stage-3.md#user-content-reading-level-5)
 
 <a id="level-5---expert"></a>
 

@@ -17,7 +17,7 @@
 
 <div id="reading-level-1"></div>
 
-[English · same level](../../en/docs/revisions/round-13.md#user-content-reading-level-1)
+[같은 수준 영어로 읽기](../../en/docs/revisions/round-13.md#user-content-reading-level-1)
 
 <a id="level-1---beginner"></a>
 
@@ -97,7 +97,7 @@ Docker에서는 43개를 통과한 기록이 있습니다.
 
 <div id="reading-level-2"></div>
 
-[English · same level](../../en/docs/revisions/round-13.md#user-content-reading-level-2)
+[같은 수준 영어로 읽기](../../en/docs/revisions/round-13.md#user-content-reading-level-2)
 
 <a id="level-2---explorer"></a>
 
@@ -183,7 +183,7 @@ ID 합집합은 공식 대응의 집계입니다.
 
 <div id="reading-level-3"></div>
 
-[English · same level](../../en/docs/revisions/round-13.md#user-content-reading-level-3)
+[같은 수준 영어로 읽기](../../en/docs/revisions/round-13.md#user-content-reading-level-3)
 
 <a id="level-3---practitioner"></a>
 
@@ -263,7 +263,7 @@ GPU 학습 완료와 최종 성능은 이 검사로 판정할 수 없고 90% 달
 
 <div id="reading-level-4"></div>
 
-[English · same level](../../en/docs/revisions/round-13.md#user-content-reading-level-4)
+[같은 수준 영어로 읽기](../../en/docs/revisions/round-13.md#user-content-reading-level-4)
 
 <a id="level-4---advanced"></a>
 
@@ -337,7 +337,7 @@ GPU 학습 완료와 최종 성능은 이 검사로 판정할 수 없고 90% 달
 
 <div id="reading-level-5"></div>
 
-[English · same level](../../en/docs/revisions/round-13.md#user-content-reading-level-5)
+[같은 수준 영어로 읽기](../../en/docs/revisions/round-13.md#user-content-reading-level-5)
 
 <a id="level-5---expert"></a>
 

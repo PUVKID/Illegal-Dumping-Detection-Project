@@ -32,7 +32,7 @@
 
 <div id="reading-level-1"></div>
 
-[English · same level](../../en/docs/revisions/stage-4.md#user-content-reading-level-1) · [이전 · 최종/3차](stage-3.md#user-content-reading-level-1) · [다음 · 최종/최종](stage-5.md#user-content-reading-level-1)
+[같은 수준 영어로 읽기](../../en/docs/revisions/stage-4.md#user-content-reading-level-1) · [이전 · 최종/3차](stage-3.md#user-content-reading-level-1) · [다음 · 최종/최종](stage-5.md#user-content-reading-level-1)
 
 <a id="level-1---beginner"></a>
 
@@ -90,7 +90,7 @@ test_metrics_recomputed =False로 시험 지표를 재계산하지 않습니다.
 
 <div id="reading-level-2"></div>
 
-[English · same level](../../en/docs/revisions/stage-4.md#user-content-reading-level-2) · [이전 · 최종/3차](stage-3.md#user-content-reading-level-2) · [다음 · 최종/최종](stage-5.md#user-content-reading-level-2)
+[같은 수준 영어로 읽기](../../en/docs/revisions/stage-4.md#user-content-reading-level-2) · [이전 · 최종/3차](stage-3.md#user-content-reading-level-2) · [다음 · 최종/최종](stage-5.md#user-content-reading-level-2)
 
 <a id="level-2---explorer"></a>
 
@@ -147,7 +147,7 @@ test_metrics_recomputed =False로 시험 지표를 재계산하지 않습니다.
 
 <div id="reading-level-3"></div>
 
-[English · same level](../../en/docs/revisions/stage-4.md#user-content-reading-level-3) · [이전 · 최종/3차](stage-3.md#user-content-reading-level-3) · [다음 · 최종/최종](stage-5.md#user-content-reading-level-3)
+[같은 수준 영어로 읽기](../../en/docs/revisions/stage-4.md#user-content-reading-level-3) · [이전 · 최종/3차](stage-3.md#user-content-reading-level-3) · [다음 · 최종/최종](stage-5.md#user-content-reading-level-3)
 
 <a id="level-3---practitioner"></a>
 
@@ -203,7 +203,7 @@ test_metrics_recomputed =False로 시험 지표를 재계산하지 않습니다.
 
 <div id="reading-level-4"></div>
 
-[English · same level](../../en/docs/revisions/stage-4.md#user-content-reading-level-4) · [이전 · 최종/3차](stage-3.md#user-content-reading-level-4) · [다음 · 최종/최종](stage-5.md#user-content-reading-level-4)
+[같은 수준 영어로 읽기](../../en/docs/revisions/stage-4.md#user-content-reading-level-4) · [이전 · 최종/3차](stage-3.md#user-content-reading-level-4) · [다음 · 최종/최종](stage-5.md#user-content-reading-level-4)
 
 <a id="level-4---advanced"></a>
 
@@ -264,7 +264,7 @@ test_metrics_recomputed =False로 시험 지표를 재계산하지 않습니다.
 
 <div id="reading-level-5"></div>
 
-[English · same level](../../en/docs/revisions/stage-4.md#user-content-reading-level-5) · [이전 · 최종/3차](stage-3.md#user-content-reading-level-5) · [다음 · 최종/최종](stage-5.md#user-content-reading-level-5)
+[같은 수준 영어로 읽기](../../en/docs/revisions/stage-4.md#user-content-reading-level-5) · [이전 · 최종/3차](stage-3.md#user-content-reading-level-5) · [다음 · 최종/최종](stage-5.md#user-content-reading-level-5)
 
 <a id="level-5---expert"></a>
 
