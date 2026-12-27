@@ -91,7 +91,7 @@ A single-frame illustration likewise is neither a behavior judgment nor a recalc
 
 ## Development across revisions
 
-[**Browse Revisions 1–14 and the final version →** (Korean source)](../docs/REVISION_INDEX.md)
+[**Browse Revisions 1–14 and the final version →** (Korean source)](../docs/REVISION_INDEX.md) · [English revision index](docs/REVISION_INDEX.md)
 
 ## Public revisions and comparisons
 

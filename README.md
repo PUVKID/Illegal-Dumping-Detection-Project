@@ -83,7 +83,7 @@
 
 ## 차수별 개발 흐름
 
-[**1차부터 14차·최종까지 보기 →**](docs/REVISION_INDEX.md)
+[**1차부터 14차·최종까지 보기 →**](docs/REVISION_INDEX.md) · [English revision index](en/docs/REVISION_INDEX.md)
 
 ## 공개 차수와 비교
 
