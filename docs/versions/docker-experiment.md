@@ -38,6 +38,8 @@
 
 ## 레벨 1 · 입문
 
+[English · 같은 수준](../../en/docs/revisions/docker-experiment.md#user-content-reading-level-1)
+
 ### LEVEL 1 · 이 자료가 하는 일과 달라진 점
 
 **도커 실험의 앱과 설정을 보관합니다.**
@@ -353,6 +355,8 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 ## 레벨 2 · 초급
 
+[English · 같은 수준](../../en/docs/revisions/docker-experiment.md#user-content-reading-level-2)
+
 ### LEVEL 2 · 목적과 구성의 연결
 
 **도커 실험의 앱과 설정을 보관합니다.**
@@ -664,6 +668,8 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 
 ## 레벨 3 · 중급
 
+[English · 같은 수준](../../en/docs/revisions/docker-experiment.md#user-content-reading-level-3)
+
 ### LEVEL 3 · 이 차수를 준비하는 범위
 
 **도커 실험의 앱과 설정을 보관합니다.**
@@ -974,6 +980,8 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 <a id="level-4---advanced"></a>
 
 ## 레벨 4 · 고급
+
+[English · 같은 수준](../../en/docs/revisions/docker-experiment.md#user-content-reading-level-4)
 
 ### LEVEL 4 · 설계 의도와 검토 경계
 
@@ -1323,6 +1331,8 @@ precision·recall·mAP와 입력 데이터·분할·정책 선택 단계를 함�
 <a id="level-5---expert"></a>
 
 ## 레벨 5 · 전문가
+
+[English · 같은 수준](../../en/docs/revisions/docker-experiment.md#user-content-reading-level-5)
 
 기존의 전체 설명·표·코드·함수 참조·파일별 비교는 아래에 그대로 이어집니다. [자료 폴더](../../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98) · [직전 비교·자료 범위](../comparisons/docker-to-3.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 <!-- reading-levels:end -->

@@ -39,6 +39,8 @@
 
 ## 레벨 1 · 입문
 
+[English · 같은 수준](../../en/docs/revisions/final-container.md#user-content-reading-level-1)
+
 ### LEVEL 1 · 이 자료가 하는 일과 달라진 점
 
 - 최종/3차에는 데이터 준비·학습·추론 앱 코드가 있습니다.
@@ -377,6 +379,8 @@ matplotlib
 <a id="level-2---explorer"></a>
 
 ## 레벨 2 · 초급
+
+[English · 같은 수준](../../en/docs/revisions/final-container.md#user-content-reading-level-2)
 
 ### LEVEL 2 · 목적과 구성의 연결
 
@@ -717,6 +721,8 @@ matplotlib
 
 ## 레벨 3 · 중급
 
+[English · 같은 수준](../../en/docs/revisions/final-container.md#user-content-reading-level-3)
+
 ### LEVEL 3 · 이 차수를 준비하는 범위
 
 - 최종/3차에는 데이터 준비·학습·추론 앱 코드가 있습니다.
@@ -1053,6 +1059,8 @@ matplotlib
 <a id="level-4---advanced"></a>
 
 ## 레벨 4 · 고급
+
+[English · 같은 수준](../../en/docs/revisions/final-container.md#user-content-reading-level-4)
 
 ### LEVEL 4 · 설계 의도와 검토 경계
 
@@ -1426,6 +1434,8 @@ matplotlib
 <a id="level-5---expert"></a>
 
 ## 레벨 5 · 전문가
+
+[English · 같은 수준](../../en/docs/revisions/final-container.md#user-content-reading-level-5)
 
 기존의 전체 설명·표·코드·함수 참조·파일별 비교는 아래에 그대로 이어집니다. [자료 폴더](../../%EC%B5%9C%EC%A2%85) · [직전 비교·자료 범위](../comparisons/final-container.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 <!-- reading-levels:end -->
