@@ -32,8 +32,6 @@ This project identifies suspected dumping events by analyzing how long objects r
 | **[Level 3 · Practitioner](docs/levels/level3.md)**<br>[한국어](../docs/읽기안내/레벨3.md) | Prerequisites, usage steps, settings, results, and failure checks. |
 | **[Level 4 · Advanced](docs/levels/level4.md)**<br>[한국어](../docs/읽기안내/레벨4.md) | Module design, state transitions, validation boundaries, and implementation choices. |
 | **[Level 5 · Expert](docs/levels/level5.md)**<br>[한국어](../docs/읽기안내/레벨5.md) | Actual code, protocols, settings, full comparisons, and measurement evidence. |
-
-Every guide covers the same project and all revisions. The existing detailed content is preserved below.
 <!-- project-levels:end -->
 
 **Technical field:** Computer vision › Object detection and tracking › Event candidates based on stationary objects and nearby people
