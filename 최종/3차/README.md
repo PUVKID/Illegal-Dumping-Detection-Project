@@ -37,3 +37,5 @@
 [목적·기능·환경·사용법·결과·전체 비교 →](../../docs/versions/stage-3.md)
 
 TACO 원문에서 demo.pynb로 적은 노트북의 실제 파일명은 [demo.ipynb](데이터/taco/demo.ipynb)입니다.
+
+TACO의 예시 사진, 라벨링 애니메이션, DOI는 [TACO 공식 README](https://github.com/pedropro/TACO#readme)에서 볼 수 있습니다.
