@@ -24,6 +24,8 @@ The fixed-image test measures object detections. A video-event evaluation needs 
 | --- | --- |
 | [Revision 1](../revisions/stage-1.md#user-content-reading-level-5) | Single-class detection and video candidates |
 | [Revision 2](../revisions/stage-2.md#user-content-reading-level-5) | Bag and loose-waste labels with persistent change |
+| [Earlier Docker experiment](../revisions/docker-experiment.md#user-content-reading-level-5) | Archived app, container settings and comparison scope |
+| [Final archive](../revisions/final-container.md#user-content-reading-level-5) | How the revision 3 and 4 materials and final report fit together |
 | [Final / Revision 3](../revisions/stage-3.md#user-content-reading-level-5) | Fixed test, model selection and CleanView |
 | [Final / Revision 4](../revisions/stage-4.md#user-content-reading-level-5) | Single-frame example and document rendering |
 | [Final / Final report](../revisions/stage-5.md#user-content-reading-level-5) | Fixed 150-image performance report |
