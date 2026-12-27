@@ -199,6 +199,11 @@ Initial notebooks and later experiment code are preserved. CleanView provides vi
 | **Task management** | Per-task status JSON/logs and restrictions on concurrent starts |
 | **Result organization** | Result saving and report-generation code |
 
+![Flow diagram · Trash-detection data → Data pipeline → YOLO training → Selected weights → Input video → Video inspection and inference → Detections and reports](../docs/images/portfolio-flow/d70b927b2c9d9e11.png)
+
+<details>
+<summary>Mermaid source</summary>
+
 ```mermaid
 flowchart LR
     A[Trash-detection data] --> B[Data pipeline]
@@ -211,6 +216,8 @@ flowchart LR
     I --> F
     G --> H
 ```
+
+</details>
 
 <div id="repository-structure"></div>
 

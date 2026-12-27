@@ -181,6 +181,11 @@
 | **작업 관리** | 작업별 상태 JSON과 로그, 동시 작업 시작 제한 |
 | **결과 정리** | 결과 저장과 보고서 생성 코드 |
 
+![흐름도 · 쓰레기 탐지 데이터 → 데이터 파이프라인 → YOLO 학습 → 선택한 가중치 → 입력 영상 → 영상 검사와 추론 → 탐지 결과와 보고서](docs/images/portfolio-flow/f1549afc0401b856.png)
+
+<details>
+<summary>Mermaid 원문</summary>
+
 ```mermaid
 flowchart LR
     A[쓰레기 탐지 데이터] --> B[데이터 파이프라인]
@@ -193,6 +198,8 @@ flowchart LR
     I --> F
     G --> H
 ```
+
+</details>
 
 <div id="repository-structure"></div>
 
